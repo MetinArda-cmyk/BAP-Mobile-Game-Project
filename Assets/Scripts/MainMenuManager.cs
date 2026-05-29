@@ -1,0 +1,152 @@
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+using System.Collections;
+
+/// <summary>
+/// Ana menü yöneticisi.
+/// Canvas > SafeArea > MainMenuPanel altına ekle.
+/// </summary>
+public class MainMenuManager : MonoBehaviour
+{
+    [Header("Paneller")]
+    [SerializeField] GameObject mainMenuPanel;
+    [SerializeField] GameObject settingsPanel;
+    [SerializeField] GameObject profilePanel;
+
+    [Header("Oyuncu Bilgisi UI")]
+    [SerializeField] TextMeshProUGUI playerNameText;
+    [SerializeField] TextMeshProUGUI streakText;
+    [SerializeField] TextMeshProUGUI totalWordsText;
+    [SerializeField] Image xpBarFill;
+
+    [Header("Butonlar")]
+    [SerializeField] Button playButton;
+    [SerializeField] Button dailyReviewButton;
+    [SerializeField] Button settingsButton;
+    [SerializeField] Button profileButton;
+
+    [Header("Animasyon")]
+    [SerializeField] float panelFadeDuration = 0.25f;
+
+    // Örnek veri - ileride SaveSystem ile entegre edilecek
+    int currentStreak = 5;
+    int totalWordsLearned = 42;
+    float xpProgress = 0.6f; // 0-1 arası
+
+    void Start()
+    {
+        SetupButtons();
+        RefreshUI();
+        
+        // Uygulama açılış animasyonu
+        StartCoroutine(PlayOpeningAnimation());
+    }
+
+    void SetupButtons()
+    {
+        playButton?.onClick.AddListener(OnPlayPressed);
+        dailyReviewButton?.onClick.AddListener(OnDailyReviewPressed);
+        settingsButton?.onClick.AddListener(() => ShowPanel(settingsPanel));
+        profileButton?.onClick.AddListener(() => ShowPanel(profilePanel));
+    }
+
+    void RefreshUI()
+    {
+        if (playerNameText) playerNameText.text = "Merhaba, Alex!";
+        if (streakText) streakText.text = $"🔥 {currentStreak} günlük seri";
+        if (totalWordsText) totalWordsText.text = $"{totalWordsLearned} kelime öğrenildi";
+        if (xpBarFill) xpBarFill.fillAmount = xpProgress;
+    }
+
+    void OnPlayPressed()
+    {
+        Debug.Log("[MainMenu] Play butonuna basıldı - Level Select açılacak");
+        // İleride: SceneManager.LoadScene("LevelSelect") veya panel geçişi
+    }
+
+    void OnDailyReviewPressed()
+    {
+        bool hasDailyTask = PlayerPrefs.GetInt("DailyTaskDone", 0) == 0;
+        
+        if (hasDailyTask)
+        {
+            Debug.Log("[MainMenu] Günlük tekrar başlatılıyor");
+            // İleride: DailyReviewScene veya mini oyun başlatma
+        }
+        else
+        {
+            Debug.Log("[MainMenu] Bugünkü görev zaten tamamlandı");
+            // İleride: "Yarın tekrar gel!" popup'ı
+        }
+    }
+
+    // Panel geçiş sistemi
+    public void ShowPanel(GameObject targetPanel)
+    {
+        StartCoroutine(TransitionToPanel(targetPanel));
+    }
+
+    public void BackToMainMenu()
+    {
+        ShowPanel(mainMenuPanel);
+    }
+
+    IEnumerator TransitionToPanel(GameObject targetPanel)
+    {
+        // Tüm panelleri bul ve gizle (fade out)
+        GameObject[] allPanels = { mainMenuPanel, settingsPanel, profilePanel };
+        
+        foreach (var panel in allPanels)
+        {
+            if (panel != null && panel.activeSelf && panel != targetPanel)
+            {
+                yield return StartCoroutine(FadePanel(panel, false));
+                panel.SetActive(false);
+            }
+        }
+
+        // Hedef paneli aç ve fade in
+        if (targetPanel != null)
+        {
+            targetPanel.SetActive(true);
+            yield return StartCoroutine(FadePanel(targetPanel, true));
+        }
+    }
+
+    IEnumerator FadePanel(GameObject panel, bool fadeIn)
+    {
+        CanvasGroup cg = panel.GetComponent<CanvasGroup>();
+        if (cg == null) cg = panel.AddComponent<CanvasGroup>();
+
+        float startAlpha = fadeIn ? 0f : 1f;
+        float endAlpha = fadeIn ? 1f : 0f;
+        float elapsed = 0f;
+
+        cg.alpha = startAlpha;
+
+        while (elapsed < panelFadeDuration)
+        {
+            elapsed += Time.deltaTime;
+            cg.alpha = Mathf.Lerp(startAlpha, endAlpha, elapsed / panelFadeDuration);
+            yield return null;
+        }
+
+        cg.alpha = endAlpha;
+    }
+
+    IEnumerator PlayOpeningAnimation()
+    {
+        // Başlangıçta tüm UI'yi gizle
+        CanvasGroup mainCG = mainMenuPanel?.GetComponent<CanvasGroup>();
+        if (mainCG == null && mainMenuPanel != null)
+            mainCG = mainMenuPanel.AddComponent<CanvasGroup>();
+
+        if (mainCG != null)
+        {
+            mainCG.alpha = 0f;
+            yield return new WaitForSeconds(0.1f);
+            yield return StartCoroutine(FadePanel(mainMenuPanel, true));
+        }
+    }
+}
