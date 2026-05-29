@@ -42,6 +42,10 @@
 # Visual Studio cache directory
 .vs/
 
+# JetBrains / Rider / Android Studio IDE settings
+.idea/
+/[Ii]dea/
+
 # Gradle cache directory
 .gradle/
 
