@@ -3,10 +3,6 @@ using UnityEngine.UI;
 using TMPro;
 using System.Collections;
 
-/// <summary>
-/// Ana menü yöneticisi.
-/// Canvas > SafeArea > MainMenuPanel altına ekle.
-/// </summary>
 public class MainMenuManager : MonoBehaviour
 {
     [Header("Paneller")]
@@ -29,7 +25,7 @@ public class MainMenuManager : MonoBehaviour
     [Header("Animasyon")]
     [SerializeField] float panelFadeDuration = 0.25f;
 
-    // Örnek veri - ileride SaveSystem ile entegre edilecek
+    // SaveSystem ile entegre edilecek
     int currentStreak = 5;
     int totalWordsLearned = 42;
     float xpProgress = 0.6f; // 0-1 arası

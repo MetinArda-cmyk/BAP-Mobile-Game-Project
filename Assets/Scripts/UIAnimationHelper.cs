@@ -3,9 +3,8 @@ using UnityEngine.UI;
 using UnityEngine.EventSystems;
 using System.Collections;
 
-/// <summary>
-/// Her butona ekle. Press, hover ve idle animasyonlarını yönetir.
-/// </summary>
+/// Her butona gerekli. Press, hover ve idle animasyonlarını yönetir.
+
 public class UIButtonAnimator : MonoBehaviour, IPointerDownHandler, IPointerUpHandler, IPointerEnterHandler, IPointerExitHandler
 {
     [Header("Scale Animasyonu")]

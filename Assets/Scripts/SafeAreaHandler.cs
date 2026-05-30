@@ -1,9 +1,7 @@
 using UnityEngine;
 
-/// <summary>
-/// Canvas altındaki herhangi bir RectTransform'a ekle.
 /// Notch, Dynamic Island, punch-hole kameralarda UI'yi güvende tutar.
-/// </summary>
+
 [RequireComponent(typeof(RectTransform))]
 public class SafeAreaHandler : MonoBehaviour
 {
