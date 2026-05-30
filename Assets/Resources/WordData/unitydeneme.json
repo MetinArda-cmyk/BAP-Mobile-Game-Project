@@ -1,0 +1,48 @@
+{
+  "fileId": 3,
+  "fileName": "File 3",
+  "sections": [
+    {
+      "sectionId": "file3_practical",
+      "sectionName": "Practical English",
+      "words": [
+        {
+          "id": "364",
+          "english": "Do you need a receipt?",
+          "turkish": "",
+          "partOfSpeech": "",
+          "pronunciation": "duː juː niːd ə rɪˈsiːt",
+          "exampleSentence": "Do you need a receipt? ~ No, thank you.",
+          "audioFile": "",
+          "imageFile": ""
+        },
+        {
+          "id": "365",
+          "english": "How much is that?",
+          "turkish": "",
+          "partOfSpeech": "",
+          "pronunciation": "haʊ mʌtʃ ɪz ðæt",
+          "exampleSentence": "How much is that? ~ That's £12.45, please.",
+          "audioFile": "",
+          "imageFile": ""
+        }
+      ]
+    },
+    {
+      "sectionId": "file3_social",
+      "sectionName": "Social English",
+      "words": [
+        {
+          "id": "367",
+          "english": "Are you two friends?",
+          "turkish": "",
+          "partOfSpeech": "",
+          "pronunciation": "ɑː juː tuː frendz",
+          "exampleSentence": "Are you two friends? ~ Yes, we met last month.",
+          "audioFile": "",
+          "imageFile": ""
+        }
+      ]
+    }
+  ]
+}

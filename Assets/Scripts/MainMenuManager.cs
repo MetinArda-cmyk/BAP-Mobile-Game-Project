@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -57,8 +58,7 @@ public class MainMenuManager : MonoBehaviour
 
     void OnPlayPressed()
     {
-        Debug.Log("[MainMenu] Play butonuna basıldı - Level Select açılacak");
-        // İleride: SceneManager.LoadScene("LevelSelect") veya panel geçişi
+        SceneManager.LoadScene("WordCardScene");
     }
 
     void OnDailyReviewPressed()
