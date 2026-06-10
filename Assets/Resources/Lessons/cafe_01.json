@@ -1,0 +1,47 @@
+{
+  "lessonId": "cafe_01",
+  "lessonName": "Kafede",
+  "backgroundImage": "",
+  "intro": [
+    {
+      "speakerName": "James",
+      "text": "Hi! I am at a cafe. I need a cup.",
+      "audioFile": "",
+      "highlightWord": "cup"
+    },
+    {
+      "speakerName": "James",
+      "text": "Can you help me find things here?",
+      "audioFile": "",
+      "highlightWord": ""
+    }
+  ],
+  "tasks": [
+    {
+      "wordId": "w_cup",
+      "english": "cup",
+      "turkish": "fincan / bardak",
+      "partOfSpeech": "noun",
+      "pronunciation": "kʌp",
+      "exampleSentence": "I need a cup.",
+      "targetObjectId": "cup_object",
+      "taskInstruction": "Find the: Cup",
+      "taskInstructionTR": "Fincanı bul.",
+      "audioFile": "",
+      "showHintOnFirst": true
+    },
+    {
+      "wordId": "w_chair",
+      "english": "chair",
+      "turkish": "sandalye",
+      "partOfSpeech": "noun",
+      "pronunciation": "tʃeər",
+      "exampleSentence": "Please sit on the chair.",
+      "targetObjectId": "chair_object",
+      "taskInstruction": "Find the: Chair",
+      "taskInstructionTR": "Sandalyeyi bul.",
+      "audioFile": "",
+      "showHintOnFirst": false
+    }
+  ]
+}
