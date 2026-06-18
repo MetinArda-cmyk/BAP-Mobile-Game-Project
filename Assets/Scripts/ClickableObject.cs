@@ -21,6 +21,7 @@ public class ClickableObject : MonoBehaviour
 
     void Awake()
     {
+        objectId = objectId.Trim();
         if (objectImage == null) objectImage = GetComponent<Image>();
         if (glowEffect != null) glowEffect.SetActive(false);
 
@@ -33,8 +34,18 @@ public class ClickableObject : MonoBehaviour
         btn.transition = Selectable.Transition.None;
     }
 
-    // ─── Dışarıdan kontrol
+    //  Dışarıdan kontrol
+    
+    public void Show()
+    {
+        gameObject.SetActive(true);
+    }
 
+    public void Hide()
+    {
+        StopAllCoroutines();
+        gameObject.SetActive(false);
+    }
     public void SetInteractable(bool state, System.Action<string> callback = null)
     {
         isInteractable = state;
@@ -65,13 +76,13 @@ public class ClickableObject : MonoBehaviour
 
     public void ResetVisual()
     {
+        StopAllCoroutines();
         ShowHint(false);
         if (objectImage != null) objectImage.color = normalColor;
-        StopAllCoroutines();
         transform.localScale = Vector3.one;
     }
 
-    // ─── Tıklama
+    //Tıklama
 
     public void OnObjectClicked()
     {
@@ -79,7 +90,7 @@ public class ClickableObject : MonoBehaviour
         onClickCallback?.Invoke(objectId);
     }
 
-    // ─── Animasyonlar 
+    // Animasyonlar 
 
     IEnumerator PulseHint()
     {
@@ -91,7 +102,7 @@ public class ClickableObject : MonoBehaviour
             while (elapsed < duration)
             {
                 elapsed += Time.deltaTime;
-                float t = Mathf.PingPong(elapsed, duration / 2f) / (duration / 2f);
+                float t = Mathf.PingPong(elapsed * 2f, 1f);
                 if (objectImage) objectImage.color = Color.Lerp(normalColor, hintColor, t);
                 yield return null;
             }

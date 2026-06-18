@@ -1,6 +1,7 @@
 using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 
 public class LessonManager : MonoBehaviour
@@ -14,13 +15,17 @@ public class LessonManager : MonoBehaviour
 
     [Header("Bölüm Sonu UI")]
     [SerializeField] GameObject completionPanel;
-    [SerializeField] UnityEngine.UI.Button backButton;
+    [SerializeField] TextMeshProUGUI completionStatsText;
+    [SerializeField] Button completionBackButton;
+    [SerializeField] Button backButton;
 
     LessonData lessonData;
+    int totalTasks = 0;
 
     void Start()
     {
         if (backButton) backButton.onClick.AddListener(OnBackPressed);
+        if (completionBackButton) completionBackButton.onClick.AddListener(OnBackPressed);
         if (completionPanel) completionPanel.SetActive(false);
         StartCoroutine(RunLesson());
     }
@@ -34,7 +39,8 @@ public class LessonManager : MonoBehaviour
             yield break;
         }
 
-        // Intro diyaloğu
+        totalTasks = lessonData.tasks.Count;
+
         if (lessonData.intro != null && lessonData.intro.Count > 0)
         {
             bool introDone = false;
@@ -45,43 +51,80 @@ public class LessonManager : MonoBehaviour
             yield return StartCoroutine(dialogueSystem.SlideJamesOut());
         }
 
-        // Görevleri sırayla yap
         foreach (var task in lessonData.tasks)
         {
-            // Kelime popup
+            Debug.Log($"[LessonManager] Görev başlıyor: {task.english}");
             yield return StartCoroutine(
                 dialogueSystem.ShowWordPopup(task.english, task.turkish, 2f)
             );
+            
+            // Sadece öğretme amaçlıysa görevi atla
+            if (task.isTeachOnly)
+            {
+                Debug.Log($"[LessonManager] Öğretme modu: {task.english}");
+                continue;
+            }
 
-            // Görevi başlat ve bitişini bekle
             bool taskDone = false;
             pointClickGame.StartTask(task, () => taskDone = true);
-
+            Debug.Log($"[LessonManager] Bekleniyor: {task.english}");
             yield return new WaitUntil(() => taskDone);
-            Debug.Log($"[LessonManager] Görev tamamlandı: {task.english}");
 
-            yield return new WaitForSeconds(0.3f); // Görevler arası kısa bekleme
+            Debug.Log($"[LessonManager] Görev tamamlandı: {task.english}");
+            yield return new WaitForSeconds(0.3f);
         }
 
-        Debug.Log("[LessonManager] Tüm görevler bitti, completion açılıyor.");
+        Debug.Log("[LessonManager] Tüm görevler bitti.");
         yield return StartCoroutine(ShowCompletion());
     }
 
     LessonData LoadLesson(string path)
     {
         TextAsset json = Resources.Load<TextAsset>(path);
-        if (json == null)
+        if (json == null) { /* ... */ return null; }
+    
+        LessonData data = JsonUtility.FromJson<LessonData>(json.text);
+    
+        // Tüm string'leri temizle
+        foreach (var task in data.tasks)
         {
-            Debug.LogError($"[LessonManager] JSON bulunamadı: Resources/{path}");
-            return null;
+            task.targetObjectId = task.targetObjectId.Trim();
+            task.wordId = task.wordId.Trim();
         }
-        return JsonUtility.FromJson<LessonData>(json.text);
+    
+        return data;
     }
 
     IEnumerator ShowCompletion()
     {
+        Debug.Log("[LessonManager] ShowCompletion başladı!");
+
+        pointClickGame.DisableAll();
+
         yield return new WaitForSeconds(0.5f);
-        if (completionPanel) completionPanel.SetActive(true);
+
+        if (completionStatsText)
+            completionStatsText.text = $"{totalTasks} kelime tamamlandı!";
+
+        if (completionPanel)
+        {
+            completionPanel.SetActive(true);
+
+            CanvasGroup cg = completionPanel.GetComponent<CanvasGroup>();
+            if (cg == null) cg = completionPanel.AddComponent<CanvasGroup>();
+            cg.alpha = 0f;
+
+            float elapsed = 0f;
+            float duration = 0.4f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.deltaTime;
+                cg.alpha = Mathf.Lerp(0f, 1f, elapsed / duration);
+                yield return null;
+            }
+            cg.alpha = 1f;
+        }
+
         PlayerWordProgress.Instance?.SaveProgress();
         Debug.Log("[LessonManager] Bölüm tamamlandı!");
     }

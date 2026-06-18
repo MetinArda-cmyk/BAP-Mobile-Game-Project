@@ -28,7 +28,7 @@
       "taskInstruction": "Find the: Cup",
       "taskInstructionTR": "Fincanı bul.",
       "audioFile": "",
-      "showHintOnFirst": true
+      "showHintOnFirst": false
     },
     {
       "wordId": "w_chair",
@@ -40,6 +40,19 @@
       "targetObjectId": "chair_object",
       "taskInstruction": "Find the: Chair",
       "taskInstructionTR": "Sandalyeyi bul.",
+      "audioFile": "",
+      "showHintOnFirst": false
+    },
+    {
+      "wordId": "w_table",
+      "english": "table",
+      "turkish": "masa",
+      "partOfSpeech": "noun",
+      "pronunciation": "ˈteɪbəl",
+      "exampleSentence": "Put the cup on the table.",
+      "targetObjectId": "table_object",
+      "taskInstruction": "Find the: Table",
+      "taskInstructionTR": "Masayı bul.",
       "audioFile": "",
       "showHintOnFirst": false
     }

@@ -17,7 +17,7 @@ public class SceneDialogueSystem : MonoBehaviour
 
     [Header("Kelime Vurgu")]
     [SerializeField] GameObject wordPopup;           // Türkçe anlam popup'ı
-    [SerializeField] TextMeshProUGUI wordPopupText;  // "cup = fincan"
+    [SerializeField] TextMeshProUGUI wordPopupText;  
 
     [Header("Animasyon Ayarları")]
     [SerializeField] float slideInDuration = 0.5f;

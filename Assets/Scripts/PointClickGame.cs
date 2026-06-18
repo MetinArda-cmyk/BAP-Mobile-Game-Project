@@ -16,17 +16,19 @@ public class PointClickGame : MonoBehaviour
     [SerializeField] AudioClip correctSound;
     [SerializeField] AudioClip wrongSound;
 
-    [Header("Feedback Süresi")]
+    [Header("Ayarlar")]
     [SerializeField] float feedbackDuration = 1.5f;
     [SerializeField] int maxWrongAttempts = 2;
 
     List<ClickableObject> allObjects = new List<ClickableObject>();
     AudioSource audioSource;
+
     string currentTargetId;
     int wrongAttempts = 0;
     System.Action onTaskComplete;
     bool taskActive = false;
-    bool processingClick = false; // Tıklama işlenirken yeni tıklamayı engelle
+    bool processingClick = false;
+    int taskGeneration = 0; // Her yeni task'ta artar, eski coroutine'leri geçersiz kılar
 
     void Awake()
     {
@@ -37,6 +39,8 @@ public class PointClickGame : MonoBehaviour
 
     public void StartTask(WordTask task, System.Action onComplete)
     {
+        taskGeneration++; // Eski coroutine'ler bu sayıyı kontrol edip durur
+        
         onTaskComplete = onComplete;
         currentTargetId = task.targetObjectId;
         wrongAttempts = 0;
@@ -48,11 +52,13 @@ public class PointClickGame : MonoBehaviour
         if (taskTextTR) taskTextTR.text = task.taskInstructionTR;
         if (feedbackText) feedbackText.text = "";
 
-        if (task.showHintOnFirst)
-            ShowHintOnTarget();
-
         foreach (var obj in allObjects)
+        {
+            obj.ResetVisual();
             obj.SetInteractable(true, OnObjectClicked);
+        }
+
+        if (task.showHintOnFirst) ShowHintOnTarget();
     }
 
     void ShowHintOnTarget()
@@ -64,28 +70,33 @@ public class PointClickGame : MonoBehaviour
 
     void OnObjectClicked(string clickedId)
     {
-        // Görev aktif değilse veya zaten bir tıklama işleniyorsa yoksay
+        Debug.Log($"[Click] clickedId uzunluk: {clickedId.Length}, hedef uzunluk: {currentTargetId.Length}");
+        Debug.Log($"[Click] Eşit mi: {clickedId == currentTargetId}");
+        Debug.Log($"[Click] Tıklandı: {clickedId}");
         if (!taskActive || processingClick) return;
 
+        Debug.Log($"[Click] Coroutine başlatılıyor");
         if (clickedId == currentTargetId)
-            StartCoroutine(HandleCorrect(clickedId));
+        {
+            Debug.Log($"[Click] HandleCorrect çağrılıyor");
+            StartCoroutine(HandleCorrect(clickedId, taskGeneration));
+        }
         else
-            StartCoroutine(HandleWrong(clickedId));
+            StartCoroutine(HandleWrong(clickedId, taskGeneration));
     }
 
-    IEnumerator HandleCorrect(string objectId)
+    IEnumerator HandleCorrect(string objectId, int generation)
     {
+        Debug.Log($"[HandleCorrect] Başladı. generation: {generation}, taskGeneration: {taskGeneration}");
         taskActive = false;
         processingClick = true;
 
-        // Tüm objeleri hemen pasif et
         foreach (var obj in allObjects)
         {
             obj.SetInteractable(false);
             obj.ShowHint(false);
         }
 
-        // Doğru objeyi vurgula
         foreach (var obj in allObjects)
             if (obj.objectId == objectId)
                 obj.ShowCorrect();
@@ -100,18 +111,27 @@ public class PointClickGame : MonoBehaviour
         PlayerWordProgress.Instance?.RecordCorrect(objectId);
 
         yield return new WaitForSeconds(feedbackDuration);
+        Debug.Log($"[HandleCorrect] Bekleme bitti. generation: {generation}, taskGeneration: {taskGeneration}");
+
+        // Bu coroutine hâlâ geçerliyse devam et
+        if (generation != taskGeneration) yield break;
+        Debug.Log($"[HandleCorrect] Generation uyuşmadı, çıkılıyor!");
 
         foreach (var obj in allObjects) obj.ResetVisual();
         if (taskPanel) taskPanel.SetActive(false);
         if (feedbackText) feedbackText.text = "";
 
         processingClick = false;
-        onTaskComplete?.Invoke(); // Callback en sonda
+
+        Debug.Log($"[HandleCorrect] Callback çağrılıyor.");
+        var callback = onTaskComplete;
+        onTaskComplete = null;
+        callback?.Invoke();
     }
 
-    IEnumerator HandleWrong(string objectId)
+    IEnumerator HandleWrong(string objectId, int generation)
     {
-        processingClick = true; // İşlem süresince yeni tıklamayı engelle
+        processingClick = true;
 
         foreach (var obj in allObjects)
             if (obj.objectId == objectId)
@@ -136,8 +156,25 @@ public class PointClickGame : MonoBehaviour
 
         yield return new WaitForSeconds(feedbackDuration);
 
+        if (generation != taskGeneration) yield break;
+
         if (feedbackText) feedbackText.text = "";
-        processingClick = false; // Tekrar tıklamaya izin ver
-        // taskActive hâlâ true, oyuncu tekrar deneyebilir
+        processingClick = false;
+    }
+
+    public void DisableAll()
+    {
+        taskGeneration++;
+        taskActive = false;
+        processingClick = false;
+
+        foreach (var obj in allObjects)
+        {
+            obj.SetInteractable(false);
+            obj.ResetVisual();
+        }
+
+        if (taskPanel) taskPanel.SetActive(false);
+        if (feedbackText) feedbackText.text = "";
     }
 }
