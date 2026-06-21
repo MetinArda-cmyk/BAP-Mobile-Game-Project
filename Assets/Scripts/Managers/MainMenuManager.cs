@@ -22,6 +22,7 @@ public class MainMenuManager : MonoBehaviour
     [SerializeField] Button dailyReviewButton;
     [SerializeField] Button settingsButton;
     [SerializeField] Button profileButton;
+    [SerializeField] Button dialogueButton;
 
     [Header("Animasyon")]
     [SerializeField] float panelFadeDuration = 0.25f;
@@ -46,6 +47,8 @@ public class MainMenuManager : MonoBehaviour
         dailyReviewButton?.onClick.AddListener(OnDailyReviewPressed);
         settingsButton?.onClick.AddListener(() => ShowPanel(settingsPanel));
         profileButton?.onClick.AddListener(() => ShowPanel(profilePanel));
+        dialogueButton?.onClick.AddListener(() => 
+            SceneManager.LoadScene("DialogueScene"));
     }
 
     void RefreshUI()

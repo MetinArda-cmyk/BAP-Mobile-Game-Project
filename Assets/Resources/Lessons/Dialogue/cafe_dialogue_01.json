@@ -1,0 +1,72 @@
+{
+  "lessonId": "cafe_dialogue_01",
+  "lessonName": "Kafede Sipariş",
+  "exchanges": [
+    {
+      "exchangeId": "ex_01",
+      "turns": [
+        {
+          "speaker": "waiter",
+          "text": "Hello! Welcome to the cafe. What would you like?",
+          "audioFile": ""
+        }
+      ],
+      "question": {
+        "blankSentence": "I'd like ___, please.",
+        "correctAnswerId": "opt_a",
+        "explanation": "'A coffee' doğru seçimdir. Kafede sipariş verirken 'I'd like + nesne' kalıbı kullanılır.",
+        "options": [
+          { "optionId": "opt_a", "text": "a coffee" },
+          { "optionId": "opt_b", "text": "a pencil" },
+          { "optionId": "opt_c", "text": "a chair" }
+        ]
+      }
+    },
+    {
+      "exchangeId": "ex_02",
+      "turns": [
+        {
+          "speaker": "waiter",
+          "text": "Sure! Anything else?",
+          "audioFile": ""
+        },
+        {
+          "speaker": "james",
+          "text": "Yes, I'd like a coffee. Thank you!",
+          "audioFile": ""
+        }
+      ],
+      "question": {
+        "blankSentence": "How much ___ that?",
+        "correctAnswerId": "opt_b",
+        "explanation": "'Is' doğru seçimdir. 'How much is that?' fiyat sormak için kullanılan yaygın bir kalıptır.",
+        "options": [
+          { "optionId": "opt_a", "text": "are" },
+          { "optionId": "opt_b", "text": "is" },
+          { "optionId": "opt_c", "text": "am" }
+        ]
+      }
+    },
+    {
+      "exchangeId": "ex_03",
+      "turns": [
+        {
+          "speaker": "waiter",
+          "text": "That's 3 pounds, please.",
+          "audioFile": ""
+        },
+        {
+          "speaker": "james",
+          "text": "Here you go. Thank you!",
+          "audioFile": ""
+        },
+        {
+          "speaker": "waiter",
+          "text": "Thank you. Have a nice day!",
+          "audioFile": ""
+        }
+      ],
+      "question": null
+    }
+  ]
+}

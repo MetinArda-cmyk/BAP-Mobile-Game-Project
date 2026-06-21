@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/WordCardScene.unity
     guid: 6465d6288a9ad50408be7a2f29a74c85
+  - enabled: 1
+    path: Assets/Scenes/DialogueScene.unity
+    guid: 0542526116b77ac4e8b6dab570ffc8fc
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
