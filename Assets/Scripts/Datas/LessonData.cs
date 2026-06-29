@@ -36,4 +36,5 @@ public class WordTask
     public string audioFile;        // Kelime sesi
     public bool   showHintOnFirst;  // İlk görevde obje vurgulanacak mı
     public bool isTeachOnly; // sadece pop up için task değil
+    public bool showTurkish; // true ise Türkçe göster, false ise gizle
 }

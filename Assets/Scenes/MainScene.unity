@@ -995,7 +995,7 @@ GameObject:
   - component: {fileID: 1822768973}
   - component: {fileID: 1822768972}
   m_Layer: 5
-  m_Name: "DialogueButt\u0131n"
+  m_Name: DialogueButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

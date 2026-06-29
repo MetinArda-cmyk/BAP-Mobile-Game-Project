@@ -44,9 +44,12 @@ public class PointClickGame : MonoBehaviour
         onTaskComplete = onComplete;
         currentTargetId = task.targetObjectId;
         wrongAttempts = 0;
-        taskActive = true;
+        taskActive = true;           
         processingClick = false;
-
+        
+        if (taskTextTR) taskTextTR.gameObject.SetActive(task.showTurkish); // jsonda kontrol etmek için
+        // "showTurkish": true   // Türkçe görünür
+        // "showTurkish": false  // Sadece İngilizce
         if (taskPanel) taskPanel.SetActive(true);
         if (taskText) taskText.text = task.taskInstruction;
         if (taskTextTR) taskTextTR.text = task.taskInstructionTR;
