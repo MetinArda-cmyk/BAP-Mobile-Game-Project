@@ -27,6 +27,7 @@
       "targetObjectId": "cup_object",
       "taskInstruction": "Find the: Cup",
       "taskInstructionTR": "Fincanı bul.",
+      "showTurkish": true,
       "audioFile": "",
       "showHintOnFirst": false
     },
