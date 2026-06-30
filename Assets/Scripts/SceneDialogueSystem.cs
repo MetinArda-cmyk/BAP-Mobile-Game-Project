@@ -14,10 +14,15 @@ public class SceneDialogueSystem : MonoBehaviour
     [SerializeField] GameObject dialogueBubble;
     [SerializeField] TextMeshProUGUI dialogueText;
     [SerializeField] TextMeshProUGUI continueHint;
+    [SerializeField] Button continueButton; // ContinueHint'in üzerine veya DialogueBubble'a
 
     [Header("Kelime Vurgu")]
     [SerializeField] GameObject wordPopup;           // Türkçe anlam popup'ı
-    [SerializeField] TextMeshProUGUI wordPopupText;  
+    [SerializeField] TextMeshProUGUI wordPopupText;
+    [SerializeField] TMPLinkClickHandler linkClickHandler; // ← yeni, dialogueText üzerine eklenecek
+    
+    string currentHighlightWord;
+    string currentHighlightTurkish;
 
     [Header("Animasyon Ayarları")]
     [SerializeField] float slideInDuration = 0.5f;
@@ -34,6 +39,9 @@ public class SceneDialogueSystem : MonoBehaviour
     void Awake()
     {
         audioSource = gameObject.AddComponent<AudioSource>();
+        
+        if (linkClickHandler != null)
+            linkClickHandler.SetCallback(OnDialogueWordClicked);
 
         // James başlangıçta ekran dışında (sol taraf)
         if (jamesTransform != null)
@@ -111,41 +119,36 @@ public class SceneDialogueSystem : MonoBehaviour
         if (dialogueBubble) dialogueBubble.SetActive(true);
         if (continueHint) continueHint.gameObject.SetActive(false);
 
-        // Ses çal
+        currentHighlightWord = line.highlightWord;
+        currentHighlightTurkish = line.highlightWordTurkish;
+
         if (!string.IsNullOrEmpty(line.audioFile))
         {
             AudioClip clip = Resources.Load<AudioClip>($"Audio/Dialogue/{line.audioFile}");
             if (clip != null) audioSource.PlayOneShot(clip);
         }
 
-        // Typewriter efekti — vurgulu kelimeyi renkli göster
         yield return StartCoroutine(TypewriterEffect(line.text, line.highlightWord));
-
-        // Dokun ipucu
         if (continueHint) continueHint.gameObject.SetActive(true);
     }
 
     IEnumerator TypewriterEffect(string fullText, string highlightWord)
     {
         if (dialogueText == null) yield break;
-
         dialogueText.text = "";
 
-        // Kelimeyi TMP rich text ile vurgula
         string processedText = fullText;
         if (!string.IsNullOrEmpty(highlightWord))
         {
             processedText = fullText.Replace(
                 highlightWord,
-                $"<color=#FFD700><u>{highlightWord}</u></color>"
+                $"<link=\"{highlightWord}\"><color=#FFD700><u>{highlightWord}</u></color></link>"
             );
         }
 
-        // Karakter karakter yaz (TMP rich tag'lerini atlayarak)
         for (int i = 0; i <= processedText.Length; i++)
         {
             dialogueText.text = processedText.Substring(0, i);
-            // Tag başlangıcındaysa hızlıca atla
             if (i < processedText.Length && processedText[i] == '<')
             {
                 int closeIdx = processedText.IndexOf('>', i);
@@ -153,31 +156,25 @@ public class SceneDialogueSystem : MonoBehaviour
             }
             yield return new WaitForSeconds(typewriterSpeed);
         }
-
         dialogueText.text = processedText;
     }
 
+    bool continueClicked = false;
+
     IEnumerator WaitForTap()
     {
-        waitingForTap = true;
-
-        while (waitingForTap)
-        {
-            if (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)
-                waitingForTap = false;
-
-            // Editor'da mouse ile test 
-            if (Input.GetMouseButtonDown(0))
-                waitingForTap = false;
-
-            yield return null;
-        }
-
+        continueClicked = false;
+    
+        void OnClick() => continueClicked = true;
+        continueButton.onClick.AddListener(OnClick);
+    
+        yield return new WaitUntil(() => continueClicked);
+    
+        continueButton.onClick.RemoveListener(OnClick);
         yield return new WaitForSeconds(0.1f);
     }
 
     // Kelime Popup 
-
     public IEnumerator ShowWordPopup(string english, string turkish, float duration = 2f)
     {
         if (wordPopup == null) yield break;
@@ -210,4 +207,14 @@ public class SceneDialogueSystem : MonoBehaviour
 
         cg.alpha = to;
     }
+    
+    void OnDialogueWordClicked(string clickedWord)
+    {
+        if (clickedWord == currentHighlightWord && !string.IsNullOrEmpty(currentHighlightTurkish))
+        {
+            StartCoroutine(ShowWordPopup(currentHighlightWord, currentHighlightTurkish, 1.5f));
+        }
+    }
+    
+    
 }

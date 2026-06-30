@@ -1,14 +1,20 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Linq;
 
-/// Resources/WordData/ klasöründeki JSON dosyalarını yükler.
-/// Herhangi bir Manager objesine ekle, DontDestroyOnLoad ile singleton yap.
+/// <summary>
+/// Resources/WordData/wordlist.json dosyasını (designer master listesi) yükler.
+/// Tek dosya, 'file' ve 'section' alanlarına göre gruplanır.
+/// </summary>
 public class WordDataLoader : MonoBehaviour
 {
     public static WordDataLoader Instance { get; private set; }
 
-    // Yüklenen tüm file'lar — key: fileId
-    Dictionary<int, FileData> loadedFiles = new Dictionary<int, FileData>();
+    [SerializeField] string masterFileName = "WordData/wordlist";
+
+    List<WordEntry> allWords = new List<WordEntry>();
+    Dictionary<string, List<WordEntry>> wordsByFile = new Dictionary<string, List<WordEntry>>();
+    Dictionary<int, WordEntry> wordsById = new Dictionary<int, WordEntry>();
 
     void Awake()
     {
@@ -16,62 +22,82 @@ public class WordDataLoader : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-        LoadAllFiles();
+        LoadMasterFile();
     }
 
-    void LoadAllFiles()
+    void LoadMasterFile()
     {
-        // Resources/WordData/ altındaki tüm JSON'ları yükle
-        TextAsset[] jsonFiles = Resources.LoadAll<TextAsset>("WordData");
-
-        foreach (var jsonFile in jsonFiles)
+        TextAsset json = Resources.Load<TextAsset>(masterFileName);
+        if (json == null)
         {
-            FileData fileData = JsonUtility.FromJson<FileData>(jsonFile.text);
-            if (fileData != null)
-            {
-                loadedFiles[fileData.fileId] = fileData;
-                Debug.Log($"[WordDataLoader] Yüklendi: File {fileData.fileId} — " +
-                          $"{fileData.GetAllWords().Count} kelime");
-            }
+            Debug.LogError($"[WordDataLoader] Master dosya bulunamadı: Resources/{masterFileName}");
+            return;
         }
 
-        Debug.Log($"[WordDataLoader] Toplam {loadedFiles.Count} dosya yüklendi.");
+        WordListRoot root = JsonUtility.FromJson<WordListRoot>(json.text);
+        if (root?.words == null)
+        {
+            Debug.LogError("[WordDataLoader] JSON parse edilemedi.");
+            return;
+        }
+
+        allWords = root.words;
+
+        // Trim ve gruplama
+        foreach (var w in allWords)
+        {
+            w.english = w.english?.Trim();
+            w.turkishMeaning = w.turkishMeaning?.Trim();
+            w.file = w.file?.Trim();
+            w.section = w.section?.Trim();
+
+            if (!wordsByFile.ContainsKey(w.file))
+                wordsByFile[w.file] = new List<WordEntry>();
+            wordsByFile[w.file].Add(w);
+
+            wordsById[w.id] = w;
+        }
+
+        Debug.Log($"[WordDataLoader] {allWords.Count} kelime yüklendi, {wordsByFile.Count} dosya.");
     }
 
-    // Belirli bir file'ın tüm kelimelerini al
-    public List<WordEntry> GetWordsFromFile(int fileId)
-    {
-        if (loadedFiles.ContainsKey(fileId))
-            return loadedFiles[fileId].GetAllWords();
+    // ─── Erişim Fonksiyonları ───────────────────────────────────────────────
 
-        Debug.LogWarning($"[WordDataLoader] File {fileId} bulunamadı.");
-        return new List<WordEntry>();
+    public List<WordEntry> GetAllWords() => allWords;
+
+    public List<WordEntry> GetWordsFromFile(string fileName)
+    {
+        return wordsByFile.ContainsKey(fileName) ? wordsByFile[fileName] : new List<WordEntry>();
     }
 
-    // Belirli bir file'ın belirli section'ını al
-    public List<WordEntry> GetWordsBySection(int fileId, string sectionId)
+    public List<WordEntry> GetWordsFromFile(int fileNumber)
     {
-        if (loadedFiles.ContainsKey(fileId))
-            return loadedFiles[fileId].GetWordsBySection(sectionId);
-
-        return new List<WordEntry>();
+        return GetWordsFromFile($"File {fileNumber}");
     }
 
-    // Tüm file'ların tüm kelimelerini al (örn. günlük tekrar için)
-    public List<WordEntry> GetAllWords()
+    public List<WordEntry> GetWordsBySection(string sectionName)
     {
-        List<WordEntry> all = new List<WordEntry>();
-        foreach (var file in loadedFiles.Values)
-            all.AddRange(file.GetAllWords());
-        return all;
+        return allWords.Where(w => w.section == sectionName).ToList();
     }
 
-    // Belirli ID'li kelimeyi bul
-    public WordEntry GetWordById(string wordId)
+    public WordEntry GetWordById(int id)
     {
-        foreach (var file in loadedFiles.Values)
-            foreach (var word in file.GetAllWords())
-                if (word.id == wordId) return word;
+        return wordsById.ContainsKey(id) ? wordsById[id] : null;
+    }
+
+    public WordEntry GetWordById(string idStr)
+    {
+        if (int.TryParse(idStr, out int id)) return GetWordById(id);
         return null;
+    }
+
+    public List<string> GetAllFileNames() => wordsByFile.Keys.OrderBy(f => f).ToList();
+
+    public List<string> GetSectionsInFile(string fileName)
+    {
+        return GetWordsFromFile(fileName)
+            .Select(w => w.section)
+            .Distinct()
+            .ToList();
     }
 }

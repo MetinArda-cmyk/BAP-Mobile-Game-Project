@@ -19,6 +19,7 @@ public class DialogueLine
     public string text;          // "James'in cümlesi"
     public string audioFile;     // Resources/Audio/Dialogue/ altındaki dosya
     public string highlightWord; // Altı çizilecek kelime
+    public string highlightWordTurkish; // "fincan / bardak"
 }
 
 [System.Serializable]

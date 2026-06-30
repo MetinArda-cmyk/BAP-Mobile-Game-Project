@@ -7,7 +7,8 @@
       "speakerName": "James",
       "text": "Hi! I am at a cafe. I need a cup.",
       "audioFile": "",
-      "highlightWord": "cup"
+      "highlightWord": "cup",
+      "highlightWordTurkish": "fincan / bardak"
     },
     {
       "speakerName": "James",

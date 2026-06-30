@@ -1,11 +1,17 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Linq;
 
+/// <summary>
+/// Oyuncunun kelime bazlı tüm performansını tutar.
+/// "Hangi kelime, ne zaman, nerede, doğru mu yanlış mı" detaylı kaydedilir.
+/// </summary>
 public class PlayerWordProgress : MonoBehaviour
 {
     public static PlayerWordProgress Instance { get; private set; }
 
     const string SAVE_KEY = "PlayerWordProgress";
+    const int MAX_ATTEMPTS_PER_WORD = 50; // Hafıza şişmesin diye limit
 
     Dictionary<string, WordProgress> progressMap = new Dictionary<string, WordProgress>();
 
@@ -16,6 +22,8 @@ public class PlayerWordProgress : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         LoadProgress();
     }
+
+    // ─── Kayıt / Yükleme ─────────────────────────────────────────────────
 
     void LoadProgress()
     {
@@ -37,6 +45,8 @@ public class PlayerWordProgress : MonoBehaviour
         PlayerPrefs.Save();
     }
 
+    // ─── Kelime Güncelleme ──────────────────────────────────────────────
+
     public void RecordWordSeen(string wordId)
     {
         WordProgress wp = GetOrCreate(wordId);
@@ -45,21 +55,40 @@ public class PlayerWordProgress : MonoBehaviour
         SaveProgress();
     }
 
-    public void RecordCorrect(string wordId)
+    /// <param name="context">Hangi mekanik/sahne/ders: "PointClick_cafe_01", "DialogueChoice_ex02" gibi</param>
+    public void RecordCorrect(string wordId, string context = "unknown")
     {
         WordProgress wp = GetOrCreate(wordId);
         wp.timesCorrect++;
+        AddAttempt(wp, true, context);
         UpdateMasteryLevel(wp);
         SaveProgress();
     }
 
-    public void RecordWrong(string wordId)
+    public void RecordWrong(string wordId, string context = "unknown")
     {
         WordProgress wp = GetOrCreate(wordId);
         wp.timesWrong++;
+        AddAttempt(wp, false, context);
         wp.masteryLevel = Mathf.Max(0, wp.masteryLevel - 1);
         SaveProgress();
     }
+
+    void AddAttempt(WordProgress wp, bool correct, string context)
+    {
+        wp.attempts.Add(new WordAttempt
+        {
+            timestampTicks = System.DateTime.Now.Ticks,
+            wasCorrect = correct,
+            context = context
+        });
+
+        // Limit aş, en eskileri at
+        if (wp.attempts.Count > MAX_ATTEMPTS_PER_WORD)
+            wp.attempts.RemoveAt(0);
+    }
+
+    // ─── Mastery Hesaplama ──────────────────────────────────────────────
 
     void UpdateMasteryLevel(WordProgress wp)
     {
@@ -73,12 +102,14 @@ public class PlayerWordProgress : MonoBehaviour
             wp.masteryLevel = 0;
     }
 
+    // ─── Spaced Repetition ──────────────────────────────────────────────
+
     public List<WordEntry> GetPrioritizedWords(List<WordEntry> words, int maxCount = 10)
     {
         List<(WordEntry word, float priority)> scored = new List<(WordEntry, float)>();
 
         foreach (var word in words)
-            scored.Add((word, CalculatePriority(word.id)));
+            scored.Add((word, CalculatePriority(word.id.ToString())));
 
         scored.Sort((a, b) => b.priority.CompareTo(a.priority));
 
@@ -102,6 +133,8 @@ public class PlayerWordProgress : MonoBehaviour
         return priority;
     }
 
+    // ─── Erişim ───────────────────────────────────────────────────────────
+
     WordProgress GetOrCreate(string wordId)
     {
         if (!progressMap.ContainsKey(wordId))
@@ -118,14 +151,55 @@ public class PlayerWordProgress : MonoBehaviour
         return progressMap.ContainsKey(wordId) ? progressMap[wordId] : null;
     }
 
+    // ─── Designer / Debug Raporlama ─────────────────────────────────────
+
+    // En çok yanlış yapılan kelimeler (zorlanılan kelimeler)
+    public List<WordProgress> GetMostStruggledWords(int count = 10)
+    {
+        return progressMap.Values
+            .Where(wp => wp.timesShown > 0)
+            .OrderByDescending(wp => wp.timesWrong)
+            .ThenBy(wp => wp.AccuracyRate)
+            .Take(count)
+            .ToList();
+    }
+
+    // En iyi bilinen kelimeler
+    public List<WordProgress> GetMasteredWords()
+    {
+        return progressMap.Values.Where(wp => wp.masteryLevel >= 3).ToList();
+    }
+
+    // Genel istatistik özeti
+    public string GetSummaryReport()
+    {
+        int totalSeen = progressMap.Count;
+        int mastered = progressMap.Values.Count(wp => wp.masteryLevel >= 3);
+        int learning = progressMap.Values.Count(wp => wp.masteryLevel == 1 || wp.masteryLevel == 2);
+        int newWords = progressMap.Values.Count(wp => wp.masteryLevel == 0);
+
+        return $"Toplam görülen: {totalSeen} | Ustalaşılan: {mastered} | " +
+               $"Öğreniliyor: {learning} | Yeni: {newWords}";
+    }
+
     public void DebugPrintAll()
     {
-        foreach (var kvp in progressMap)
+        Debug.Log($"[Progress Summary] {GetSummaryReport()}");
+
+        foreach (var wp in progressMap.Values.OrderByDescending(w => w.timesWrong))
         {
-            var wp = kvp.Value;
-            Debug.Log($"[{wp.wordId}] Görüldü:{wp.timesShown} " +
+            Debug.Log($"[Kelime {wp.wordId}] Görüldü:{wp.timesShown} " +
                       $"Doğru:{wp.timesCorrect} Yanlış:{wp.timesWrong} " +
-                      $"Mastery:{wp.masteryLevel} Doğruluk:%{wp.AccuracyRate*100:F0}");
+                      $"Mastery:{wp.masteryLevel} Doğruluk:%{wp.AccuracyRate * 100:F0} " +
+                      $"En zorlandığı yer: {wp.MostProblematicContext()}");
         }
+    }
+
+    public void ResetAllProgress()
+    {
+        progressMap.Clear();
+        PlayerPrefs.DeleteKey(SAVE_KEY);
+        PlayerPrefs.Save();
+        Debug.Log("[Progress] Tüm ilerleme sıfırlandı.");
     }
 }

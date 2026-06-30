@@ -1,51 +1,26 @@
-using UnityEngine;
 using System.Collections.Generic;
 
-// ─── Ham JSON veri sınıfları (Serializable) ───────────────────────────────
+// ─── Designer'ın master JSON formatına uygun veri modeli ───────────────────
 
 [System.Serializable]
 public class WordEntry
 {
-    public string id;
+    public int id;
     public string english;
-    public string turkish;       // Şimdilik boş, designer sonradan doldurur
-    public string partOfSpeech;  // Kalıplarda boş olabilir, normal
+    public string turkishMeaning;
+    public string partOfSpeech;   // null olabilir (kalıplarda)
     public string pronunciation;
+    public string file;           // "File 1"
+    public string section;        // "Vocabulary Bank – Days and numbers"
+
+    // Oyun içi ek alanlar (designer JSON'unda yok, kod tarafında dolduruluyor)
     public string exampleSentence;
-    public string audioFile;     // Resources/Audio/ altındaki dosya adı
-    public string imageFile;     // Resources/Images/ altındaki dosya adı
+    public string audioFile;
+    public string imageFile;
 }
 
 [System.Serializable]
-public class SectionData
+public class WordListRoot
 {
-    public string sectionId;
-    public string sectionName;
     public List<WordEntry> words;
-}
-
-[System.Serializable]
-public class FileData
-{
-    public int fileId;
-    public string fileName;
-    public List<SectionData> sections;
-
-    // Tüm kelimeleri düz liste olarak döndür (section fark etmez)
-    public List<WordEntry> GetAllWords()
-    {
-        List<WordEntry> all = new List<WordEntry>();
-        foreach (var section in sections)
-            all.AddRange(section.words);
-        return all;
-    }
-
-    // Belirli section'ın kelimelerini döndür
-    public List<WordEntry> GetWordsBySection(string sectionId)
-    {
-        foreach (var section in sections)
-            if (section.sectionId == sectionId)
-                return section.words;
-        return new List<WordEntry>();
-    }
 }
