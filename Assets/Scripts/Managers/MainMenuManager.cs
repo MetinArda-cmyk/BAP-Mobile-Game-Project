@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
-using UnityEngine.SceneManagement;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -24,6 +23,9 @@ public class MainMenuManager : MonoBehaviour
     [SerializeField] Button profileButton;
     [SerializeField] Button dialogueButton;
 
+    [Header("Story Mode")]
+    [SerializeField] StoryLevelSelectManager storyLevelSelect;
+
     [Header("Animasyon")]
     [SerializeField] float panelFadeDuration = 0.25f;
 
@@ -31,9 +33,11 @@ public class MainMenuManager : MonoBehaviour
     int currentStreak = 5;
     int totalWordsLearned = 42;
     float xpProgress = 0.6f; // 0-1 arası
-
     void Start()
     {
+        if (storyLevelSelect == null)
+            storyLevelSelect = GetComponent<StoryLevelSelectManager>();
+
         SetupButtons();
         RefreshUI();
         
@@ -43,12 +47,14 @@ public class MainMenuManager : MonoBehaviour
 
     void SetupButtons()
     {
-        playButton?.onClick.AddListener(OnPlayPressed);
+        playButton?.onClick.AddListener(OpenStoryMode);
         dailyReviewButton?.onClick.AddListener(OnDailyReviewPressed);
-        settingsButton?.onClick.AddListener(() => ShowPanel(settingsPanel));
+        settingsButton?.onClick.AddListener(OpenSettings);
         profileButton?.onClick.AddListener(() => ShowPanel(profilePanel));
-        dialogueButton?.onClick.AddListener(() => 
-            SceneManager.LoadScene("DialogueScene"));
+
+        // Mevcut iki ana menü butonunu Story Mode ve Ayarlar olarak kullanır.
+        if (settingsButton == null)
+            dialogueButton?.onClick.AddListener(OpenSettings);
     }
 
     void RefreshUI()
@@ -59,9 +65,27 @@ public class MainMenuManager : MonoBehaviour
         if (xpBarFill) xpBarFill.fillAmount = xpProgress;
     }
 
-    void OnPlayPressed()
+    void OpenStoryMode()
     {
-        SceneManager.LoadScene("WordCardScene");
+        if (storyLevelSelect == null)
+        {
+            Debug.LogError("[MainMenu] StoryLevelSelectManager atanmadı.");
+            return;
+        }
+
+        storyLevelSelect.OpenStoryMode();
+    }
+
+    void OpenSettings()
+    {
+        // Inspector üzerinden özel bir ayarlar paneli atanırsa onu kullanır.
+        if (settingsPanel != null)
+        {
+            ShowPanel(settingsPanel);
+            return;
+        }
+
+        Debug.LogError("[MainMenu] Ayarlar paneli atanmadı.");
     }
 
     void OnDailyReviewPressed()

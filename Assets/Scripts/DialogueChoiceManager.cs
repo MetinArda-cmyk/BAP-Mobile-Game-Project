@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using TMPro;
 using System.Collections;
 using System.Collections.Generic;
+using System.Text.RegularExpressions;
 using UnityEngine.SceneManagement;
 
 public class DialogueChoiceManager : MonoBehaviour
@@ -39,6 +40,7 @@ public class DialogueChoiceManager : MonoBehaviour
     [SerializeField] GameObject completionPanel;
     [SerializeField] TextMeshProUGUI completionText;
     [SerializeField] Button completionBackButton;
+    bool lastAnswerCorrect = false;
 
     [Header("Sabit Butonlar")]
     [SerializeField] Button backButton; // Her zaman görünür kalır
@@ -58,7 +60,6 @@ public class DialogueChoiceManager : MonoBehaviour
     bool continuePressed = false;
     bool choiceMade = false;
     string lastChoiceId = "";
-    bool isQuestionSolved = false; // DEĞİŞİKLİK: out parametresi yerine sınıf değişkeni ekledik
 
     void Awake()
     {
@@ -121,15 +122,14 @@ public class DialogueChoiceManager : MonoBehaviour
             // Soru varsa
             if (exchange.question != null)
             {
-                isQuestionSolved = false; // DEĞİŞİKLİK: Döngü başlamadan sıfırlıyoruz
-                while (!isQuestionSolved)
+                bool questionSolved = false;
+                while (!questionSolved)
                 {
                     yield return StartCoroutine(ShowQuestion(exchange.question));
-                    // DEĞİŞİKLİK: out parametresini kaldırdık, ShowFeedback içeride bu değişkeni değiştirecek
                     yield return StartCoroutine(ShowFeedback(exchange.question));
+                    questionSolved = lastAnswerCorrect;
                 }
 
-                // Temizle
                 if (blankSentencePanel) blankSentencePanel.SetActive(false);
                 if (choicePanel) choicePanel.SetActive(false);
                 if (feedbackPanel) feedbackPanel.SetActive(false);
@@ -197,18 +197,16 @@ public class DialogueChoiceManager : MonoBehaviour
         choiceMade = false;
         lastChoiceId = "";
         yield return new WaitUntil(() => choiceMade);
-
         // Butonları pasif et
         foreach (var btn in choiceButtons) btn.SetDisabled();
     }
 
-    // ─── Feedback Göster 
+    // ─── Feedback Göster
 
-    // DEĞİŞİKLİK: 'out' parametresi kaldırıldı
     IEnumerator ShowFeedback(ChoiceQuestion question)
     {
-        isQuestionSolved = false; // Varsayılan olarak yanlış kabul edelim
         bool isCorrect = lastChoiceId.Trim() == question.correctAnswerId.Trim();
+        lastAnswerCorrect = isCorrect;
 
         // Seçilen butonu renklendir
         for (int i = 0; i < choiceButtons.Count; i++)
@@ -248,19 +246,14 @@ public class DialogueChoiceManager : MonoBehaviour
             }
         }
 
-        // Devam butonunu bekle
+        // Devam butonunu bekle.
         continuePressed = false;
         yield return new WaitUntil(() => continuePressed);
-
         if (feedbackPanel) feedbackPanel.SetActive(false);
 
-        if (isCorrect)
+        if (!isCorrect)
         {
-            isQuestionSolved = true; // DEĞİŞİKLİK: Burada sınıf değişkenini true yapıyoruz
-        }
-        else
-        {
-            // Butonları sıfırla, tekrar dene
+            // Butonları sıfırla, tekrar dene.
             foreach (var btn in choiceButtons) btn.ReEnable();
         }
     }
@@ -319,28 +312,37 @@ public class DialogueChoiceManager : MonoBehaviour
 
     IEnumerator ShowCompletion()
     {
-        yield return new WaitForSeconds(0.5f);
-
         if (completionText)
             completionText.text = $"{lessonData.exchanges.Count} diyalog tamamlandı!";
 
-        if (completionPanel)
+        if (!completionPanel)
         {
-            completionPanel.SetActive(true);
-            CanvasGroup cg = completionPanel.GetComponent<CanvasGroup>();
-            if (cg == null) cg = completionPanel.AddComponent<CanvasGroup>();
-            cg.alpha = 0f;
-            float elapsed = 0f;
-            while (elapsed < 0.4f)
-            {
-                elapsed += Time.deltaTime;
-                cg.alpha = Mathf.Lerp(0f, 1f, elapsed / 0.4f);
-                yield return null;
-            }
-            cg.alpha = 1f;
+            Debug.LogError("[DialogueChoiceManager] Completion Panel Inspector'da atanmamış.");
+            yield break;
         }
 
+        // Paneli hemen görünür yap ve diğer UI elemanlarının üstüne taşı.
+        completionPanel.SetActive(true);
+        completionPanel.transform.SetAsLastSibling();
+
+        CanvasGroup cg = completionPanel.GetComponent<CanvasGroup>();
+        if (cg == null) cg = completionPanel.AddComponent<CanvasGroup>();
+        cg.alpha = 0f;
+        cg.interactable = true;
+        cg.blocksRaycasts = true;
+
+        float elapsed = 0f;
+        const float fadeDuration = 0.4f;
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            cg.alpha = Mathf.Lerp(0f, 1f, elapsed / fadeDuration);
+            yield return null;
+        }
+        cg.alpha = 1f;
+
         PlayerWordProgress.Instance?.SaveProgress();
+        StoryProgress.CompleteActiveLevel();
         Debug.Log("[DialogueChoiceManager] Bölüm tamamlandı!");
     }
 
@@ -354,7 +356,21 @@ public class DialogueChoiceManager : MonoBehaviour
             Debug.LogError($"[DialogueChoiceManager] JSON bulunamadı: Resources/{path}");
             return null;
         }
+
         var data = JsonUtility.FromJson<DialogueChoiceData>(json.text);
+        if (data == null || data.exchanges == null)
+        {
+            Debug.LogError($"[DialogueChoiceManager] JSON verisi okunamadı: Resources/{path}");
+            return null;
+        }
+
+        // Bazı Unity sürümlerinde iç içe JSON verisindeki bu alan boş kalabiliyor.
+        // Doğru cevap kimliğini doğrudan kaynak JSON'dan doğrula.
+        MatchCollection answerIdMatches = Regex.Matches(
+            json.text,
+            "\"correctAnswerId\"\\s*:\\s*\"(?<id>[^\"]+)\""
+        );
+        int questionIndex = 0;
 
         foreach (var ex in data.exchanges)
         {
@@ -363,6 +379,20 @@ public class DialogueChoiceManager : MonoBehaviour
 
             if (ex.question != null)
             {
+                if (string.IsNullOrWhiteSpace(ex.question.correctAnswerId) &&
+                    questionIndex < answerIdMatches.Count)
+                {
+                    ex.question.correctAnswerId = answerIdMatches[questionIndex].Groups["id"].Value;
+                }
+
+                if (string.IsNullOrWhiteSpace(ex.question.correctAnswerId))
+                {
+                    // Geçersiz soru verisi akışı kilitlemesin; bu exchange yalnızca diyalog olarak çalışır.
+                    Debug.LogWarning($"[DialogueChoiceManager] Geçersiz soru atlandı: {ex.exchangeId}");
+                    ex.question = null;
+                    continue;
+                }
+
                 ex.question.correctAnswerId = ex.question.correctAnswerId?.Trim();
                 ex.question.blankSentence = ex.question.blankSentence?.Trim();
                 foreach (var opt in ex.question.options)
@@ -370,6 +400,8 @@ public class DialogueChoiceManager : MonoBehaviour
                     opt.optionId = opt.optionId?.Trim();
                     opt.text = opt.text?.Trim();
                 }
+
+                questionIndex++;
             }
         }
 
@@ -379,6 +411,7 @@ public class DialogueChoiceManager : MonoBehaviour
     void OnBackPressed()
     {
         PlayerWordProgress.Instance?.SaveProgress();
+        StoryProgress.CancelActiveLevel();
         SceneManager.LoadScene("MainScene");
     }
 }

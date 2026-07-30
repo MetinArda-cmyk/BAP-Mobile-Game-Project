@@ -126,12 +126,14 @@ public class LessonManager : MonoBehaviour
         }
 
         PlayerWordProgress.Instance?.SaveProgress();
+        StoryProgress.CompleteActiveLevel();
         Debug.Log("[LessonManager] Bölüm tamamlandı!");
     }
 
     void OnBackPressed()
     {
         PlayerWordProgress.Instance?.SaveProgress();
+        StoryProgress.CancelActiveLevel();
         SceneManager.LoadScene("MainScene");
     }
 }
