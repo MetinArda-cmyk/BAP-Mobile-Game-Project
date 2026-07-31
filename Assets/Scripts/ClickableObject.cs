@@ -18,6 +18,7 @@ public class ClickableObject : MonoBehaviour
 
     bool isInteractable = false;
     System.Action<string> onClickCallback;
+    Coroutine hintPulseCoroutine;
 
     void Awake()
     {
@@ -56,10 +57,20 @@ public class ClickableObject : MonoBehaviour
     {
         if (glowEffect != null) glowEffect.SetActive(show);
 
-        if (objectImage != null)
-            objectImage.color = show ? hintColor : normalColor;
+        if (hintPulseCoroutine != null)
+        {
+            StopCoroutine(hintPulseCoroutine);
+            hintPulseCoroutine = null;
+        }
 
-        if (show) StartCoroutine(PulseHint());
+        if (!show)
+        {
+            if (objectImage != null) objectImage.color = normalColor;
+            return;
+        }
+
+        if (objectImage != null) objectImage.color = hintColor;
+        hintPulseCoroutine = StartCoroutine(PulseHint());
     }
 
     public void ShowCorrect()
@@ -94,7 +105,7 @@ public class ClickableObject : MonoBehaviour
 
     IEnumerator PulseHint()
     {
-        while (glowEffect != null && glowEffect.activeSelf)
+        while (true)
         {
             float elapsed = 0f;
             float duration = 0.8f;
@@ -108,7 +119,6 @@ public class ClickableObject : MonoBehaviour
             }
         }
 
-        if (objectImage) objectImage.color = normalColor;
     }
 
     IEnumerator CorrectAnimation()

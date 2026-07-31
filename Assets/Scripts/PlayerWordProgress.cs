@@ -23,7 +23,7 @@ public class PlayerWordProgress : MonoBehaviour
         LoadProgress();
     }
 
-    // ─── Kayıt / Yükleme ─────────────────────────────────────────────────
+    // ─── Kayıt / Yükleme 
 
     void LoadProgress()
     {
@@ -45,7 +45,7 @@ public class PlayerWordProgress : MonoBehaviour
         PlayerPrefs.Save();
     }
 
-    // ─── Kelime Güncelleme ──────────────────────────────────────────────
+    // ─── Kelime Güncelleme
 
     public void RecordWordSeen(string wordId)
     {
@@ -88,7 +88,7 @@ public class PlayerWordProgress : MonoBehaviour
             wp.attempts.RemoveAt(0);
     }
 
-    // ─── Mastery Hesaplama ──────────────────────────────────────────────
+    // ─── Mastery Hesaplama 
 
     void UpdateMasteryLevel(WordProgress wp)
     {
@@ -102,7 +102,7 @@ public class PlayerWordProgress : MonoBehaviour
             wp.masteryLevel = 0;
     }
 
-    // ─── Spaced Repetition ──────────────────────────────────────────────
+    // ─── Spaced Repetition 
 
     public List<WordEntry> GetPrioritizedWords(List<WordEntry> words, int maxCount = 10)
     {
@@ -133,7 +133,7 @@ public class PlayerWordProgress : MonoBehaviour
         return priority;
     }
 
-    // ─── Erişim ───────────────────────────────────────────────────────────
+    // ─── Erişim
 
     WordProgress GetOrCreate(string wordId)
     {
