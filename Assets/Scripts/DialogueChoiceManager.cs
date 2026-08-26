@@ -10,6 +10,7 @@ public class DialogueChoiceManager : MonoBehaviour
 {
     [Header("Ders")]
     [SerializeField] string lessonJsonFile = "DialogueLessons/cafe_dialogue_01";
+    [SerializeField] bool runLessonOnStart = true;
 
     [Header("Karakterler")]
     [SerializeField] RectTransform waiterTransform;
@@ -83,11 +84,14 @@ public class DialogueChoiceManager : MonoBehaviour
 
     void Start()
     {
-        if (backButton) backButton.onClick.AddListener(OnBackPressed);
-        if (completionBackButton) completionBackButton.onClick.AddListener(OnBackPressed);
         if (continueButton) continueButton.onClick.AddListener(() => continuePressed = true);
 
-        StartCoroutine(RunLesson());
+        if (runLessonOnStart)
+        {
+            if (backButton) backButton.onClick.AddListener(OnBackPressed);
+            if (completionBackButton) completionBackButton.onClick.AddListener(OnBackPressed);
+            StartCoroutine(RunLesson());
+        }
     }
 
     void HideGameUI()
@@ -111,33 +115,44 @@ public class DialogueChoiceManager : MonoBehaviour
 
         foreach (var exchange in lessonData.exchanges)
         {
-            // Diyalog turları
+            yield return StartCoroutine(PlayExchange(exchange));
+        }
+
+        Debug.Log("[DialogueChoiceManager] Tüm exchangeler bitti, completion açılıyor.");
+        yield return StartCoroutine(ShowCompletion());
+    }
+
+    /// <summary>
+    /// Tek bir diyalog adımını oynatır. Airport gibi birden fazla mekaniği
+    /// aynı akışta kullanan ders yöneticileri bu metodu çağırabilir.
+    /// </summary>
+    public IEnumerator PlayExchange(DialogueExchange exchange)
+    {
+        if (exchange == null) yield break;
+
+        if (exchange.turns != null)
+        {
             foreach (var turn in exchange.turns)
             {
                 yield return StartCoroutine(ShowDialogueTurn(turn));
                 yield return StartCoroutine(WaitForTap());
                 if (dialoguePanel) dialoguePanel.SetActive(false);
             }
-
-            // Soru varsa
-            if (exchange.question != null)
-            {
-                bool questionSolved = false;
-                while (!questionSolved)
-                {
-                    yield return StartCoroutine(ShowQuestion(exchange.question));
-                    yield return StartCoroutine(ShowFeedback(exchange.question));
-                    questionSolved = lastAnswerCorrect;
-                }
-
-                if (blankSentencePanel) blankSentencePanel.SetActive(false);
-                if (choicePanel) choicePanel.SetActive(false);
-                if (feedbackPanel) feedbackPanel.SetActive(false);
-            }
         }
 
-        Debug.Log("[DialogueChoiceManager] Tüm exchangeler bitti, completion açılıyor.");
-        yield return StartCoroutine(ShowCompletion());
+        if (exchange.question == null) yield break;
+
+        bool questionSolved = false;
+        while (!questionSolved)
+        {
+            yield return StartCoroutine(ShowQuestion(exchange.question));
+            yield return StartCoroutine(ShowFeedback(exchange.question));
+            questionSolved = lastAnswerCorrect;
+        }
+
+        if (blankSentencePanel) blankSentencePanel.SetActive(false);
+        if (choicePanel) choicePanel.SetActive(false);
+        if (feedbackPanel) feedbackPanel.SetActive(false);
     }
 
     // ─── Diyalog Turu 
@@ -147,9 +162,9 @@ public class DialogueChoiceManager : MonoBehaviour
         if (dialoguePanel) dialoguePanel.SetActive(true);
         if (continueHint) continueHint.SetActive(false);
 
-        bool isWaiter = turn.speaker.ToLower() == "waiter";
-        HighlightSpeaker(isWaiter);
-        if (speakerNameText) speakerNameText.text = isWaiter ? "Garson" : "James";
+        bool isNpc = !string.Equals(turn.speaker, "james", System.StringComparison.OrdinalIgnoreCase);
+        HighlightSpeaker(isNpc);
+        if (speakerNameText) speakerNameText.text = GetSpeakerDisplayName(turn.speaker);
 
         if (!string.IsNullOrEmpty(turn.audioFile))
         {
@@ -165,6 +180,13 @@ public class DialogueChoiceManager : MonoBehaviour
     {
         if (waiterImage) waiterImage.color = waiterSpeaking ? Color.white : new Color(0.6f, 0.6f, 0.6f);
         if (jamesImage) jamesImage.color = waiterSpeaking ? new Color(0.6f, 0.6f, 0.6f) : Color.white;
+    }
+
+    string GetSpeakerDisplayName(string speaker)
+    {
+        if (string.Equals(speaker, "waiter", System.StringComparison.OrdinalIgnoreCase)) return "Garson";
+        if (string.Equals(speaker, "james", System.StringComparison.OrdinalIgnoreCase)) return "James";
+        return string.IsNullOrWhiteSpace(speaker) ? "" : speaker.Trim();
     }
 
     // ─── Soru Göster

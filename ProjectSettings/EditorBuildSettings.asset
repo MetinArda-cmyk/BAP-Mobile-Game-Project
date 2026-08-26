@@ -14,6 +14,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/DialogueScene.unity
     guid: 0542526116b77ac4e8b6dab570ffc8fc
+  - enabled: 1
+    path: Assets/Scenes/AirportArrivalScene.unity
+    guid: 6e4d895bec71ffa4985b1e5415c86386
+  - enabled: 1
+    path: Assets/Scenes/AirportNumbersScene.unity
+    guid: 04e18f3c9f4836d4ba079719c3f824dc
+  - enabled: 1
+    path: Assets/Scenes/AirportInternationalScene.unity
+    guid: d78c86337e0473741b6d8ed3dc65d8b1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

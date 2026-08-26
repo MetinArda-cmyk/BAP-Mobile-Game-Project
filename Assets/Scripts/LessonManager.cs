@@ -84,6 +84,18 @@ public class LessonManager : MonoBehaviour
         if (json == null) { /* ... */ return null; }
     
         LessonData data = JsonUtility.FromJson<LessonData>(json.text);
+
+        // Bu yönetici yalnızca intro + tasks biçimindeki eski point-and-click
+        // derslerini çalıştırır. Airport gibi steps biçimindeki dersler
+        // SequencedLessonManager ile açılmalıdır.
+        if (data == null || data.tasks == null)
+        {
+            Debug.LogError(
+                $"[LessonManager] Bu JSON point-and-click ders formatında değil: {path}. " +
+                "Airport derslerinde SequencedLessonManager kullanın."
+            );
+            return null;
+        }
     
         // Tüm string'leri temizle
         foreach (var task in data.tasks)

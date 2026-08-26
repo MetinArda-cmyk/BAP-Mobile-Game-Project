@@ -1,0 +1,14 @@
+{
+  "lessonId": "airport_02",
+  "lessonName": "Airport 2 — Flight Numbers",
+  "completionMessage": "AIRPORT 2 COMPLETE\n\nNext: International Arrivals",
+  "steps": [
+    { "type": "matching", "matching": { "roundId": "numbers_00_05", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [8, 9, 10, 11, 12, 13] } },
+    { "type": "matching", "matching": { "roundId": "numbers_06_10", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [14, 15, 16, 17, 18] } },
+    { "type": "matching", "matching": { "roundId": "numbers_11_15", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [19, 20, 21, 22, 23] } },
+    { "type": "matching", "matching": { "roundId": "numbers_16_20", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [24, 25, 26, 27, 28] } },
+    { "type": "matching", "matching": { "roundId": "numbers_21_50", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [29, 30, 31, 32, 33, 34] } },
+    { "type": "matching", "matching": { "roundId": "numbers_59_72", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [35, 36, 37, 38, 39] } },
+    { "type": "matching", "matching": { "roundId": "numbers_80_100", "instruction": "Match the English numbers with their Turkish meanings.", "wordIds": [40, 41, 42, 43, 44] } }
+  ]
+}

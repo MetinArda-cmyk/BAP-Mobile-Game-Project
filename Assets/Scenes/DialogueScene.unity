@@ -2944,6 +2944,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueChoiceManager
   lessonJsonFile: Lessons/Dialogue/cafe_dialogue_01
+  runLessonOnStart: 1
   waiterTransform: {fileID: 1480168046}
   jamesTransform: {fileID: 1074684983}
   waiterImage: {fileID: 1480168047}

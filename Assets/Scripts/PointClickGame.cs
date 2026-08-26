@@ -24,6 +24,7 @@ public class PointClickGame : MonoBehaviour
     AudioSource audioSource;
 
     string currentTargetId;
+    string currentWordId;
     int wrongAttempts = 0;
     System.Action onTaskComplete;
     bool taskActive = false;
@@ -43,6 +44,7 @@ public class PointClickGame : MonoBehaviour
         
         onTaskComplete = onComplete;
         currentTargetId = task.targetObjectId;
+        currentWordId = task.wordId;
         wrongAttempts = 0;
         taskActive = true;           
         processingClick = false;
@@ -111,7 +113,7 @@ public class PointClickGame : MonoBehaviour
             feedbackText.color = new Color(0.2f, 0.8f, 0.2f);
         }
 
-        PlayerWordProgress.Instance?.RecordCorrect(objectId);
+        PlayerWordProgress.Instance?.RecordCorrect(currentWordId, "PointClick");
 
         yield return new WaitForSeconds(feedbackDuration);
         Debug.Log($"[HandleCorrect] Bekleme bitti. generation: {generation}, taskGeneration: {taskGeneration}");
@@ -155,7 +157,7 @@ public class PointClickGame : MonoBehaviour
         if (wrongAttempts >= maxWrongAttempts)
             ShowHintOnTarget();
 
-        PlayerWordProgress.Instance?.RecordWrong(currentTargetId);
+        PlayerWordProgress.Instance?.RecordWrong(currentWordId, "PointClick");
 
         yield return new WaitForSeconds(feedbackDuration);
 

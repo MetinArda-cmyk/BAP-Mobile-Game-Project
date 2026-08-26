@@ -1,0 +1,268 @@
+using System.Collections;
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+/// <summary>
+/// WordData/wordlist.json içindeki kelimeleri İngilizce-Türkçe eşleştirir.
+/// Butonlar sahnede elle tasarlanır; bu sınıf yalnızca metinleri ve oyunun
+/// çalışma durumunu yönetir.
+/// </summary>
+public class WordMatchingGame : MonoBehaviour
+{
+    [Header("Panel")]
+    [SerializeField] GameObject matchingPanel;
+    [SerializeField] TextMeshProUGUI instructionText;
+
+    [Header("Butonlar")]
+    [SerializeField] List<Button> englishButtons = new List<Button>();
+    [SerializeField] List<Button> turkishButtons = new List<Button>();
+
+    [Header("Renkler")]
+    [SerializeField] Color normalColor = Color.white;
+    [SerializeField] Color selectedColor = new Color(1f, 0.9f, 0.35f);
+    [SerializeField] Color correctColor = new Color(0.45f, 0.9f, 0.45f);
+    [SerializeField] Color wrongColor = new Color(0.95f, 0.4f, 0.4f);
+    [SerializeField] float wrongFeedbackDuration = 0.5f;
+
+    readonly Dictionary<Button, string> englishIds = new Dictionary<Button, string>();
+    readonly Dictionary<Button, string> turkishIds = new Dictionary<Button, string>();
+    readonly Dictionary<string, Button> englishById = new Dictionary<string, Button>();
+    readonly Dictionary<string, Button> turkishById = new Dictionary<string, Button>();
+
+    string selectedEnglishId;
+    string selectedTurkishId;
+    int matchedCount;
+    int pairCount;
+    bool roundComplete;
+    bool resolvingPair;
+    string currentContext;
+
+    class ResolvedPair
+    {
+        public string id;
+        public string english;
+        public string turkish;
+    }
+
+    void Awake()
+    {
+        if (matchingPanel != null) matchingPanel.SetActive(false);
+    }
+
+    public IEnumerator PlayRound(MatchingRound round, string context)
+    {
+        if (!PrepareRound(round, context)) yield break;
+
+        while (!roundComplete)
+            yield return null;
+
+        if (matchingPanel != null) matchingPanel.SetActive(false);
+    }
+
+    bool PrepareRound(MatchingRound round, string context)
+    {
+        bool hasWordIds = round != null && round.wordIds != null && round.wordIds.Count > 0;
+        bool hasCustomPairs = round != null && round.customPairs != null && round.customPairs.Count > 0;
+        if (round == null || (!hasWordIds && !hasCustomPairs))
+        {
+            Debug.LogError("[WordMatchingGame] Eşleştirme turu boş.");
+            return false;
+        }
+
+        if (WordDataLoader.Instance == null)
+        {
+            Debug.LogError("[WordMatchingGame] WordDataLoader bulunamadı.");
+            return false;
+        }
+
+        List<ResolvedPair> pairs = ResolvePairs(round);
+        if (pairs == null || pairs.Count == 0) return false;
+
+        pairCount = pairs.Count;
+        if (englishButtons.Count < pairCount || turkishButtons.Count < pairCount)
+        {
+            Debug.LogError($"[WordMatchingGame] Bu tur için {pairCount} İngilizce ve {pairCount} Türkçe buton gerekli.");
+            return false;
+        }
+
+        currentContext = context;
+        roundComplete = false;
+        resolvingPair = false;
+        matchedCount = 0;
+        selectedEnglishId = null;
+        selectedTurkishId = null;
+        englishIds.Clear();
+        turkishIds.Clear();
+        englishById.Clear();
+        turkishById.Clear();
+
+        if (matchingPanel != null) matchingPanel.SetActive(true);
+        if (instructionText != null)
+            instructionText.text = string.IsNullOrWhiteSpace(round.instruction)
+                ? "Match the English words with their Turkish meanings."
+                : round.instruction;
+
+        List<ResolvedPair> englishOrder = new List<ResolvedPair>(pairs);
+        List<ResolvedPair> turkishOrder = new List<ResolvedPair>(pairs);
+        Shuffle(englishOrder);
+        Shuffle(turkishOrder);
+
+        SetupButtons(englishButtons, englishOrder, true);
+        SetupButtons(turkishButtons, turkishOrder, false);
+        SetUnusedButtonsInactive(englishButtons, pairCount);
+        SetUnusedButtonsInactive(turkishButtons, pairCount);
+        return true;
+    }
+
+    List<ResolvedPair> ResolvePairs(MatchingRound round)
+    {
+        List<ResolvedPair> pairs = new List<ResolvedPair>();
+
+        if (round.wordIds != null)
+        {
+            foreach (int wordId in round.wordIds)
+            {
+                WordEntry word = WordDataLoader.Instance.GetWordById(wordId);
+                if (word == null)
+                {
+                    Debug.LogError($"[WordMatchingGame] wordlist içinde kelime bulunamadı: {wordId}");
+                    continue;
+                }
+                pairs.Add(new ResolvedPair { id = wordId.ToString(), english = word.english, turkish = word.turkishMeaning });
+            }
+        }
+
+        if (round.customPairs != null)
+        {
+            foreach (MatchingPairOverride pair in round.customPairs)
+            {
+                if (pair == null || string.IsNullOrWhiteSpace(pair.pairId) ||
+                    string.IsNullOrWhiteSpace(pair.english) || string.IsNullOrWhiteSpace(pair.turkish))
+                {
+                    Debug.LogError("[WordMatchingGame] Geçersiz özel eşleştirme çifti.");
+                    continue;
+                }
+                pairs.Add(new ResolvedPair { id = pair.pairId, english = pair.english, turkish = pair.turkish });
+            }
+        }
+        return pairs;
+    }
+
+    void SetupButtons(List<Button> buttons, List<ResolvedPair> pairs, bool isEnglish)
+    {
+        for (int i = 0; i < pairs.Count; i++)
+        {
+            Button button = buttons[i];
+            ResolvedPair pair = pairs[i];
+            button.gameObject.SetActive(true);
+            button.interactable = true;
+            SetButtonColor(button, normalColor);
+            SetButtonText(button, isEnglish ? pair.english : pair.turkish);
+            button.onClick.RemoveAllListeners();
+
+            if (isEnglish)
+            {
+                englishIds[button] = pair.id;
+                englishById[pair.id] = button;
+                button.onClick.AddListener(() => SelectEnglish(pair.id));
+            }
+            else
+            {
+                turkishIds[button] = pair.id;
+                turkishById[pair.id] = button;
+                button.onClick.AddListener(() => SelectTurkish(pair.id));
+            }
+        }
+    }
+
+    void SetUnusedButtonsInactive(List<Button> buttons, int firstUnusedIndex)
+    {
+        for (int i = firstUnusedIndex; i < buttons.Count; i++)
+            buttons[i].gameObject.SetActive(false);
+    }
+
+    void SelectEnglish(string wordId)
+    {
+        if (resolvingPair || roundComplete) return;
+        selectedEnglishId = wordId;
+        RefreshSelectionColors();
+        TryResolvePair();
+    }
+
+    void SelectTurkish(string wordId)
+    {
+        if (resolvingPair || roundComplete) return;
+        selectedTurkishId = wordId;
+        RefreshSelectionColors();
+        TryResolvePair();
+    }
+
+    void TryResolvePair()
+    {
+        if (string.IsNullOrEmpty(selectedEnglishId) || string.IsNullOrEmpty(selectedTurkishId)) return;
+
+        if (selectedEnglishId == selectedTurkishId)
+        {
+            SetButtonColor(englishById[selectedEnglishId], correctColor);
+            SetButtonColor(turkishById[selectedTurkishId], correctColor);
+            englishById[selectedEnglishId].interactable = false;
+            turkishById[selectedTurkishId].interactable = false;
+            PlayerWordProgress.Instance?.RecordCorrect(selectedEnglishId, currentContext);
+
+            matchedCount++;
+            selectedEnglishId = null;
+            selectedTurkishId = null;
+            if (matchedCount >= pairCount) roundComplete = true;
+            return;
+        }
+
+        StartCoroutine(ShowWrongPair());
+    }
+
+    IEnumerator ShowWrongPair()
+    {
+        resolvingPair = true;
+        SetButtonColor(englishById[selectedEnglishId], wrongColor);
+        SetButtonColor(turkishById[selectedTurkishId], wrongColor);
+        PlayerWordProgress.Instance?.RecordWrong(selectedEnglishId, currentContext);
+        yield return new WaitForSeconds(wrongFeedbackDuration);
+
+        selectedEnglishId = null;
+        selectedTurkishId = null;
+        RefreshSelectionColors();
+        resolvingPair = false;
+    }
+
+    void RefreshSelectionColors()
+    {
+        foreach (Button button in englishIds.Keys)
+            if (button.interactable) SetButtonColor(button, englishIds[button] == selectedEnglishId ? selectedColor : normalColor);
+        foreach (Button button in turkishIds.Keys)
+            if (button.interactable) SetButtonColor(button, turkishIds[button] == selectedTurkishId ? selectedColor : normalColor);
+    }
+
+    void SetButtonText(Button button, string value)
+    {
+        TextMeshProUGUI text = button.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (text != null) text.text = value;
+    }
+
+    void SetButtonColor(Button button, Color color)
+    {
+        Image image = button.GetComponent<Image>();
+        if (image != null) image.color = color;
+    }
+
+    void Shuffle(List<ResolvedPair> values)
+    {
+        for (int i = values.Count - 1; i > 0; i--)
+        {
+            int swapIndex = Random.Range(0, i + 1);
+            ResolvedPair temporary = values[i];
+            values[i] = values[swapIndex];
+            values[swapIndex] = temporary;
+        }
+    }
+}
