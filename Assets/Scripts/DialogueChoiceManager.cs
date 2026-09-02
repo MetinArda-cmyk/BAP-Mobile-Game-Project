@@ -50,6 +50,12 @@ public class DialogueChoiceManager : MonoBehaviour
     [SerializeField] float typewriterSpeed = 0.04f;
     [SerializeField] float slideInDuration = 0.4f;
 
+    [Header("Karakter Davranışı")]
+    [Tooltip("Kapalıysa karakterler ekran dışından kayarak girmez; Inspector'daki konumlarında kalır.")]
+    [SerializeField] bool animateCharacterEntrance = true;
+    [Tooltip("Kapalıysa konuşmayan karakter solgunlaştırılmaz.")]
+    [SerializeField] bool dimInactiveSpeaker = true;
+
     DialogueChoiceData lessonData;
     AudioSource audioSource;
 
@@ -70,13 +76,15 @@ public class DialogueChoiceManager : MonoBehaviour
         {
             waiterOnscreen = waiterTransform.localPosition;
             waiterOffscreen = waiterOnscreen + new Vector3(-Screen.width * 0.6f, 0f, 0f);
-            waiterTransform.localPosition = waiterOffscreen;
+            if (animateCharacterEntrance)
+                waiterTransform.localPosition = waiterOffscreen;
         }
         if (jamesTransform != null)
         {
             jamesOnscreen = jamesTransform.localPosition;
             jamesOffscreen = jamesOnscreen + new Vector3(Screen.width * 0.6f, 0f, 0f);
-            jamesTransform.localPosition = jamesOffscreen;
+            if (animateCharacterEntrance)
+                jamesTransform.localPosition = jamesOffscreen;
         }
 
         HideGameUI();
@@ -110,8 +118,11 @@ public class DialogueChoiceManager : MonoBehaviour
         lessonData = LoadLesson(lessonJsonFile);
         if (lessonData == null) yield break;
 
-        yield return StartCoroutine(SlideIn(waiterTransform, waiterOffscreen, waiterOnscreen));
-        yield return StartCoroutine(SlideIn(jamesTransform, jamesOffscreen, jamesOnscreen));
+        if (animateCharacterEntrance)
+        {
+            yield return StartCoroutine(SlideIn(waiterTransform, waiterOffscreen, waiterOnscreen));
+            yield return StartCoroutine(SlideIn(jamesTransform, jamesOffscreen, jamesOnscreen));
+        }
 
         foreach (var exchange in lessonData.exchanges)
         {
@@ -178,6 +189,13 @@ public class DialogueChoiceManager : MonoBehaviour
 
     void HighlightSpeaker(bool waiterSpeaking)
     {
+        if (!dimInactiveSpeaker)
+        {
+            if (waiterImage) waiterImage.color = Color.white;
+            if (jamesImage) jamesImage.color = Color.white;
+            return;
+        }
+
         if (waiterImage) waiterImage.color = waiterSpeaking ? Color.white : new Color(0.6f, 0.6f, 0.6f);
         if (jamesImage) jamesImage.color = waiterSpeaking ? new Color(0.6f, 0.6f, 0.6f) : Color.white;
     }
