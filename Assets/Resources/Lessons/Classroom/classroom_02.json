@@ -1,0 +1,247 @@
+{
+  "lessonId": "classroom_02_class_schedule",
+  "lessonName": "Classroom 2 — Class Schedule",
+  "completionMessage": "Classroom 2 — Class Schedule complete.",
+  "steps": [
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "classroom_02_days_1",
+        "instruction": "Match the days with their Turkish meanings.",
+        "wordIds": [1, 2, 3, 4]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "classroom_02_days_2",
+        "instruction": "Match the days with their Turkish meanings.",
+        "wordIds": [5, 6, 7]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_1",
+        "turns": [
+          { "speaker": "Priya", "text": "James, you don’t have a worksheet.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: James, you don’t have a worksheet.",
+          "correctAnswerId": "classroom_02_q1_b",
+          "explanation": "Bir çalışma kâğıdı istemek için ‘Can I have a copy, please?’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q1_a", "text": "What page is it?" },
+            { "optionId": "classroom_02_q1_b", "text": "Can I have a copy, please?" },
+            { "optionId": "classroom_02_q1_c", "text": "I don’t know." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_1",
+        "turns": [
+          { "speaker": "Priya", "text": "Of course. Here you are.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_2",
+        "turns": [
+          { "speaker": "Priya", "text": "Do you need some help with the exercise?", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: Do you need some help with the exercise?",
+          "correctAnswerId": "classroom_02_q2_b",
+          "explanation": "Yardım istemek için ‘Can you help me, please?’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q2_a", "text": "I don’t know." },
+            { "optionId": "classroom_02_q2_b", "text": "Can you help me, please?" },
+            { "optionId": "classroom_02_q2_c", "text": "Sorry I’m late." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_2",
+        "turns": [
+          { "speaker": "Priya", "text": "Of course.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_3",
+        "turns": [
+          { "speaker": "Priya", "text": "Is there a word you want to ask about?", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: Is there a word you want to ask about?",
+          "correctAnswerId": "classroom_02_q3_b",
+          "explanation": "Bir kelimenin İngilizcesini sormak için ‘How do you say … in English?’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q3_a", "text": "How do you spell it?" },
+            { "optionId": "classroom_02_q3_b", "text": "How do you say “kalem” in English?" },
+            { "optionId": "classroom_02_q3_c", "text": "What page is it?" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_3",
+        "turns": [
+          { "speaker": "Priya", "text": "Pencil.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_4",
+        "turns": [
+          { "speaker": "Priya", "text": "The word is “pencil”.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: The word is “pencil”.",
+          "correctAnswerId": "classroom_02_q4_b",
+          "explanation": "Bir kelimenin harflerini sormak için ‘How do you spell it?’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q4_a", "text": "Can you have a copy, please?" },
+            { "optionId": "classroom_02_q4_b", "text": "How do you spell it?" },
+            { "optionId": "classroom_02_q4_c", "text": "What page is it?" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_4",
+        "turns": [
+          { "speaker": "Priya", "text": "P-E-N-C-I-L.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_5",
+        "turns": [
+          { "speaker": "Priya", "text": "James, what’s the answer to question three?", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: James, what’s the answer to question three?",
+          "correctAnswerId": "classroom_02_q5_a",
+          "explanation": "Cevabı bilmediğini belirtmek için ‘I don’t know.’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q5_a", "text": "I don’t know." },
+            { "optionId": "classroom_02_q5_b", "text": "What page is it?" },
+            { "optionId": "classroom_02_q5_c", "text": "Can I have a copy, please?" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_6",
+        "turns": [
+          { "speaker": "Priya", "text": "Is everything clear?", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: Is everything clear?",
+          "correctAnswerId": "classroom_02_q6_b",
+          "explanation": "Anlamadığını belirtmek için ‘I don’t understand.’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q6_a", "text": "I don’t know." },
+            { "optionId": "classroom_02_q6_b", "text": "I don’t understand." },
+            { "optionId": "classroom_02_q6_c", "text": "How do you spell it?" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_6",
+        "turns": [
+          { "speaker": "Priya", "text": "OK. I’ll explain it again.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_7",
+        "turns": [
+          { "speaker": "Priya", "text": "Open your books, go to page 84, and look at exercise A.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Priya: Open your books, go to page 84, and look at exercise A.",
+          "correctAnswerId": "classroom_02_q7_c",
+          "explanation": "Bir yönergenin tekrarını istemek için ‘Sorry, can you repeat that, please?’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q7_a", "text": "I don’t understand." },
+            { "optionId": "classroom_02_q7_b", "text": "How do you spell it?" },
+            { "optionId": "classroom_02_q7_c", "text": "Sorry, can you repeat that, please?" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_7",
+        "turns": [
+          { "speaker": "Priya", "text": "Of course.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_question_8",
+        "turns": [
+          { "speaker": "Luca", "text": "We need to open our books.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Luca: We need to open our books.",
+          "correctAnswerId": "classroom_02_q8_b",
+          "explanation": "Sayfayı sormak için ‘What page is it?’ denir.",
+          "options": [
+            { "optionId": "classroom_02_q8_a", "text": "Can you help me, please?" },
+            { "optionId": "classroom_02_q8_b", "text": "What page is it?" },
+            { "optionId": "classroom_02_q8_c", "text": "I don’t know." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_reply_8",
+        "turns": [
+          { "speaker": "Luca", "text": "Page 84.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_02_end",
+        "turns": [
+          { "speaker": "Priya", "text": "OK, everyone. Let’s start the lesson.", "audioFile": "" }
+        ]
+      }
+    }
+  ]
+}
