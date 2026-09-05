@@ -1,0 +1,188 @@
+{
+  "lessonId": "classroom_01_first_day",
+  "lessonName": "Classroom 1 — First Day",
+  "completionMessage": "Now let’s look at your class schedule.",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_welcome",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Welcome to Beykoz ___.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Welcome to Beykoz ___.",
+          "correctAnswerId": "classroom_01_welcome_c",
+          "explanation": "Beykoz bir üniversitedir. Doğru kelime university.",
+          "options": [
+            {
+              "optionId": "classroom_01_welcome_a",
+              "text": "airport"
+            },
+            {
+              "optionId": "classroom_01_welcome_b",
+              "text": "hotel"
+            },
+            {
+              "optionId": "classroom_01_welcome_c",
+              "text": "university"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "129",
+        "english": "board",
+        "turkish": "tahta",
+        "targetObjectId": "board_object",
+        "taskInstruction": "Find the board.",
+        "taskInstructionTR": "Tahtayı bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "130",
+        "english": "chair",
+        "turkish": "sandalye",
+        "targetObjectId": "chair_object",
+        "taskInstruction": "Find the chair.",
+        "taskInstructionTR": "Sandalyeyi bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "132",
+        "english": "desk",
+        "turkish": "sıra / çalışma masası",
+        "targetObjectId": "desk_object",
+        "taskInstruction": "Find the desk.",
+        "taskInstructionTR": "Sırayı bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "133",
+        "english": "door",
+        "turkish": "kapı",
+        "targetObjectId": "door_object",
+        "taskInstruction": "Find the door.",
+        "taskInstructionTR": "Kapıyı bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "135",
+        "english": "screen",
+        "turkish": "ekran",
+        "targetObjectId": "screen_object",
+        "taskInstruction": "Find the screen.",
+        "taskInstructionTR": "Ekranı bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "138",
+        "english": "window",
+        "turkish": "pencere",
+        "targetObjectId": "window_object",
+        "taskInstruction": "Find the window.",
+        "taskInstructionTR": "Pencereyi bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "classroom_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [
+          131,
+          134,
+          136,
+          137
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "classroom_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [
+          180,
+          184,
+          185,
+          187
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "classroom_01_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [
+          192,
+          193,
+          196,
+          204
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "classroom_01_round_4",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [
+          197,
+          198,
+          200,
+          202
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_end",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Now let’s look at your class schedule.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}
