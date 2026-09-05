@@ -23,6 +23,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/AirportInternationalScene.unity
     guid: d78c86337e0473741b6d8ed3dc65d8b1
+  - enabled: 1
+    path: Assets/Scenes/ClassroomFirstDayScene.unity
+    guid: 033d10cf16fb482b93377e59e8335a2e
+  - enabled: 1
+    path: Assets/Scenes/ClassroomInClassScene.unity
+    guid: b093e2242b254e33bfdbb4f92abf17c2
+  - enabled: 1
+    path: Assets/Scenes/ClassroomScheduleScene.unity
+    guid: 23da0246bf4346728635524e2afe112f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
