@@ -211,10 +211,10 @@
       "dialogue": {
         "exchangeId": "classroom_02_question_8",
         "turns": [
-          { "speaker": "Luca", "text": "We need to open our books.", "audioFile": "" }
+          { "speaker": "Amina", "text": "We need to open our books.", "audioFile": "" }
         ],
         "question": {
-          "blankSentence": "Luca: We need to open our books.",
+          "blankSentence": "Amina: We need to open our books.",
           "correctAnswerId": "classroom_02_q8_b",
           "explanation": "Sayfayı sormak için ‘What page is it?’ denir.",
           "options": [
@@ -230,7 +230,7 @@
       "dialogue": {
         "exchangeId": "classroom_02_reply_8",
         "turns": [
-          { "speaker": "Luca", "text": "Page 84.", "audioFile": "" }
+          { "speaker": "Amina", "text": "Page 84.", "audioFile": "" }
         ]
       }
     },
