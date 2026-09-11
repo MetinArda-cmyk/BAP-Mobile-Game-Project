@@ -1,0 +1,109 @@
+{
+  "lessonId": "dormitory_02_around_building",
+  "lessonName": "Dormitory 2 — Around the Building",
+  "completionMessage": "Next: Dormitory 3 — First Evening",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_02_question_01_greeting",
+        "turns": [
+          { "speaker": "Deniz", "text": "Good afternoon, James.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Deniz: Good afternoon, James.",
+          "correctAnswerId": "dormitory_02_q01_b",
+          "explanation": "Öğleden sonra selamlaşmasına ‘Good afternoon.’ ile karşılık verilir.",
+          "options": [
+            { "optionId": "dormitory_02_q01_a", "text": "Good morning." },
+            { "optionId": "dormitory_02_q01_b", "text": "Good afternoon." },
+            { "optionId": "dormitory_02_q01_c", "text": "Good evening." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dormitory_02_building_words",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [145, 139],
+        "customPairs": [
+          { "pairId": "dormitory_ground_floor", "english": "the ground floor", "turkish": "zemin kat" },
+          { "pairId": "dormitory_first_floor", "english": "first floor", "turkish": "birinci kat" },
+          { "pairId": "dormitory_second_floor", "english": "second floor", "turkish": "ikinci kat" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_02_lift_instruction",
+        "turns": [
+          { "speaker": "Deniz", "text": "Your room is on the second floor. Use the lift.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "145",
+        "english": "the lift",
+        "turkish": "asansör",
+        "targetObjectId": "lift_object",
+        "taskInstruction": "Find the lift.",
+        "taskInstructionTR": "Asansörü bul.",
+        "showTurkish": true,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_02_question_03_floor",
+        "turns": [
+          { "speaker": "Deniz", "text": "The floor above the first floor is the ___.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "The floor above the first floor is the ___.",
+          "correctAnswerId": "dormitory_02_q03_c",
+          "explanation": "The floor above the first floor is the second floor.",
+          "options": [
+            { "optionId": "dormitory_02_q03_a", "text": "ground floor" },
+            { "optionId": "dormitory_02_q03_b", "text": "first floor" },
+            { "optionId": "dormitory_02_q03_c", "text": "second floor" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_02_question_04_welcome",
+        "turns": [
+          { "speaker": "Deniz", "text": "Thank you for waiting, James.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Deniz: Thank you for waiting, James.",
+          "correctAnswerId": "dormitory_02_q04_c",
+          "explanation": "Teşekküre ‘You’re welcome.’ ile karşılık verilir.",
+          "options": [
+            { "optionId": "dormitory_02_q04_a", "text": "Good afternoon." },
+            { "optionId": "dormitory_02_q04_b", "text": "Can you help me, please?" },
+            { "optionId": "dormitory_02_q04_c", "text": "You’re welcome." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_02_end",
+        "turns": [
+          { "speaker": "Deniz", "text": "You’re all set. Enjoy your room.", "audioFile": "" }
+        ]
+      }
+    }
+  ]
+}

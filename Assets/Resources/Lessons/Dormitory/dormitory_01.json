@@ -1,0 +1,127 @@
+{
+  "lessonId": "dormitory_01_check_in",
+  "lessonName": "Dormitory 1 — Check-In",
+  "completionMessage": "Next: Dormitory 2 — Around the Building",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_question_01_greeting",
+        "turns": [
+          { "speaker": "Deniz", "text": "Good morning.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Deniz: Good morning.",
+          "correctAnswerId": "dormitory_01_q01_b",
+          "explanation": "Sabah selamlaşmasına ‘Good morning.’ ile karşılık verilir.",
+          "options": [
+            { "optionId": "dormitory_01_q01_a", "text": "Good evening." },
+            { "optionId": "dormitory_01_q01_b", "text": "Good morning." },
+            { "optionId": "dormitory_01_q01_c", "text": "Thank you." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dormitory_01_reception_words",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [165, 146, 147, 140]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_question_02_help",
+        "turns": [
+          { "speaker": "Deniz", "text": "Hello, James. What do you need?", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Deniz: Hello, James. What do you need?",
+          "correctAnswerId": "dormitory_01_q02_b",
+          "explanation": "Yardım istemek için ‘Can you help me, please?’ denir.",
+          "options": [
+            { "optionId": "dormitory_01_q02_a", "text": "Thank you." },
+            { "optionId": "dormitory_01_q02_b", "text": "Can you help me, please?" },
+            { "optionId": "dormitory_01_q02_c", "text": "You’re welcome." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_reply_02",
+        "turns": [
+          { "speaker": "Deniz", "text": "Of course.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_question_03_room_type",
+        "turns": [
+          { "speaker": "Deniz", "text": "Do you need a single room or a double room?", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "James: I need ___, please.",
+          "correctAnswerId": "dormitory_01_q03_b",
+          "explanation": "Tek kişilik oda istemek için ‘a single room’ seçilir.",
+          "options": [
+            { "optionId": "dormitory_01_q03_a", "text": "the lift" },
+            { "optionId": "dormitory_01_q03_b", "text": "a single room" },
+            { "optionId": "dormitory_01_q03_c", "text": "Reception" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_room_ready",
+        "turns": [
+          { "speaker": "Deniz", "text": "Your room is ready.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_question_04_room_card",
+        "turns": [
+          { "speaker": "Deniz", "text": "Here is your room card.", "audioFile": "" }
+        ],
+        "question": {
+          "blankSentence": "Deniz: Here is your room card.",
+          "correctAnswerId": "dormitory_01_q04_c",
+          "explanation": "Bir şey verildiğinde teşekkür etmek için ‘Thank you.’ denir.",
+          "options": [
+            { "optionId": "dormitory_01_q04_a", "text": "You’re welcome." },
+            { "optionId": "dormitory_01_q04_b", "text": "Can you help me, please?" },
+            { "optionId": "dormitory_01_q04_c", "text": "Thank you." }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_reply_04",
+        "turns": [
+          { "speaker": "Deniz", "text": "You’re welcome.", "audioFile": "" }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_01_end",
+        "turns": [
+          { "speaker": "Deniz", "text": "Let me show you where your room is.", "audioFile": "" }
+        ]
+      }
+    }
+  ]
+}
