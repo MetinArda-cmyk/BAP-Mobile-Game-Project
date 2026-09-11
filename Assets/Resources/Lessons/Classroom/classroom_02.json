@@ -52,10 +52,10 @@
       "dialogue": {
         "exchangeId": "classroom_02_question_2",
         "turns": [
-          { "speaker": "Priya", "text": "Do you need some help with the exercise?", "audioFile": "" }
+          { "speaker": "Priya", "text": "Is the exercise difficult?", "audioFile": "" }
         ],
         "question": {
-          "blankSentence": "Priya: Do you need some help with the exercise?",
+          "blankSentence": "Priya: Is the exercise difficult?",
           "correctAnswerId": "classroom_02_q2_b",
           "explanation": "Yardım istemek için ‘Can you help me, please?’ denir.",
           "options": [
@@ -115,7 +115,7 @@
           "correctAnswerId": "classroom_02_q4_b",
           "explanation": "Bir kelimenin harflerini sormak için ‘How do you spell it?’ denir.",
           "options": [
-            { "optionId": "classroom_02_q4_a", "text": "Can you have a copy, please?" },
+            { "optionId": "classroom_02_q4_a", "text": "Can I have a copy, please?" },
             { "optionId": "classroom_02_q4_b", "text": "How do you spell it?" },
             { "optionId": "classroom_02_q4_c", "text": "What page is it?" }
           ]

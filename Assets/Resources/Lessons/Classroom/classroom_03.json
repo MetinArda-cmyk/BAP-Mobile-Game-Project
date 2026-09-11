@@ -264,15 +264,15 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_14_pairs_groups",
         "turns": [
-          { "speaker": "Priya", "text": "Work in pairs / groups.", "audioFile": "classroom_03_work_in_pairs_groups" }
+          { "speaker": "Priya", "text": "Work in pairs.", "audioFile": "classroom_03_work_in_pairs" }
         ],
         "question": {
-          "blankSentence": "Priya: Work in pairs / groups.",
+          "blankSentence": "Priya: Work in pairs.",
           "correctAnswerId": "classroom_03_q14_b",
-          "explanation": "Doğru anlam ‘İkili / gruplar halinde çalış.’ ifadesidir.",
+          "explanation": "‘Work in pairs.’ ifadesi ‘İkişerli çalışın.’ anlamına gelir.",
           "options": [
             { "optionId": "classroom_03_q14_a", "text": "Tek başına çalış." },
-            { "optionId": "classroom_03_q14_b", "text": "İkili / gruplar halinde çalış." },
+            { "optionId": "classroom_03_q14_b", "text": "İkişerli çalışın." },
             { "optionId": "classroom_03_q14_c", "text": "Çalışmayı bırak." }
           ]
         }
