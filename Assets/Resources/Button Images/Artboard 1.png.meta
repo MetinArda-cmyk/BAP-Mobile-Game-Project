@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6cd9ff34910dec3479dc15a7dc50b1a1
+guid: 8bfffe15779020e46a14f30cfd451e52
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4233761843073105558
-    second: Artboard 3_0
+      213: 7025651857757288288
+    second: Artboard 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Artboard 3_0
+      name: Artboard 1_0
       rect:
         serializedVersion: 2
-        x: 247
-        y: 288
-        width: 506
-        height: 300
+        x: 151
+        y: 359
+        width: 677
+        height: 282
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a6146000908ae35c0800000000000000
-      internalID: -4233761843073105558
+      spriteID: 067bf212421208160800000000000000
+      internalID: 7025651857757288288
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Artboard 3_0: -4233761843073105558
+      Artboard 1_0: 7025651857757288288
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
