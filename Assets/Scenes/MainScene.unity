@@ -748,7 +748,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Hava Liman\u0131"
+  m_text: Airport 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1291,7 +1291,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Yeni B\xF6l\xFCm 2"
+  m_text: Dormitory 2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1674,7 +1674,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Hava Liman\u0131 2"
+  m_text: Airport 2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2035,7 +2035,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Yeni B\xF6l\xFCm 3"
+  m_text: Dormitory 3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3088,7 +3088,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "S\u0131n\u0131f 2"
+  m_text: Classroom 2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3251,31 +3251,31 @@ MonoBehaviour:
     title: "Kafede Sipari\u015F"
     sceneName: DialogueScene
   - levelId: level_03
-    title: "HavaAlan\u0131"
+    title: "Airport 1 — Arrival"
     sceneName: AirportArrivalScene
   - levelId: level_04
-    title: "HavaAlan\u01312"
+    title: "Airport 2 — Flight Numbers"
     sceneName: AirportNumbersScene
   - levelId: level_05
-    title: "HavaAlan\u01313"
+    title: "Airport 3 — International Arrivals"
     sceneName: AirportInternationalScene
   - levelId: level_06
-    title: "S\u0131n\u0131f1"
+    title: "Classroom 1 — First Day"
     sceneName: ClassroomFirstDayScene
   - levelId: level_07
-    title: "S\u0131n\u0131f2"
+    title: "Classroom 2 — Class Schedule"
     sceneName: ClassroomScheduleScene
   - levelId: level_08
-    title: "S\u0131n\u0131f3"
+    title: "Classroom 3 — In Class"
     sceneName: ClassroomInClassScene
   - levelId: level_09
-    title: "Yeni B\xF6l\xFCm 1"
+    title: "Dormitory 1 — Check-In"
     sceneName: DormitoryCheckInScene
   - levelId: level_10
-    title: "Yeni B\xF6l\xFCm 2"
+    title: "Dormitory 2 — Around the Building"
     sceneName: DormitoryAroundBuildingScene
   - levelId: level_11
-    title: "Yeni B\xF6l\xFCn 3"
+    title: "Dormitory 3 — First Evening"
     sceneName: DormitoryFirstEveningScene
 --- !u!1 &1156212360
 GameObject:
@@ -3474,7 +3474,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Hava Liman\u0131 3"
+  m_text: Airport 3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3827,7 +3827,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "S\u0131n\u0131f 1"
+  m_text: Classroom 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5468,7 +5468,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Yeni B\xF6l\xFCm 1"
+  m_text: Dormitory 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -6554,7 +6554,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "S\u0131n\u0131f 3"
+  m_text: Classroom 3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

@@ -1,23 +1,36 @@
 {
   "lessonId": "classroom_03_in_class",
   "lessonName": "Classroom 3 — In Class",
-  "completionMessage": "Next: Yurt Resepsiyonu",
+  "completionMessage": "CLASSROOM COMPLETE\n\nNext: Yurt Resepsiyonu",
   "steps": [
     {
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "classroom_03_question_01_late",
         "turns": [
-          { "speaker": "Priya", "text": "James, you’re late.", "audioFile": "" }
+          {
+            "speaker": "Priya",
+            "text": "James, you’re late.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: James, you’re late.",
           "correctAnswerId": "classroom_03_q01_c",
           "explanation": "Geç kaldığında özür dilemek için ‘Sorry I’m late.’ denir.",
           "options": [
-            { "optionId": "classroom_03_q01_a", "text": "I don’t know." },
-            { "optionId": "classroom_03_q01_b", "text": "Can you help me, please?" },
-            { "optionId": "classroom_03_q01_c", "text": "Sorry I’m late." }
+            {
+              "optionId": "classroom_03_q01_a",
+              "text": "I don’t know."
+            },
+            {
+              "optionId": "classroom_03_q01_b",
+              "text": "Can you help me, please?"
+            },
+            {
+              "optionId": "classroom_03_q01_c",
+              "text": "Sorry I’m late."
+            }
           ]
         }
       }
@@ -27,7 +40,24 @@
       "dialogue": {
         "exchangeId": "classroom_03_reply_01",
         "turns": [
-          { "speaker": "Priya", "text": "That’s OK. Sit down, please.", "audioFile": "" }
+          {
+            "speaker": "Priya",
+            "text": "That’s OK. Sit down, please.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_03_instructions_intro",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Before we begin, let’s check some classroom instructions.",
+            "audioFile": ""
+          }
         ]
       }
     },
@@ -36,16 +66,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_02_sit_down",
         "turns": [
-          { "speaker": "Priya", "text": "Sit down.", "audioFile": "classroom_03_sit_down" }
+          {
+            "speaker": "Priya",
+            "text": "Sit down.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Sit down.",
           "correctAnswerId": "classroom_03_q02_b",
           "explanation": "Doğru anlam ‘Otur.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q02_a", "text": "Ayağa kalk." },
-            { "optionId": "classroom_03_q02_b", "text": "Otur." },
-            { "optionId": "classroom_03_q02_c", "text": "Kapıyı kapat." }
+            {
+              "optionId": "classroom_03_q02_a",
+              "text": "Ayağa kalk."
+            },
+            {
+              "optionId": "classroom_03_q02_b",
+              "text": "Otur."
+            },
+            {
+              "optionId": "classroom_03_q02_c",
+              "text": "Kapıyı kapat."
+            }
           ]
         }
       }
@@ -55,16 +98,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_03_stand_up",
         "turns": [
-          { "speaker": "Priya", "text": "Stand up.", "audioFile": "classroom_03_stand_up" }
+          {
+            "speaker": "Priya",
+            "text": "Stand up.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Stand up.",
           "correctAnswerId": "classroom_03_q03_c",
           "explanation": "Doğru anlam ‘Ayağa kalk.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q03_a", "text": "Kitabını aç." },
-            { "optionId": "classroom_03_q03_b", "text": "Otur." },
-            { "optionId": "classroom_03_q03_c", "text": "Ayağa kalk." }
+            {
+              "optionId": "classroom_03_q03_a",
+              "text": "Kitabını aç."
+            },
+            {
+              "optionId": "classroom_03_q03_b",
+              "text": "Otur."
+            },
+            {
+              "optionId": "classroom_03_q03_c",
+              "text": "Ayağa kalk."
+            }
           ]
         }
       }
@@ -74,16 +130,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_04_open_books",
         "turns": [
-          { "speaker": "Priya", "text": "Open your books, please.", "audioFile": "classroom_03_open_your_books" }
+          {
+            "speaker": "Priya",
+            "text": "Open your books, please.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Open your books, please.",
           "correctAnswerId": "classroom_03_q04_b",
           "explanation": "Doğru anlam ‘Kitaplarınızı açın, lütfen.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q04_a", "text": "Kitaplarınızı kapatın, lütfen." },
-            { "optionId": "classroom_03_q04_b", "text": "Kitaplarınızı açın, lütfen." },
-            { "optionId": "classroom_03_q04_c", "text": "Tahtaya bakın." }
+            {
+              "optionId": "classroom_03_q04_a",
+              "text": "Kitaplarınızı kapatın, lütfen."
+            },
+            {
+              "optionId": "classroom_03_q04_b",
+              "text": "Kitaplarınızı açın, lütfen."
+            },
+            {
+              "optionId": "classroom_03_q04_c",
+              "text": "Tahtaya bakın."
+            }
           ]
         }
       }
@@ -93,16 +162,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_05_close_door",
         "turns": [
-          { "speaker": "Priya", "text": "Close the door.", "audioFile": "classroom_03_close_the_door" }
+          {
+            "speaker": "Priya",
+            "text": "Close the door.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Close the door.",
           "correctAnswerId": "classroom_03_q05_b",
           "explanation": "Doğru anlam ‘Kapıyı kapat.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q05_a", "text": "Pencereyi aç." },
-            { "optionId": "classroom_03_q05_b", "text": "Kapıyı kapat." },
-            { "optionId": "classroom_03_q05_c", "text": "Masaya otur." }
+            {
+              "optionId": "classroom_03_q05_a",
+              "text": "Pencereyi aç."
+            },
+            {
+              "optionId": "classroom_03_q05_b",
+              "text": "Kapıyı kapat."
+            },
+            {
+              "optionId": "classroom_03_q05_c",
+              "text": "Masaya otur."
+            }
           ]
         }
       }
@@ -112,16 +194,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_06_board",
         "turns": [
-          { "speaker": "Priya", "text": "Look at the board.", "audioFile": "classroom_03_look_at_the_board" }
+          {
+            "speaker": "Priya",
+            "text": "Look at the board.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Look at the board.",
           "correctAnswerId": "classroom_03_q06_b",
           "explanation": "Doğru anlam ‘Tahtaya bak.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q06_a", "text": "Kitabına bak." },
-            { "optionId": "classroom_03_q06_b", "text": "Tahtaya bak." },
-            { "optionId": "classroom_03_q06_c", "text": "Ekrana bak." }
+            {
+              "optionId": "classroom_03_q06_a",
+              "text": "Kitabına bak."
+            },
+            {
+              "optionId": "classroom_03_q06_b",
+              "text": "Tahtaya bak."
+            },
+            {
+              "optionId": "classroom_03_q06_c",
+              "text": "Ekrana bak."
+            }
           ]
         }
       }
@@ -131,16 +226,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_07_read_text",
         "turns": [
-          { "speaker": "Priya", "text": "Read the text.", "audioFile": "classroom_03_read_the_text" }
+          {
+            "speaker": "Priya",
+            "text": "Read the text.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Read the text.",
           "correctAnswerId": "classroom_03_q07_b",
           "explanation": "Doğru anlam ‘Metni oku.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q07_a", "text": "Soruları cevapla." },
-            { "optionId": "classroom_03_q07_b", "text": "Metni oku." },
-            { "optionId": "classroom_03_q07_c", "text": "Metni yaz." }
+            {
+              "optionId": "classroom_03_q07_a",
+              "text": "Soruları cevapla."
+            },
+            {
+              "optionId": "classroom_03_q07_b",
+              "text": "Metni oku."
+            },
+            {
+              "optionId": "classroom_03_q07_c",
+              "text": "Metni yaz."
+            }
           ]
         }
       }
@@ -150,16 +258,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_08_answer_questions",
         "turns": [
-          { "speaker": "Priya", "text": "Answer the questions.", "audioFile": "classroom_03_answer_the_questions" }
+          {
+            "speaker": "Priya",
+            "text": "Answer the questions.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Answer the questions.",
           "correctAnswerId": "classroom_03_q08_c",
           "explanation": "Doğru anlam ‘Soruları cevapla.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q08_a", "text": "Metni oku." },
-            { "optionId": "classroom_03_q08_b", "text": "Kitabını kapat." },
-            { "optionId": "classroom_03_q08_c", "text": "Soruları cevapla." }
+            {
+              "optionId": "classroom_03_q08_a",
+              "text": "Metni oku."
+            },
+            {
+              "optionId": "classroom_03_q08_b",
+              "text": "Kitabını kapat."
+            },
+            {
+              "optionId": "classroom_03_q08_c",
+              "text": "Soruları cevapla."
+            }
           ]
         }
       }
@@ -169,16 +290,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_09_exercise_a",
         "turns": [
-          { "speaker": "Priya", "text": "Do exercise A.", "audioFile": "classroom_03_do_exercise_a" }
+          {
+            "speaker": "Priya",
+            "text": "Do exercise A.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Do exercise A.",
           "correctAnswerId": "classroom_03_q09_b",
           "explanation": "Doğru anlam ‘A alıştırmasını yap.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q09_a", "text": "B alıştırmasını yap." },
-            { "optionId": "classroom_03_q09_b", "text": "A alıştırmasını yap." },
-            { "optionId": "classroom_03_q09_c", "text": "A sayfasını oku." }
+            {
+              "optionId": "classroom_03_q09_a",
+              "text": "B alıştırmasını yap."
+            },
+            {
+              "optionId": "classroom_03_q09_b",
+              "text": "A alıştırmasını yap."
+            },
+            {
+              "optionId": "classroom_03_q09_c",
+              "text": "A sayfasını oku."
+            }
           ]
         }
       }
@@ -188,16 +322,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_10_page_84",
         "turns": [
-          { "speaker": "Priya", "text": "Go to page Eighty Four.", "audioFile": "classroom_03_go_to_page_84" }
+          {
+            "speaker": "Priya",
+            "text": "Go to page Eighty Four.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Go to page Eighty Four.",
           "correctAnswerId": "classroom_03_q10_c",
           "explanation": "Doğru anlam ‘84. sayfaya git.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q10_a", "text": "48. sayfaya git." },
-            { "optionId": "classroom_03_q10_b", "text": "94. sayfaya git." },
-            { "optionId": "classroom_03_q10_c", "text": "84. sayfaya git." }
+            {
+              "optionId": "classroom_03_q10_a",
+              "text": "48. sayfaya git."
+            },
+            {
+              "optionId": "classroom_03_q10_b",
+              "text": "94. sayfaya git."
+            },
+            {
+              "optionId": "classroom_03_q10_c",
+              "text": "84. sayfaya git."
+            }
           ]
         }
       }
@@ -207,16 +354,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_11_listen_repeat",
         "turns": [
-          { "speaker": "Priya", "text": "Listen and repeat.", "audioFile": "classroom_03_listen_and_repeat" }
+          {
+            "speaker": "Priya",
+            "text": "Listen and repeat.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Listen and repeat.",
           "correctAnswerId": "classroom_03_q11_b",
           "explanation": "Doğru anlam ‘Dinle ve tekrar et.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q11_a", "text": "Oku ve yaz." },
-            { "optionId": "classroom_03_q11_b", "text": "Dinle ve tekrar et." },
-            { "optionId": "classroom_03_q11_c", "text": "Sor ve cevapla." }
+            {
+              "optionId": "classroom_03_q11_a",
+              "text": "Oku ve yaz."
+            },
+            {
+              "optionId": "classroom_03_q11_b",
+              "text": "Dinle ve tekrar et."
+            },
+            {
+              "optionId": "classroom_03_q11_c",
+              "text": "Sor ve cevapla."
+            }
           ]
         }
       }
@@ -226,16 +386,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_12_phone",
         "turns": [
-          { "speaker": "Priya", "text": "Turn off your phone.", "audioFile": "classroom_03_turn_off_your_phone" }
+          {
+            "speaker": "Priya",
+            "text": "Turn off your phone.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Turn off your phone.",
           "correctAnswerId": "classroom_03_q12_b",
           "explanation": "Doğru anlam ‘Telefonunu kapat.’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q12_a", "text": "Telefonunu aç." },
-            { "optionId": "classroom_03_q12_b", "text": "Telefonunu kapat." },
-            { "optionId": "classroom_03_q12_c", "text": "Telefonunu masaya koy." }
+            {
+              "optionId": "classroom_03_q12_a",
+              "text": "Telefonunu aç."
+            },
+            {
+              "optionId": "classroom_03_q12_b",
+              "text": "Telefonunu kapat."
+            },
+            {
+              "optionId": "classroom_03_q12_c",
+              "text": "Telefonunu masaya koy."
+            }
           ]
         }
       }
@@ -245,16 +418,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_13_stop_talking",
         "turns": [
-          { "speaker": "Priya", "text": "Please stop talking!", "audioFile": "classroom_03_stop_talking" }
+          {
+            "speaker": "Priya",
+            "text": "Please stop talking!",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Please stop talking!",
           "correctAnswerId": "classroom_03_q13_c",
           "explanation": "Doğru anlam ‘Lütfen konuşmayı bırakın!’ ifadesidir.",
           "options": [
-            { "optionId": "classroom_03_q13_a", "text": "Lütfen konuşmaya devam edin." },
-            { "optionId": "classroom_03_q13_b", "text": "Lütfen ayağa kalkın." },
-            { "optionId": "classroom_03_q13_c", "text": "Lütfen konuşmayı bırakın!" }
+            {
+              "optionId": "classroom_03_q13_a",
+              "text": "Lütfen konuşmaya devam edin."
+            },
+            {
+              "optionId": "classroom_03_q13_b",
+              "text": "Lütfen ayağa kalkın."
+            },
+            {
+              "optionId": "classroom_03_q13_c",
+              "text": "Lütfen konuşmayı bırakın!"
+            }
           ]
         }
       }
@@ -264,16 +450,29 @@
       "dialogue": {
         "exchangeId": "classroom_03_question_14_pairs_groups",
         "turns": [
-          { "speaker": "Priya", "text": "Work in pairs.", "audioFile": "classroom_03_work_in_pairs" }
+          {
+            "speaker": "Priya",
+            "text": "Work in pairs.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Priya: Work in pairs.",
           "correctAnswerId": "classroom_03_q14_b",
           "explanation": "‘Work in pairs.’ ifadesi ‘İkişerli çalışın.’ anlamına gelir.",
           "options": [
-            { "optionId": "classroom_03_q14_a", "text": "Tek başına çalış." },
-            { "optionId": "classroom_03_q14_b", "text": "İkişerli çalışın." },
-            { "optionId": "classroom_03_q14_c", "text": "Çalışmayı bırak." }
+            {
+              "optionId": "classroom_03_q14_a",
+              "text": "Tek başına çalış."
+            },
+            {
+              "optionId": "classroom_03_q14_b",
+              "text": "İkişerli çalışın."
+            },
+            {
+              "optionId": "classroom_03_q14_c",
+              "text": "Çalışmayı bırak."
+            }
           ]
         }
       }
@@ -283,7 +482,16 @@
       "dialogue": {
         "exchangeId": "classroom_03_end",
         "turns": [
-          { "speaker": "Priya", "text": "Good work today, James.", "audioFile": "" }
+          {
+            "speaker": "Priya",
+            "text": "Good work today, James.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Thank you. I understand the instructions better now.",
+            "audioFile": ""
+          }
         ]
       }
     }

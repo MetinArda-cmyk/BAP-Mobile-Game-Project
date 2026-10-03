@@ -408,7 +408,7 @@
     {
       "id": 46,
       "english": "African",
-      "turkishMeaning": "Afrikalı / Afrika'ya ait",
+      "turkishMeaning": "Afrikalı",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈæfrɪkən/",
       "file": "File 1",
@@ -417,7 +417,7 @@
     {
       "id": 47,
       "english": "American",
-      "turkishMeaning": "Amerikalı / Amerikan",
+      "turkishMeaning": "Amerikalı",
       "partOfSpeech": "adj",
       "pronunciation": "/əˈmerɪkən/",
       "file": "File 1",
@@ -471,7 +471,7 @@
     {
       "id": 53,
       "english": "Asian",
-      "turkishMeaning": "Asyalı / Asya'ya ait",
+      "turkishMeaning": "Asyalı",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈeɪʒn/",
       "file": "File 1",
@@ -507,7 +507,7 @@
     {
       "id": 57,
       "english": "Australian",
-      "turkishMeaning": "Avustralyalı / Avustralya'ya ait",
+      "turkishMeaning": "Avustralyalı",
       "partOfSpeech": "adj",
       "pronunciation": "/ɒˈstreɪliən/",
       "file": "File 1",
@@ -543,7 +543,7 @@
     {
       "id": 61,
       "english": "Chinese",
-      "turkishMeaning": "Çinli / Çince",
+      "turkishMeaning": "Çinli",
       "partOfSpeech": "adj",
       "pronunciation": "/tʃaɪˈniːz/",
       "file": "File 1",
@@ -597,7 +597,7 @@
     {
       "id": 67,
       "english": "English",
-      "turkishMeaning": "İngiliz / İngilizce",
+      "turkishMeaning": "İngiliz",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈɪŋɡlɪʃ/",
       "file": "File 1",
@@ -615,7 +615,7 @@
     {
       "id": 69,
       "english": "European",
-      "turkishMeaning": "Avrupalı / Avrupa'ya ait",
+      "turkishMeaning": "Avrupalı",
       "partOfSpeech": "adj",
       "pronunciation": "/jʊərəˈpiːən/",
       "file": "File 1",
@@ -633,7 +633,7 @@
     {
       "id": 71,
       "english": "French",
-      "turkishMeaning": "Fransız / Fransızca",
+      "turkishMeaning": "Fransız",
       "partOfSpeech": "adj",
       "pronunciation": "/frentʃ/",
       "file": "File 1",
@@ -642,7 +642,7 @@
     {
       "id": 72,
       "english": "German",
-      "turkishMeaning": "Alman / Almanca",
+      "turkishMeaning": "Alman",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈdʒɜːmən/",
       "file": "File 1",
@@ -660,7 +660,7 @@
     {
       "id": 74,
       "english": "Hungarian",
-      "turkishMeaning": "Macar / Macarca",
+      "turkishMeaning": "Macar",
       "partOfSpeech": "adj",
       "pronunciation": "/hʌŋˈɡeəriən/",
       "file": "File 1",
@@ -687,7 +687,7 @@
     {
       "id": 77,
       "english": "Indian",
-      "turkishMeaning": "Hintli / Hindistan'a ait",
+      "turkishMeaning": "Hintli",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈɪndiən/",
       "file": "File 1",
@@ -714,7 +714,7 @@
     {
       "id": 80,
       "english": "Italian",
-      "turkishMeaning": "İtalyan / İtalyanca",
+      "turkishMeaning": "İtalyan",
       "partOfSpeech": "adj",
       "pronunciation": "/ɪˈtæliən/",
       "file": "File 1",
@@ -741,7 +741,7 @@
     {
       "id": 83,
       "english": "Japanese",
-      "turkishMeaning": "Japon / Japonca",
+      "turkishMeaning": "Japon",
       "partOfSpeech": "adj",
       "pronunciation": "/dʒæpəˈniːz/",
       "file": "File 1",
@@ -813,7 +813,7 @@
     {
       "id": 91,
       "english": "Polish",
-      "turkishMeaning": "Polonyalı / Lehçe",
+      "turkishMeaning": "Polonyalı",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈpəʊlɪʃ/",
       "file": "File 1",
@@ -831,7 +831,7 @@
     {
       "id": 93,
       "english": "Russian",
-      "turkishMeaning": "Rus / Rusça",
+      "turkishMeaning": "Rus",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈrʌʃn/",
       "file": "File 1",
@@ -885,7 +885,7 @@
     {
       "id": 99,
       "english": "Spanish",
-      "turkishMeaning": "İspanyol / İspanyolca",
+      "turkishMeaning": "İspanyol",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈspænɪʃ/",
       "file": "File 1",
@@ -921,7 +921,7 @@
     {
       "id": 103,
       "english": "Turkish",
-      "turkishMeaning": "Türk / Türkçe",
+      "turkishMeaning": "Türk",
       "partOfSpeech": "adj",
       "pronunciation": "/ˈtɜːkɪʃ/",
       "file": "File 1",
@@ -948,7 +948,7 @@
     {
       "id": 106,
       "english": "Vietnamese",
-      "turkishMeaning": "Vietnamlı / Vietnamca",
+      "turkishMeaning": "Vietnamlı",
       "partOfSpeech": "adj",
       "pronunciation": "/ˌviːetnəˈmiːz/",
       "file": "File 1",
@@ -1650,7 +1650,7 @@
     {
       "id": 184,
       "english": "diary",
-      "turkishMeaning": "ajanda / günlük",
+      "turkishMeaning": "günlük / ajanda",
       "partOfSpeech": "n",
       "pronunciation": "/ˈdaɪəri/",
       "file": "File 2",
@@ -1767,7 +1767,7 @@
     {
       "id": 197,
       "english": "pen",
-      "turkishMeaning": "tükenmez kalem",
+      "turkishMeaning": "kalem",
       "partOfSpeech": "n",
       "pronunciation": "/pen/",
       "file": "File 2",
@@ -1794,7 +1794,7 @@
     {
       "id": 200,
       "english": "piece of paper",
-      "turkishMeaning": "bir parça kağıt",
+      "turkishMeaning": "kâğıt parçası",
       "partOfSpeech": "n",
       "pronunciation": "/piːs əv ˈpeɪpə/",
       "file": "File 2",

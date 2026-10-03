@@ -3,24 +3,576 @@
   "lessonName": "Airport 1 — Arrival",
   "completionMessage": "AIRPORT 1 COMPLETE\n\nNext: Flight Numbers",
   "steps": [
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_01", "turns": [{ "speaker": "Ece", "text": "Good morning.", "audioFile": "" }], "question": { "blankSentence": "Ece says: Good morning.", "correctAnswerId": "arrival_01_b", "explanation": "Sabah saatlerinde doğru selamlaşma 'Good morning.' olur.", "options": [{ "optionId": "arrival_01_a", "text": "Good evening." }, { "optionId": "arrival_01_b", "text": "Good morning." }, { "optionId": "arrival_01_c", "text": "Bye." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_02", "turns": [{ "speaker": "Ece", "text": "Hi.", "audioFile": "" }], "question": { "blankSentence": "Ece says: Hi.", "correctAnswerId": "arrival_02_b", "explanation": "'Hi.' ifadesine 'Hi.' ile karşılık verilebilir.", "options": [{ "optionId": "arrival_02_a", "text": "Thanks." }, { "optionId": "arrival_02_b", "text": "Hi." }, { "optionId": "arrival_02_c", "text": "Good evening." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_03", "turns": [{ "speaker": "Ece", "text": "Welcome to Türkiye. You are at the airport now.", "audioFile": "" }], "question": { "blankSentence": "You are at the ___ now.", "correctAnswerId": "arrival_03_c", "explanation": "Uçaktan inilen yer 'airport' yani havaalanıdır.", "options": [{ "optionId": "arrival_03_a", "text": "university" }, { "optionId": "arrival_03_b", "text": "hotel" }, { "optionId": "arrival_03_c", "text": "airport" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_04", "turns": [{ "speaker": "Ece", "text": "What’s your name?", "audioFile": "" }], "question": { "blankSentence": "___ James.", "correctAnswerId": "arrival_04_c", "explanation": "Kendini tanıtmak için 'I'm James.' denir.", "options": [{ "optionId": "arrival_04_a", "text": "Fine" }, { "optionId": "arrival_04_b", "text": "Thanks" }, { "optionId": "arrival_04_c", "text": "I'm" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_05", "turns": [{ "speaker": "Ece", "text": "How are you? Can I see your identity card, please?", "audioFile": "" }], "question": { "blankSentence": "How are you?", "correctAnswerId": "arrival_05_b", "explanation": "'How are you?' sorusuna 'Fine, thanks.' uygun bir cevaptır.", "options": [{ "optionId": "arrival_05_a", "text": "Good morning." }, { "optionId": "arrival_05_b", "text": "Fine, thanks." }, { "optionId": "arrival_05_c", "text": "You're welcome." }] } } },
-    { "type": "point_click", "pointClick": { "wordId": "1706", "english": "identity card", "turkish": "kimlik kartı", "partOfSpeech": "noun", "pronunciation": "", "exampleSentence": "Can I see your identity card, please?", "targetObjectId": "identity_card_object", "taskInstruction": "Find the: Identity card", "taskInstructionTR": "Kimlik kartını bul.", "showTurkish": true, "audioFile": "", "showHintOnFirst": false } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_06", "turns": [{ "speaker": "Ece", "text": "And your ticket, please.", "audioFile": "" }] } },
-    { "type": "point_click", "pointClick": { "wordId": "1841", "english": "ticket", "turkish": "bilet", "partOfSpeech": "noun", "pronunciation": "", "exampleSentence": "And your ticket, please.", "targetObjectId": "ticket_object", "taskInstruction": "Find the: Ticket", "taskInstructionTR": "Bileti bul.", "showTurkish": true, "audioFile": "", "showHintOnFirst": false } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_07", "turns": [{ "speaker": "Ece", "text": "Thank you.", "audioFile": "" }], "question": { "blankSentence": "Ece says: Thank you.", "correctAnswerId": "arrival_07_c", "explanation": "'Thank you.' ifadesine 'You're welcome.' ile karşılık verilir.", "options": [{ "optionId": "arrival_07_a", "text": "Good morning." }, { "optionId": "arrival_07_b", "text": "Thanks." }, { "optionId": "arrival_07_c", "text": "You're welcome." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_08", "turns": [{ "speaker": "Ece", "text": "James is your first name.", "audioFile": "" }], "question": { "blankSentence": "James is your ___.", "correctAnswerId": "arrival_08_c", "explanation": "Kişinin adı 'first name' olarak adlandırılır.", "options": [{ "optionId": "arrival_08_a", "text": "surname" }, { "optionId": "arrival_08_b", "text": "postcode" }, { "optionId": "arrival_08_c", "text": "first name" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_09", "turns": [{ "speaker": "Ece", "text": "Carter is your surname.", "audioFile": "" }], "question": { "blankSentence": "Carter is your ___.", "correctAnswerId": "arrival_09_b", "explanation": "Aile adı 'surname' olarak adlandırılır.", "options": [{ "optionId": "arrival_09_a", "text": "age" }, { "optionId": "arrival_09_b", "text": "surname" }, { "optionId": "arrival_09_c", "text": "country" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_10", "turns": [{ "speaker": "Ece", "text": "You are 21. I need your age.", "audioFile": "" }], "question": { "blankSentence": "You are 21. I need your ___.", "correctAnswerId": "arrival_10_b", "explanation": "21 bir yaş bilgisidir: 'age'.", "options": [{ "optionId": "arrival_10_a", "text": "address" }, { "optionId": "arrival_10_b", "text": "age" }, { "optionId": "arrival_10_c", "text": "surname" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_11", "turns": [{ "speaker": "Ece", "text": "Which country are you from?", "audioFile": "" }], "question": { "blankSentence": "Which ___ are you from?", "correctAnswerId": "arrival_11_c", "explanation": "Nereden geldiğini sorarken 'Which country are you from?' denir.", "options": [{ "optionId": "arrival_11_a", "text": "postcode" }, { "optionId": "arrival_11_b", "text": "address" }, { "optionId": "arrival_11_c", "text": "country" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_12", "turns": [{ "speaker": "Ece", "text": "Where will you stay in Türkiye? I need your address.", "audioFile": "" }], "question": { "blankSentence": "I need your ___.", "correctAnswerId": "arrival_12_c", "explanation": "Kalınacak yer bilgisi 'address' yani adrestir.", "options": [{ "optionId": "arrival_12_a", "text": "age" }, { "optionId": "arrival_12_b", "text": "country" }, { "optionId": "arrival_12_c", "text": "address" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_13", "turns": [{ "speaker": "Ece", "text": "And what is the postcode for that address?", "audioFile": "" }], "question": { "blankSentence": "What is the ___ for that address?", "correctAnswerId": "arrival_13_b", "explanation": "Adresin posta kodu 'postcode' olarak adlandırılır.", "options": [{ "optionId": "arrival_13_a", "text": "surname" }, { "optionId": "arrival_13_b", "text": "postcode" }, { "optionId": "arrival_13_c", "text": "age" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_14", "turns": [{ "speaker": "Ece", "text": "It is 09.00.", "audioFile": "" }], "question": { "blankSentence": "Choose the correct greeting for 09.00.", "correctAnswerId": "arrival_14_c", "explanation": "09.00 sabah olduğu için 'Good morning.' seçilir.", "options": [{ "optionId": "arrival_14_a", "text": "Good evening." }, { "optionId": "arrival_14_b", "text": "Good afternoon." }, { "optionId": "arrival_14_c", "text": "Good morning." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_15", "turns": [{ "speaker": "Ece", "text": "It is 15.00.", "audioFile": "" }], "question": { "blankSentence": "Choose the correct greeting for 15.00.", "correctAnswerId": "arrival_15_b", "explanation": "15.00 öğleden sonra olduğu için 'Good afternoon.' seçilir.", "options": [{ "optionId": "arrival_15_a", "text": "Good morning." }, { "optionId": "arrival_15_b", "text": "Good afternoon." }, { "optionId": "arrival_15_c", "text": "Good evening." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_16", "turns": [{ "speaker": "Ece", "text": "It is 20.00.", "audioFile": "" }], "question": { "blankSentence": "Choose the correct greeting for 20.00.", "correctAnswerId": "arrival_16_c", "explanation": "20.00 akşam olduğu için 'Good evening.' seçilir.", "options": [{ "optionId": "arrival_16_a", "text": "Good afternoon." }, { "optionId": "arrival_16_b", "text": "Good morning." }, { "optionId": "arrival_16_c", "text": "Good evening." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "arrival_end", "turns": [{ "speaker": "Ece", "text": "Everything is ready. You can check the flight information board.", "audioFile": "" }] } }
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_01",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Good morning.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Ece: Good morning.",
+          "correctAnswerId": "arrival_01_b",
+          "explanation": "Sabah saatlerinde doğru selamlaşma 'Good morning.' olur.",
+          "options": [
+            {
+              "optionId": "arrival_01_a",
+              "text": "Good evening."
+            },
+            {
+              "optionId": "arrival_01_b",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "arrival_01_c",
+              "text": "Bye."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_02",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "I’m Ece. Welcome to Türkiye.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Ece: I’m Ece. Welcome to Türkiye.",
+          "correctAnswerId": "arrival_02_a",
+          "explanation": "Tekrar dene!",
+          "options": [
+            {
+              "optionId": "arrival_02_a",
+              "text": "Thank you."
+            },
+            {
+              "optionId": "arrival_02_b",
+              "text": "You’re welcome."
+            },
+            {
+              "optionId": "arrival_02_c",
+              "text": "Bye."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_02_reply",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "You’re welcome.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_03",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Welcome to Türkiye. You are at the _____ now.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Welcome to Türkiye. You are at the ___ now.",
+          "correctAnswerId": "arrival_03_c",
+          "explanation": "Uçaktan inilen yer 'airport' yani havaalanıdır.",
+          "options": [
+            {
+              "optionId": "arrival_03_a",
+              "text": "university"
+            },
+            {
+              "optionId": "arrival_03_b",
+              "text": "hotel"
+            },
+            {
+              "optionId": "arrival_03_c",
+              "text": "airport"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_04",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "What’s your name?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ James.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "___ James.",
+          "correctAnswerId": "arrival_04_c",
+          "explanation": "Kendini tanıtmak için 'I'm James.' denir.",
+          "options": [
+            {
+              "optionId": "arrival_04_a",
+              "text": "Fine"
+            },
+            {
+              "optionId": "arrival_04_b",
+              "text": "Thanks"
+            },
+            {
+              "optionId": "arrival_04_c",
+              "text": "I’m"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_05",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "How are you?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Ece: How are you?",
+          "correctAnswerId": "arrival_05_b",
+          "explanation": "'How are you?' sorusuna 'Fine, thanks.' uygun bir cevaptır.",
+          "options": [
+            {
+              "optionId": "arrival_05_a",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "arrival_05_b",
+              "text": "Fine, thanks."
+            },
+            {
+              "optionId": "arrival_05_c",
+              "text": "You’re welcome."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_identity_intro",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Can I see your identity card, please?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "190",
+        "english": "identity card",
+        "turkish": "kimlik kartı",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Can I see your identity card, please?",
+        "targetObjectId": "identity_card_object",
+        "taskInstruction": "Find the identity card.",
+        "taskInstructionTR": "",
+        "showTurkish": false,
+        "audioFile": "",
+        "showHintOnFirst": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_06",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "And your ticket, please.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "205",
+        "english": "ticket",
+        "turkish": "bilet",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "And your ticket, please.",
+        "targetObjectId": "ticket_object",
+        "taskInstruction": "Find the ticket.",
+        "taskInstructionTR": "",
+        "showTurkish": false,
+        "audioFile": "",
+        "showHintOnFirst": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_07",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Thank you.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Ece: Thank you.",
+          "correctAnswerId": "arrival_07_c",
+          "explanation": "'Thank you.' ifadesine 'You're welcome.' ile karşılık verilir.",
+          "options": [
+            {
+              "optionId": "arrival_07_a",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "arrival_07_b",
+              "text": "Thanks."
+            },
+            {
+              "optionId": "arrival_07_c",
+              "text": "You’re welcome."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_08",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "James is your _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "James is your ___.",
+          "correctAnswerId": "arrival_08_c",
+          "explanation": "Kişinin adı 'first name' olarak adlandırılır.",
+          "options": [
+            {
+              "optionId": "arrival_08_a",
+              "text": "surname"
+            },
+            {
+              "optionId": "arrival_08_b",
+              "text": "postcode"
+            },
+            {
+              "optionId": "arrival_08_c",
+              "text": "first name"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_09",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Carter is your _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Carter is your ___.",
+          "correctAnswerId": "arrival_09_b",
+          "explanation": "Aile adı 'surname' olarak adlandırılır.",
+          "options": [
+            {
+              "optionId": "arrival_09_a",
+              "text": "age"
+            },
+            {
+              "optionId": "arrival_09_b",
+              "text": "surname"
+            },
+            {
+              "optionId": "arrival_09_c",
+              "text": "country"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_10",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Your _____ is 21, right?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Your ___ is 21, right?",
+          "correctAnswerId": "arrival_10_b",
+          "explanation": "21 bir yaş bilgisidir: 'age'.",
+          "options": [
+            {
+              "optionId": "arrival_10_a",
+              "text": "address"
+            },
+            {
+              "optionId": "arrival_10_b",
+              "text": "age"
+            },
+            {
+              "optionId": "arrival_10_c",
+              "text": "surname"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_11",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Which _____ are you from?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Which ___ are you from?",
+          "correctAnswerId": "arrival_11_c",
+          "explanation": "Nereden geldiğini sorarken 'Which country are you from?' denir.",
+          "options": [
+            {
+              "optionId": "arrival_11_a",
+              "text": "postcode"
+            },
+            {
+              "optionId": "arrival_11_b",
+              "text": "address"
+            },
+            {
+              "optionId": "arrival_11_c",
+              "text": "country"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_12",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Where will you stay in Türkiye? I need your _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Where will you stay in Türkiye? I need your ___.",
+          "correctAnswerId": "arrival_12_c",
+          "explanation": "Kalınacak yer bilgisi 'address' yani adrestir.",
+          "options": [
+            {
+              "optionId": "arrival_12_a",
+              "text": "age"
+            },
+            {
+              "optionId": "arrival_12_b",
+              "text": "country"
+            },
+            {
+              "optionId": "arrival_12_c",
+              "text": "address"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_13",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "And what is the _____ for that address?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "And what is the ___ for that address?",
+          "correctAnswerId": "arrival_13_b",
+          "explanation": "Adresin posta kodu 'postcode' olarak adlandırılır.",
+          "options": [
+            {
+              "optionId": "arrival_13_a",
+              "text": "surname"
+            },
+            {
+              "optionId": "arrival_13_b",
+              "text": "postcode"
+            },
+            {
+              "optionId": "arrival_13_c",
+              "text": "age"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_greetings_intro",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "One more thing. Let’s practise greetings for different times of day.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_14",
+        "turns": [],
+        "question": {
+          "blankSentence": "Saat: 09.00\nDoğru selamlaşmayı seç.",
+          "correctAnswerId": "arrival_14_c",
+          "explanation": "09.00 sabah olduğu için 'Good morning.' seçilir.",
+          "options": [
+            {
+              "optionId": "arrival_14_a",
+              "text": "Good evening."
+            },
+            {
+              "optionId": "arrival_14_b",
+              "text": "Good afternoon."
+            },
+            {
+              "optionId": "arrival_14_c",
+              "text": "Good morning."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_15",
+        "turns": [],
+        "question": {
+          "blankSentence": "Saat: 15.00\nDoğru selamlaşmayı seç.",
+          "correctAnswerId": "arrival_15_b",
+          "explanation": "15.00 öğleden sonra olduğu için 'Good afternoon.' seçilir.",
+          "options": [
+            {
+              "optionId": "arrival_15_a",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "arrival_15_b",
+              "text": "Good afternoon."
+            },
+            {
+              "optionId": "arrival_15_c",
+              "text": "Good evening."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_16",
+        "turns": [],
+        "question": {
+          "blankSentence": "Saat: 20.00\nDoğru selamlaşmayı seç.",
+          "correctAnswerId": "arrival_16_c",
+          "explanation": "20.00 akşam olduğu için 'Good evening.' seçilir.",
+          "options": [
+            {
+              "optionId": "arrival_16_a",
+              "text": "Good afternoon."
+            },
+            {
+              "optionId": "arrival_16_b",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "arrival_16_c",
+              "text": "Good evening."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "arrival_end",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Great. You’re ready to meet the other students.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Ece",
+            "text": "Everything is ready. You can check the flight information board.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
   ]
 }

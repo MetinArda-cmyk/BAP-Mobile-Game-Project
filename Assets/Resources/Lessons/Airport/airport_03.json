@@ -3,24 +3,616 @@
   "lessonName": "Airport 3 — International Arrivals",
   "completionMessage": "AIRPORT COMPLETE\n\nNext: Beykoz University",
   "steps": [
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_01", "turns": [{ "speaker": "Amina", "text": "Hi!", "audioFile": "" }], "question": { "blankSentence": "Amina says: Hi!", "correctAnswerId": "international_01_b", "explanation": "'Hi!' ifadesine 'Hi!' ile cevap verilebilir.", "options": [{ "optionId": "international_01_a", "text": "Good evening." }, { "optionId": "international_01_b", "text": "Hi!" }, { "optionId": "international_01_c", "text": "Thank you." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_02", "turns": [{ "speaker": "Amina", "text": "I'm Amina. I'm from Egypt.", "audioFile": "" }], "question": { "blankSentence": "Amina: I'm Amina. I'm from Egypt.", "correctAnswerId": "international_02_c", "explanation": "Amina'nın Türkiye'ye geliş nedenini sormak için 'Are you on holiday?' uygundur.", "options": [{ "optionId": "international_02_a", "text": "Thank you." }, { "optionId": "international_02_b", "text": "Are you from Turkey?" }, { "optionId": "international_02_c", "text": "Are you on holiday?" }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_02_reply", "turns": [{ "speaker": "Amina", "text": "No. I'm an exchange student.", "audioFile": "" }] } },
-    { "type": "matching", "matching": { "roundId": "regions", "instruction": "Match the regions with their Turkish meanings.", "wordIds": [45, 49, 52, 54, 68], "customPairs": [{ "pairId": "airport_america", "english": "America", "turkish": "Amerika" }] } },
-    { "type": "matching", "matching": { "roundId": "nationalities_by_region", "instruction": "Match the nationalities with their Turkish meanings.", "wordIds": [46, 47, 48, 53, 55, 69] } },
-    { "type": "matching", "matching": { "roundId": "american_regions", "instruction": "Match the regions and nationalities.", "wordIds": [88, 89, 96, 97] } },
-    { "type": "matching", "matching": { "roundId": "countries_01", "instruction": "Match the countries and nationalities.", "wordIds": [50, 51, 56, 57, 58, 59] } },
-    { "type": "matching", "matching": { "roundId": "countries_02", "instruction": "Match the countries and nationalities.", "wordIds": [60, 61, 62, 63, 64, 65] } },
-    { "type": "matching", "matching": { "roundId": "countries_03", "instruction": "Match the countries and nationalities.", "wordIds": [66, 67, 70, 71, 72, 73] } },
-    { "type": "matching", "matching": { "roundId": "countries_04", "instruction": "Match the countries and nationalities.", "wordIds": [74, 75, 76, 77, 78, 79] } },
-    { "type": "matching", "matching": { "roundId": "countries_05", "instruction": "Match the countries and nationalities.", "wordIds": [80, 81, 82, 83, 84, 85] } },
-    { "type": "matching", "matching": { "roundId": "countries_06", "instruction": "Match the countries and nationalities.", "wordIds": [86, 87, 90, 91, 92, 93] } },
-    { "type": "matching", "matching": { "roundId": "countries_07", "instruction": "Match the countries and nationalities.", "wordIds": [94, 95, 98, 99, 100, 101] } },
-    { "type": "matching", "matching": { "roundId": "countries_08", "instruction": "Match the countries and nationalities.", "wordIds": [102, 103, 104, 105, 106] } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_03", "turns": [{ "speaker": "Amina", "text": "Where are you from?", "audioFile": "" }, { "speaker": "James", "text": "I'm from the United States.", "audioFile": "" }, { "speaker": "Amina", "text": "You’re American, right?", "audioFile": "" }], "question": { "blankSentence": "Amina: You’re American, right?", "correctAnswerId": "international_03_b", "explanation": "‘You are ...?’ sorusuna uygun kısa cevap ‘Yes, I am.’ olur.", "options": [{ "optionId": "international_03_a", "text": "Yes, I do." }, { "optionId": "international_03_b", "text": "Yes, I am." }, { "optionId": "international_03_c", "text": "Yes, I can." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_04", "turns": [{ "speaker": "James", "text": "I would like a souvenir photo.", "audioFile": "" }], "question": { "blankSentence": "Choose James's request.", "correctAnswerId": "international_04_b", "explanation": "Fotoğraf çekmek için 'Can I take a photo?' denir.", "options": [{ "optionId": "international_04_a", "text": "Are you on holiday?" }, { "optionId": "international_04_b", "text": "Can I take a photo?" }, { "optionId": "international_04_c", "text": "You're welcome." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_05", "turns": [{ "speaker": "Amina", "text": "Can I take a photo too?", "audioFile": "" }], "question": { "blankSentence": "Amina: Can I take a photo too?", "correctAnswerId": "international_05_c", "explanation": "İzin isteyen birine 'Sure.' ile cevap verilebilir.", "options": [{ "optionId": "international_05_a", "text": "Bye." }, { "optionId": "international_05_b", "text": "Fine." }, { "optionId": "international_05_c", "text": "Sure." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_06", "turns": [{ "speaker": "Amina", "text": "Thanks!", "audioFile": "" }], "question": { "blankSentence": "Amina says: Thanks!", "correctAnswerId": "international_06_b", "explanation": "'Thanks!' ifadesine 'You're welcome.' ile cevap verilir.", "options": [{ "optionId": "international_06_a", "text": "Good afternoon." }, { "optionId": "international_06_b", "text": "You're welcome." }, { "optionId": "international_06_c", "text": "I'm James." }] } } },
-    { "type": "dialogue", "dialogue": { "exchangeId": "international_07", "turns": [{ "speaker": "Amina", "text": "My bus is here.", "audioFile": "" }, { "speaker": "Amina", "text": "Bye, James!", "audioFile": "" }], "question": { "blankSentence": "Amina says: Bye, James!", "correctAnswerId": "international_07_c", "explanation": "Vedalaşırken 'Bye!' denir.", "options": [{ "optionId": "international_07_a", "text": "Sure." }, { "optionId": "international_07_b", "text": "Good morning." }, { "optionId": "international_07_c", "text": "Bye!" }] } } }
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_01",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Hi!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: Hi!",
+          "correctAnswerId": "international_01_b",
+          "explanation": "'Hi!' ifadesine 'Hi!' ile cevap verilebilir.",
+          "options": [
+            {
+              "optionId": "international_01_a",
+              "text": "Good evening."
+            },
+            {
+              "optionId": "international_01_b",
+              "text": "Hi!"
+            },
+            {
+              "optionId": "international_01_c",
+              "text": "Thank you."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_02",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I’m Amina. I’m from Egypt.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: I’m Amina. I’m from Egypt.",
+          "correctAnswerId": "international_02_c",
+          "explanation": "Amina'nın Türkiye'ye geliş nedenini sormak için 'Are you on holiday?' uygundur.",
+          "options": [
+            {
+              "optionId": "international_02_a",
+              "text": "Thank you"
+            },
+            {
+              "optionId": "international_02_b",
+              "text": "You’re American, right?"
+            },
+            {
+              "optionId": "international_02_c",
+              "text": "Are you on holiday?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_02_reply",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "No. I’m an exchange student.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Me too.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_matching_intro",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "We’ll meet students from different countries.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I know some country names. Nationalities are harder.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Let’s practise while we wait.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_1",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Let’s start with the regions.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "regions",
+        "instruction": "Match the regions with their Turkish meanings.",
+        "wordIds": [
+          45,
+          49,
+          52,
+          54,
+          68
+        ],
+        "customPairs": [
+          {
+            "pairId": "airport_america",
+            "english": "America",
+            "turkish": "Amerika"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_2",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Europe — European. The words are different.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "nationalities_by_region",
+        "instruction": "Match the nationalities with their Turkish meanings.",
+        "wordIds": [
+          46,
+          47,
+          48,
+          53,
+          55,
+          69
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_3",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "North America and South America. Let’s check both.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "american_regions",
+        "instruction": "Match the regions and nationalities.",
+        "wordIds": [
+          88,
+          89,
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_4",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Now let’s look at countries and nationalities.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_01",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          50,
+          51,
+          56,
+          57,
+          58,
+          59
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_5",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Egypt is in this group. That’s my country.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_02",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          60,
+          61,
+          62,
+          63,
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_6",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "England, France and Germany. What about the nationalities?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_03",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          66,
+          67,
+          70,
+          71,
+          72,
+          73
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_7",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Let’s try the next group.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_04",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_8",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Italy — Italian. I’m starting to see the pattern.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_05",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_9",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Some words change more. Let’s check these carefully.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_06",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          86,
+          87,
+          90,
+          91,
+          92,
+          93
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Switzerland — Swiss. That one is different.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_07",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          94,
+          95,
+          98,
+          99,
+          100,
+          101
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_round_intro_11",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And here’s Türkiye, where we are now.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "countries_08",
+        "instruction": "Match the countries and nationalities.",
+        "wordIds": [
+          102,
+          103,
+          104,
+          105,
+          106
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_03",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Where are you from?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I’m from the United States.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "You’re American, right?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: You’re American, right?",
+          "correctAnswerId": "international_03_b",
+          "explanation": "‘You are ...?’ sorusuna uygun kısa cevap ‘Yes, I am.’ olur.",
+          "options": [
+            {
+              "optionId": "international_03_a",
+              "text": "Yes, I do."
+            },
+            {
+              "optionId": "international_03_b",
+              "text": "Yes, I am."
+            },
+            {
+              "optionId": "international_03_c",
+              "text": "Yes, I can."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_04",
+        "turns": [],
+        "question": {
+          "blankSentence": "James hatıra fotoğrafı çekmek istiyor.",
+          "correctAnswerId": "international_04_b",
+          "explanation": "Fotoğraf çekmek için 'Can I take a photo?' denir.",
+          "options": [
+            {
+              "optionId": "international_04_a",
+              "text": "Are you on holiday?"
+            },
+            {
+              "optionId": "international_04_b",
+              "text": "Can I take a photo?"
+            },
+            {
+              "optionId": "international_04_c",
+              "text": "You’re welcome."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_04_reply",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Sure.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_05",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Can I take a photo too?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: Can I take a photo too?",
+          "correctAnswerId": "international_05_b",
+          "explanation": "İzin isteyen birine 'Sure.' ile cevap verilebilir.",
+          "options": [
+            {
+              "optionId": "international_05_a",
+              "text": "No, I’m not."
+            },
+            {
+              "optionId": "international_05_b",
+              "text": "Sure."
+            },
+            {
+              "optionId": "international_05_c",
+              "text": "You’re welcome."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_06",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Thanks!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: Thanks!",
+          "correctAnswerId": "international_06_b",
+          "explanation": "'Thanks!' ifadesine 'You're welcome.' ile cevap verilir.",
+          "options": [
+            {
+              "optionId": "international_06_a",
+              "text": "Good afternoon."
+            },
+            {
+              "optionId": "international_06_b",
+              "text": "You’re welcome."
+            },
+            {
+              "optionId": "international_06_c",
+              "text": "I’m James."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_bus",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "The university bus is here. Let’s go.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "See you at the university.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "international_07",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Bye, James!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: Bye, James!",
+          "correctAnswerId": "international_07_c",
+          "explanation": "Vedalaşırken 'Bye!' denir.",
+          "options": [
+            {
+              "optionId": "international_07_a",
+              "text": "Sure."
+            },
+            {
+              "optionId": "international_07_b",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "international_07_c",
+              "text": "Bye!"
+            }
+          ]
+        }
+      }
+    }
   ]
 }

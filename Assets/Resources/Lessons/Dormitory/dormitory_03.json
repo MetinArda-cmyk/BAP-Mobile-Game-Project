@@ -1,23 +1,36 @@
 {
   "lessonId": "dormitory_03_first_evening",
   "lessonName": "Dormitory 3 — First Evening",
-  "completionMessage": "Next: Beykoz Üniversitesi Kayıp Eşya Ofisi",
+  "completionMessage": "DORMITORY COMPLETE\n\nNext: Beykoz Üniversitesi Kayıp Eşya Ofisi",
   "steps": [
     {
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "dormitory_03_question_01_greeting",
         "turns": [
-          { "speaker": "Amina", "text": "Good evening, James.", "audioFile": "" }
+          {
+            "speaker": "Amina",
+            "text": "Good evening, James.",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Amina: Good evening, James.",
           "correctAnswerId": "dormitory_03_q01_c",
           "explanation": "Akşam selamlaşmasına ‘Good evening.’ ile karşılık verilir.",
           "options": [
-            { "optionId": "dormitory_03_q01_a", "text": "Good morning." },
-            { "optionId": "dormitory_03_q01_b", "text": "Good afternoon." },
-            { "optionId": "dormitory_03_q01_c", "text": "Good evening." }
+            {
+              "optionId": "dormitory_03_q01_a",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "dormitory_03_q01_b",
+              "text": "Good afternoon."
+            },
+            {
+              "optionId": "dormitory_03_q01_c",
+              "text": "Good evening."
+            }
           ]
         }
       }
@@ -27,16 +40,29 @@
       "dialogue": {
         "exchangeId": "dormitory_03_question_02_room",
         "turns": [
-          { "speaker": "Amina", "text": "What do you think of your room?", "audioFile": "" }
+          {
+            "speaker": "Amina",
+            "text": "What do you think of your room?",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Amina: What do you think of your room?",
           "correctAnswerId": "dormitory_03_q02_c",
           "explanation": "Oda hakkındaki olumlu görüş ‘It’s nice. I like it.’ ile ifade edilir.",
           "options": [
-            { "optionId": "dormitory_03_q02_a", "text": "Thank you." },
-            { "optionId": "dormitory_03_q02_b", "text": "Can you help me, please?" },
-            { "optionId": "dormitory_03_q02_c", "text": "It’s nice. I like it." }
+            {
+              "optionId": "dormitory_03_q02_a",
+              "text": "Thank you."
+            },
+            {
+              "optionId": "dormitory_03_q02_b",
+              "text": "Can you help me, please?"
+            },
+            {
+              "optionId": "dormitory_03_q02_c",
+              "text": "It’s nice. I like it."
+            }
           ]
         }
       }
@@ -46,7 +72,11 @@
       "dialogue": {
         "exchangeId": "dormitory_03_reply_02",
         "turns": [
-          { "speaker": "Amina", "text": "Mine is nice too.", "audioFile": "" }
+          {
+            "speaker": "Amina",
+            "text": "Mine is nice too.",
+            "audioFile": ""
+          }
         ]
       }
     },
@@ -55,16 +85,29 @@
       "dialogue": {
         "exchangeId": "dormitory_03_question_03_room_type",
         "turns": [
-          { "speaker": "Amina", "text": "Is your room for one person or two?", "audioFile": "" }
+          {
+            "speaker": "Amina",
+            "text": "Is your room for one person or two?",
+            "audioFile": ""
+          }
         ],
         "question": {
           "blankSentence": "Amina: Is your room for one person or two?",
           "correctAnswerId": "dormitory_03_q03_b",
           "explanation": "A room for one person is a single room.",
           "options": [
-            { "optionId": "dormitory_03_q03_a", "text": "It’s on the second floor." },
-            { "optionId": "dormitory_03_q03_b", "text": "It’s a single room." },
-            { "optionId": "dormitory_03_q03_c", "text": "You’re welcome." }
+            {
+              "optionId": "dormitory_03_q03_a",
+              "text": "It’s on the second floor."
+            },
+            {
+              "optionId": "dormitory_03_q03_b",
+              "text": "It’s a single room."
+            },
+            {
+              "optionId": "dormitory_03_q03_c",
+              "text": "You’re welcome."
+            }
           ]
         }
       }
@@ -72,9 +115,68 @@
     {
       "type": "dialogue",
       "dialogue": {
+        "exchangeId": "dormitory_03_question_04_reception",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Where is the reception?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "blankSentence": "Amina: Where is the reception?",
+          "correctAnswerId": "dormitory_03_question_04_reception_b",
+          "explanation": "Tekrar dene!",
+          "options": [
+            {
+              "optionId": "dormitory_03_question_04_reception_a",
+              "text": "It’s on the second floor."
+            },
+            {
+              "optionId": "dormitory_03_question_04_reception_b",
+              "text": "It’s on the ground floor."
+            },
+            {
+              "optionId": "dormitory_03_question_04_reception_c",
+              "text": "It’s in the lift."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dormitory_03_reception_reply",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Thanks, James.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "You’re welcome.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
         "exchangeId": "dormitory_03_end",
         "turns": [
-          { "speaker": "Amina", "text": "See you tomorrow, James.", "audioFile": "" }
+          {
+            "speaker": "Amina",
+            "text": "See you tomorrow, James.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "See you tomorrow.",
+            "audioFile": ""
+          }
         ]
       }
     }
