@@ -23,6 +23,8 @@ public class DialogueChoiceManager : MonoBehaviour
     [SerializeField] TextMeshProUGUI speakerNameText;
     [SerializeField] TextMeshProUGUI dialogueText;
     [SerializeField] GameObject continueHint;
+    [Tooltip("Açık olduğunda yalnızca dokunma ipucu görünür. Diyalog her durumda ekrana dokunarak ilerler.")]
+    [SerializeField] bool showTapHint = false;
 
     [Header("Boşluk Cümle")]
     [SerializeField] GameObject blankSentencePanel;
@@ -35,6 +37,7 @@ public class DialogueChoiceManager : MonoBehaviour
     [Header("Feedback")]
     [SerializeField] GameObject feedbackPanel;
     [SerializeField] TextMeshProUGUI feedbackText;
+    [Tooltip("Eski sahnelerde atanmış olabilir. Yeni akışta kullanılmaz ve otomatik gizlenir.")]
     [SerializeField] Button continueButton;
 
     [Header("Bölüm Sonu")]
@@ -64,12 +67,15 @@ public class DialogueChoiceManager : MonoBehaviour
 
     // Bekleme state'leri — her biri bağımsız
     bool tapReceived = false;
-    bool continuePressed = false;
     bool choiceMade = false;
     string lastChoiceId = "";
 
     void Awake()
     {
+        // Eski "devam" butonu artık gerekmez: diyalog ve geri bildirim
+        // ekranda herhangi bir yere dokunularak ilerler.
+        if (continueButton) continueButton.gameObject.SetActive(false);
+
         audioSource = gameObject.AddComponent<AudioSource>();
 
         if (waiterTransform != null)
@@ -92,8 +98,6 @@ public class DialogueChoiceManager : MonoBehaviour
 
     void Start()
     {
-        if (continueButton) continueButton.onClick.AddListener(() => continuePressed = true);
-
         if (runLessonOnStart)
         {
             if (backButton) backButton.onClick.AddListener(OnBackPressed);
@@ -184,7 +188,7 @@ public class DialogueChoiceManager : MonoBehaviour
         }
 
         yield return StartCoroutine(TypewriterEffect(turn.text));
-        if (continueHint) continueHint.SetActive(true);
+        if (continueHint) continueHint.SetActive(showTapHint);
     }
 
     void HighlightSpeaker(bool waiterSpeaking)
@@ -286,9 +290,8 @@ public class DialogueChoiceManager : MonoBehaviour
             }
         }
 
-        // Devam butonunu bekle.
-        continuePressed = false;
-        yield return new WaitUntil(() => continuePressed);
+        // Geri bildirim de diyalog gibi ekranda herhangi bir yere dokununca kapanır.
+        yield return StartCoroutine(WaitForTap());
         if (feedbackPanel) feedbackPanel.SetActive(false);
 
         if (!isCorrect)

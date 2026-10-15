@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5fe6b00e89b11594b894226bb006e545
+guid: 91778ef4815ce894695b537b5a2f37b2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8740764704934885337
-    second: Airport Skech_0
+      213: 6659604552618740125
+    second: IMG_1505_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Airport Skech_0
+      name: IMG_1505_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1280
-        height: 720
+        width: 720
+        height: 1280
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9d77ae6403f6d4970800000000000000
-      internalID: 8740764704934885337
+      spriteID: d990a677e0bab6c50800000000000000
+      internalID: 6659604552618740125
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Airport Skech_0: 8740764704934885337
+      IMG_1505_0: 6659604552618740125
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
