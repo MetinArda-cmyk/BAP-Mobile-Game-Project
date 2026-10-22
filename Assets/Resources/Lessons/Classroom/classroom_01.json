@@ -10,7 +10,7 @@
         "turns": [
           {
             "speaker": "Priya",
-            "text": "Welcome to Beykoz ___.",
+            "text": "Welcome to Beykoz _____.",
             "audioFile": ""
           }
         ],
@@ -36,6 +36,37 @@
       }
     },
     {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_look_around",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Before we start, let’s look around the classroom.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "OK.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_object_intro_1",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "We use the board in our lessons.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
       "type": "point_click",
       "pointClick": {
         "wordId": "129",
@@ -43,10 +74,23 @@
         "turkish": "tahta",
         "targetObjectId": "board_object",
         "taskInstruction": "Find the board.",
-        "taskInstructionTR": "Tahtayı bul.",
-        "showTurkish": true,
+        "taskInstructionTR": "",
+        "showTurkish": false,
         "showHintOnFirst": false,
         "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_object_intro_2",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Here’s a chair for you.",
+            "audioFile": ""
+          }
+        ]
       }
     },
     {
@@ -57,10 +101,23 @@
         "turkish": "sandalye",
         "targetObjectId": "chair_object",
         "taskInstruction": "Find the chair.",
-        "taskInstructionTR": "Sandalyeyi bul.",
-        "showTurkish": true,
+        "taskInstructionTR": "",
+        "showTurkish": false,
         "showHintOnFirst": false,
         "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_object_intro_3",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Your desk is here.",
+            "audioFile": ""
+          }
+        ]
       }
     },
     {
@@ -71,10 +128,23 @@
         "turkish": "sıra / çalışma masası",
         "targetObjectId": "desk_object",
         "taskInstruction": "Find the desk.",
-        "taskInstructionTR": "Sırayı bul.",
-        "showTurkish": true,
+        "taskInstructionTR": "",
+        "showTurkish": false,
         "showHintOnFirst": false,
         "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_object_intro_4",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "This is the classroom door.",
+            "audioFile": ""
+          }
+        ]
       }
     },
     {
@@ -85,10 +155,23 @@
         "turkish": "kapı",
         "targetObjectId": "door_object",
         "taskInstruction": "Find the door.",
-        "taskInstructionTR": "Kapıyı bul.",
-        "showTurkish": true,
+        "taskInstructionTR": "",
+        "showTurkish": false,
         "showHintOnFirst": false,
         "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_object_intro_5",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "We use the screen too.",
+            "audioFile": ""
+          }
+        ]
       }
     },
     {
@@ -99,10 +182,23 @@
         "turkish": "ekran",
         "targetObjectId": "screen_object",
         "taskInstruction": "Find the screen.",
-        "taskInstructionTR": "Ekranı bul.",
-        "showTurkish": true,
+        "taskInstructionTR": "",
+        "showTurkish": false,
         "showHintOnFirst": false,
         "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_object_intro_6",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "And there’s the window.",
+            "audioFile": ""
+          }
+        ]
       }
     },
     {
@@ -113,10 +209,46 @@
         "turkish": "pencere",
         "targetObjectId": "window_object",
         "taskInstruction": "Find the window.",
-        "taskInstructionTR": "Pencereyi bul.",
-        "showTurkish": true,
+        "taskInstructionTR": "",
+        "showTurkish": false,
         "showHintOnFirst": false,
         "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_matching_intro",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Now let’s learn the words you’ll need in class.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "There are a few I don’t know.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya",
+            "text": "That’s OK. Let’s go through them together.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_round_intro_1",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "First, a few more things in the classroom.",
+            "audioFile": ""
+          }
+        ]
       }
     },
     {
@@ -129,6 +261,19 @@
           134,
           136,
           137
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_round_intro_2",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "These help you organise your work and check words.",
+            "audioFile": ""
+          }
         ]
       }
     },
@@ -146,6 +291,19 @@
       }
     },
     {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_round_intro_3",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "We can read on paper or on a computer.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
       "type": "matching",
       "matching": {
         "roundId": "classroom_01_round_3",
@@ -155,6 +313,19 @@
           193,
           196,
           204
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "classroom_01_round_intro_4",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "And these are useful for writing and class activities.",
+            "audioFile": ""
+          }
         ]
       }
     },
@@ -177,8 +348,13 @@
         "exchangeId": "classroom_01_end",
         "turns": [
           {
+            "speaker": "James",
+            "text": "I know the classroom better now.",
+            "audioFile": ""
+          },
+          {
             "speaker": "Priya",
-            "text": "Now let’s look at your class schedule.",
+            "text": "Good. Next, let’s look at your class schedule.",
             "audioFile": ""
           }
         ]
