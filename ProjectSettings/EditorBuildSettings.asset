@@ -32,6 +32,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ClassroomScheduleScene.unity
     guid: 23da0246bf4346728635524e2afe112f
+  - enabled: 1
+    path: Assets/Scenes/DormitoryAroundBuildingScene.unity
+    guid: 492bbde98ecc4e4790253b5196181e64
+  - enabled: 1
+    path: Assets/Scenes/DormitoryCheckInScene.unity
+    guid: 623f99a961924aebab1040514842dba6
+  - enabled: 1
+    path: Assets/Scenes/DormitoryFirstEveningScene.unity
+    guid: cfa6d428a0be452eb9eaa0319e9bc44d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
