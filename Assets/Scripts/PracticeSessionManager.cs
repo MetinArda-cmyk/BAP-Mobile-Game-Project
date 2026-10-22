@@ -5,6 +5,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Serialization;
+using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Çoktan seçmeli pratik oturumunun UI ve akışını yönetir.
@@ -31,7 +32,15 @@ public class PracticeSessionManager : MonoBehaviour
     [SerializeField] TextMeshProUGUI emptyPoolText;
     [SerializeField] TextMeshProUGUI resultText;
     [SerializeField] Button newSessionButton;
+    [Tooltip("PracticePanel'ın doğrudan çocuğu olan, her ekranda görünen geri butonu.")]
     [SerializeField] Button exitButton;
+    [Tooltip("Boş havuz uyarısı içindeki isteğe bağlı Ana Menü butonu.")]
+    [SerializeField] Button emptyPoolExitButton;
+    [Tooltip("Oturum sonucu içindeki isteğe bağlı Ana Menü butonu.")]
+    [SerializeField] Button resultExitButton;
+
+    [Header("Geri Dönüş")]
+    [SerializeField] string mainMenuSceneName = "MainScene";
 
     [Header("Oturum Kuralları")]
     [SerializeField, Min(1)] int maximumQuestionCount = 10;
@@ -61,7 +70,9 @@ public class PracticeSessionManager : MonoBehaviour
             legacyContinueButton.gameObject.SetActive(false);
 
         newSessionButton?.onClick.AddListener(OpenPractice);
-        exitButton?.onClick.AddListener(ExitPractice);
+        AddExitListener(exitButton);
+        AddExitListener(emptyPoolExitButton);
+        AddExitListener(resultExitButton);
     }
 
     void OnApplicationPause(bool pauseStatus) => applicationPaused = pauseStatus;
@@ -105,7 +116,17 @@ public class PracticeSessionManager : MonoBehaviour
         StopQuestionTimer();
         StopNextTapWait();
         if (practicePanel != null) practicePanel.SetActive(false);
-        ExitRequested?.Invoke();
+
+        if (ExitRequested != null)
+        {
+            ExitRequested.Invoke();
+            return;
+        }
+
+        // Inspector'da MainMenuManager bağlantısı unutulursa oyuncu pratikte
+        // kilitli kalmasın; ana menü sahnesini güvenli şekilde yeniden aç.
+        Debug.LogWarning("[Practice] MainMenuManager bağlantısı bulunamadı; MainScene yeniden açılıyor.");
+        SceneManager.LoadScene(mainMenuSceneName);
     }
 
     void ShowQuestion()
@@ -314,6 +335,11 @@ public class PracticeSessionManager : MonoBehaviour
         if (nextTapRoutine == null) return;
         StopCoroutine(nextTapRoutine);
         nextTapRoutine = null;
+    }
+
+    void AddExitListener(Button button)
+    {
+        if (button != null) button.onClick.AddListener(ExitPractice);
     }
 
     void UpdateTimerText(float seconds)

@@ -752,7 +752,7 @@ MonoBehaviour:
   - {fileID: 0}
   feedbackPanel: {fileID: 0}
   feedbackText: {fileID: 0}
-  continueButton: {fileID: 0}
+  legacyContinueButton: {fileID: 0}
   completionPanel: {fileID: 0}
   completionText: {fileID: 0}
   completionBackButton: {fileID: 0}
@@ -804,11 +804,14 @@ MonoBehaviour:
   - {fileID: 1409165645}
   - {fileID: 622486973}
   - {fileID: 1004862368}
-  continueButton: {fileID: 260209641}
+  legacyContinueButton: {fileID: 260209641}
   emptyPoolText: {fileID: 0}
   resultText: {fileID: 0}
   newSessionButton: {fileID: 0}
   exitButton: {fileID: 0}
+  emptyPoolExitButton: {fileID: 0}
+  resultExitButton: {fileID: 0}
+  mainMenuSceneName: MainScene
   maximumQuestionCount: 10
   secondsPerQuestion: 15
   normalAnswerColor: {r: 1, g: 1, b: 1, a: 1}

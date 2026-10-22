@@ -677,11 +677,11 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1557809123}
-  m_Father: {fileID: 1464596643}
+  m_Father: {fileID: 1708797881}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 490, y: -907}
   m_SizeDelta: {x: 400, y: 100}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &526756768
@@ -2082,7 +2082,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1708797881}
-  - {fileID: 526756767}
   m_Father: {fileID: 1479449009}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -2924,6 +2923,7 @@ RectTransform:
   - {fileID: 1498330923}
   - {fileID: 998587471}
   - {fileID: 1580992478}
+  - {fileID: 526756767}
   m_Father: {fileID: 1464596643}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -2953,6 +2953,7 @@ MonoBehaviour:
   speakerNameText: {fileID: 577436263}
   dialogueText: {fileID: 552012045}
   continueHint: {fileID: 213653585}
+  showTapHint: 0
   blankSentencePanel: {fileID: 468889941}
   blankSentenceText: {fileID: 1540044956}
   choicePanel: {fileID: 1498330922}
@@ -2962,13 +2963,15 @@ MonoBehaviour:
   - {fileID: 813620045}
   feedbackPanel: {fileID: 998587470}
   feedbackText: {fileID: 96063949}
-  continueButton: {fileID: 1377673376}
+  legacyContinueButton: {fileID: 1377673376}
   completionPanel: {fileID: 1580992477}
   completionText: {fileID: 1815574688}
   completionBackButton: {fileID: 1650247266}
   backButton: {fileID: 526756768}
   typewriterSpeed: 0.04
   slideInDuration: 0.4
+  animateCharacterEntrance: 1
+  dimInactiveSpeaker: 1
 --- !u!1 &1815574686
 GameObject:
   m_ObjectHideFlags: 0
