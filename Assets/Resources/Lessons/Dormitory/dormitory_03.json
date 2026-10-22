@@ -15,6 +15,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_good_evening",
           "blankSentence": "Amina: Good evening, James.",
           "correctAnswerId": "dormitory_03_q01_c",
           "explanation": "Akşam selamlaşmasına ‘Good evening.’ ile karşılık verilir.",
@@ -47,6 +48,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_its_nice_i_like_it",
           "blankSentence": "Amina: What do you think of your room?",
           "correctAnswerId": "dormitory_03_q02_c",
           "explanation": "Oda hakkındaki olumlu görüş ‘It’s nice. I like it.’ ile ifade edilir.",
@@ -92,6 +94,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_its_a_single_room",
           "blankSentence": "Amina: Is your room for one person or two?",
           "correctAnswerId": "dormitory_03_q03_b",
           "explanation": "A room for one person is a single room.",
@@ -124,6 +127,7 @@
           }
         ],
         "question": {
+          "contentId": "pattern_reception_is_on_the_ground_floor",
           "blankSentence": "Amina: Where is the reception?",
           "correctAnswerId": "dormitory_03_question_04_reception_b",
           "explanation": "Tekrar dene!",

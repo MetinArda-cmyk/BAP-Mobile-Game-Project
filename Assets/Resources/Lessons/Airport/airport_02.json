@@ -7,6 +7,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_1",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -35,6 +36,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_round_1_end",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -48,6 +50,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_2",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -75,6 +78,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_3",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -102,6 +106,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_4",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -129,6 +134,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_5",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -157,6 +163,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_6",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -184,6 +191,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_intro_7",
+        "question": null,
         "turns": [
           {
             "speaker": "James",
@@ -211,6 +219,7 @@
       "type": "dialogue",
       "dialogue": {
         "exchangeId": "numbers_end",
+        "question": null,
         "turns": [
           {
             "speaker": "James",

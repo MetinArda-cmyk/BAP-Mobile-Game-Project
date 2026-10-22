@@ -15,6 +15,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_good_morning",
           "blankSentence": "Deniz: Good morning.",
           "correctAnswerId": "dormitory_01_q01_b",
           "explanation": "Sabah selamlaşmasına ‘Good morning.’ ile karşılık verilir.",
@@ -47,6 +48,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_can_you_help_me_please",
           "blankSentence": "Deniz: Hello. What do you need?",
           "correctAnswerId": "dormitory_01_q02_b",
           "explanation": "Yardım istemek için ‘Can you help me, please?’ denir.",
@@ -115,6 +117,7 @@
           }
         ],
         "question": {
+          "contentId": "pattern_i_need_a_single_room",
           "blankSentence": "I need ___, please.",
           "correctAnswerId": "dormitory_01_q03_b",
           "explanation": "Tek kişilik oda istemek için ‘a single room’ seçilir.",
@@ -160,6 +163,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_thank_you",
           "blankSentence": "Deniz: Here is your room card.",
           "correctAnswerId": "dormitory_01_q04_c",
           "explanation": "Bir şey verildiğinde teşekkür etmek için ‘Thank you.’ denir.",

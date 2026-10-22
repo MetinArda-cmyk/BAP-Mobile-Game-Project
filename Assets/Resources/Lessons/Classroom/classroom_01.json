@@ -15,6 +15,7 @@
           }
         ],
         "question": {
+          "contentId": "word_university",
           "blankSentence": "Welcome to Beykoz ___.",
           "correctAnswerId": "classroom_01_welcome_c",
           "explanation": "Beykoz bir üniversitedir. Doğru kelime university.",

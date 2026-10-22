@@ -15,6 +15,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_sorry_im_late",
           "blankSentence": "Priya: James, you’re late.",
           "correctAnswerId": "classroom_03_q01_c",
           "explanation": "Geç kaldığında özür dilemek için ‘Sorry I’m late.’ denir.",
@@ -73,6 +74,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_sit_down",
           "blankSentence": "Priya: Sit down.",
           "correctAnswerId": "classroom_03_q02_b",
           "explanation": "Doğru anlam ‘Otur.’ ifadesidir.",
@@ -105,6 +107,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_stand_up",
           "blankSentence": "Priya: Stand up.",
           "correctAnswerId": "classroom_03_q03_c",
           "explanation": "Doğru anlam ‘Ayağa kalk.’ ifadesidir.",
@@ -137,6 +140,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_open_your_books",
           "blankSentence": "Priya: Open your books, please.",
           "correctAnswerId": "classroom_03_q04_b",
           "explanation": "Doğru anlam ‘Kitaplarınızı açın, lütfen.’ ifadesidir.",
@@ -169,6 +173,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_close_the_door",
           "blankSentence": "Priya: Close the door.",
           "correctAnswerId": "classroom_03_q05_b",
           "explanation": "Doğru anlam ‘Kapıyı kapat.’ ifadesidir.",
@@ -201,6 +206,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_look_at_the_board",
           "blankSentence": "Priya: Look at the board.",
           "correctAnswerId": "classroom_03_q06_b",
           "explanation": "Doğru anlam ‘Tahtaya bak.’ ifadesidir.",
@@ -233,6 +239,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_read_the_text",
           "blankSentence": "Priya: Read the text.",
           "correctAnswerId": "classroom_03_q07_b",
           "explanation": "Doğru anlam ‘Metni oku.’ ifadesidir.",
@@ -265,6 +272,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_answer_the_questions",
           "blankSentence": "Priya: Answer the questions.",
           "correctAnswerId": "classroom_03_q08_c",
           "explanation": "Doğru anlam ‘Soruları cevapla.’ ifadesidir.",
@@ -297,6 +305,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_do_exercise_a",
           "blankSentence": "Priya: Do exercise A.",
           "correctAnswerId": "classroom_03_q09_b",
           "explanation": "Doğru anlam ‘A alıştırmasını yap.’ ifadesidir.",
@@ -329,6 +338,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_go_to_page_eighty_four",
           "blankSentence": "Priya: Go to page Eighty Four.",
           "correctAnswerId": "classroom_03_q10_c",
           "explanation": "Doğru anlam ‘84. sayfaya git.’ ifadesidir.",
@@ -361,6 +371,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_listen_and_repeat",
           "blankSentence": "Priya: Listen and repeat.",
           "correctAnswerId": "classroom_03_q11_b",
           "explanation": "Doğru anlam ‘Dinle ve tekrar et.’ ifadesidir.",
@@ -393,6 +404,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_turn_off_your_phone",
           "blankSentence": "Priya: Turn off your phone.",
           "correctAnswerId": "classroom_03_q12_b",
           "explanation": "Doğru anlam ‘Telefonunu kapat.’ ifadesidir.",
@@ -425,6 +437,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_stop_talking",
           "blankSentence": "Priya: Please stop talking!",
           "correctAnswerId": "classroom_03_q13_c",
           "explanation": "Doğru anlam ‘Lütfen konuşmayı bırakın!’ ifadesidir.",
@@ -457,6 +470,7 @@
           }
         ],
         "question": {
+          "contentId": "instruction_work_in_pairs",
           "blankSentence": "Priya: Work in pairs.",
           "correctAnswerId": "classroom_03_q14_b",
           "explanation": "‘Work in pairs.’ ifadesi ‘İkişerli çalışın.’ anlamına gelir.",

@@ -15,6 +15,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_hi",
           "blankSentence": "Amina: Hi!",
           "correctAnswerId": "international_01_b",
           "explanation": "'Hi!' ifadesine 'Hi!' ile cevap verilebilir.",
@@ -47,6 +48,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_are_you_on_holiday",
           "blankSentence": "Amina: I’m Amina. I’m from Egypt.",
           "correctAnswerId": "international_02_c",
           "explanation": "Amina'nın Türkiye'ye geliş nedenini sormak için 'Are you on holiday?' uygundur.",
@@ -399,7 +401,7 @@
         "turns": [
           {
             "speaker": "Amina",
-            "text": "And here’s Türkiye, where we are now.",
+            "text": "And here’s Turkey, where we are now.",
             "audioFile": ""
           }
         ]
@@ -441,6 +443,7 @@
           }
         ],
         "question": {
+          "contentId": "pattern_yes_i_am",
           "blankSentence": "Amina: You’re American, right?",
           "correctAnswerId": "international_03_b",
           "explanation": "‘You are ...?’ sorusuna uygun kısa cevap ‘Yes, I am.’ olur.",
@@ -467,6 +470,7 @@
         "exchangeId": "international_04",
         "turns": [],
         "question": {
+          "contentId": "phrase_can_i_take_a_photo",
           "blankSentence": "James hatıra fotoğrafı çekmek istiyor.",
           "correctAnswerId": "international_04_b",
           "explanation": "Fotoğraf çekmek için 'Can I take a photo?' denir.",
@@ -512,6 +516,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_sure_photo_permission",
           "blankSentence": "Amina: Can I take a photo too?",
           "correctAnswerId": "international_05_b",
           "explanation": "İzin isteyen birine 'Sure.' ile cevap verilebilir.",
@@ -544,6 +549,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_youre_welcome",
           "blankSentence": "Amina: Thanks!",
           "correctAnswerId": "international_06_b",
           "explanation": "'Thanks!' ifadesine 'You're welcome.' ile cevap verilir.",
@@ -594,6 +600,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_bye",
           "blankSentence": "Amina: Bye, James!",
           "correctAnswerId": "international_07_c",
           "explanation": "Vedalaşırken 'Bye!' denir.",

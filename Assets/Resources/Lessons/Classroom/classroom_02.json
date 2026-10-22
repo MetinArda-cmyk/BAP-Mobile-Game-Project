@@ -89,6 +89,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_can_i_have_a_copy_please",
           "blankSentence": "Priya: James, you don’t have a worksheet.",
           "correctAnswerId": "classroom_02_q1_b",
           "explanation": "Bir çalışma kâğıdı istemek için ‘Can I have a copy, please?’ denir.",
@@ -134,6 +135,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_can_you_help_me_please",
           "blankSentence": "Priya: Is the exercise difficult?",
           "correctAnswerId": "classroom_02_q2_b",
           "explanation": "Yardım istemek için ‘Can you help me, please?’ denir.",
@@ -179,6 +181,7 @@
           }
         ],
         "question": {
+          "contentId": "pattern_how_do_you_say_in_english",
           "blankSentence": "Priya: Is there a word you want to ask about?",
           "correctAnswerId": "classroom_02_q3_b",
           "explanation": "Bir kelimenin İngilizcesini sormak için ‘How do you say … in English?’ denir.",
@@ -224,6 +227,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_how_do_you_spell_it",
           "blankSentence": "Priya: The word is ‘pencil’.",
           "correctAnswerId": "classroom_02_q4_b",
           "explanation": "Bir kelimenin harflerini sormak için ‘How do you spell it?’ denir.",
@@ -269,6 +273,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_i_dont_know",
           "blankSentence": "Priya: James, what’s the answer to question three?",
           "correctAnswerId": "classroom_02_q5_a",
           "explanation": "Cevabı bilmediğini belirtmek için ‘I don’t know.’ denir.",
@@ -301,6 +306,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_i_dont_understand",
           "blankSentence": "Priya: Is everything clear?",
           "correctAnswerId": "classroom_02_q6_b",
           "explanation": "Anlamadığını belirtmek için ‘I don’t understand.’ denir.",
@@ -346,6 +352,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_can_you_repeat_that_please",
           "blankSentence": "Priya: Open your books, go to page 84, and look at exercise A.",
           "correctAnswerId": "classroom_02_q7_c",
           "explanation": "Bir yönergenin tekrarını istemek için ‘Sorry, can you repeat that, please?’ denir.",
@@ -391,6 +398,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_what_page_is_it",
           "blankSentence": "Amina: We need to open our books.",
           "correctAnswerId": "classroom_02_q8_b",
           "explanation": "Sayfayı sormak için ‘What page is it?’ denir.",

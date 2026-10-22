@@ -15,6 +15,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_good_morning",
           "blankSentence": "Ece: Good morning.",
           "correctAnswerId": "arrival_01_b",
           "explanation": "Sabah saatlerinde doğru selamlaşma 'Good morning.' olur.",
@@ -42,12 +43,13 @@
         "turns": [
           {
             "speaker": "Ece",
-            "text": "I’m Ece. Welcome to Türkiye.",
+            "text": "I’m Ece. Welcome to Turkey.",
             "audioFile": ""
           }
         ],
         "question": {
-          "blankSentence": "Ece: I’m Ece. Welcome to Türkiye.",
+          "contentId": "phrase_thank_you",
+          "blankSentence": "Ece: I’m Ece. Welcome to Turkey.",
           "correctAnswerId": "arrival_02_a",
           "explanation": "Tekrar dene!",
           "options": [
@@ -87,12 +89,13 @@
         "turns": [
           {
             "speaker": "Ece",
-            "text": "Welcome to Türkiye. You are at the _____ now.",
+            "text": "Welcome to Turkey. You are at the _____ now.",
             "audioFile": ""
           }
         ],
         "question": {
-          "blankSentence": "Welcome to Türkiye. You are at the ___ now.",
+          "contentId": "word_airport",
+          "blankSentence": "Welcome to Turkey. You are at the ___ now.",
           "correctAnswerId": "arrival_03_c",
           "explanation": "Uçaktan inilen yer 'airport' yani havaalanıdır.",
           "options": [
@@ -129,6 +132,7 @@
           }
         ],
         "question": {
+          "contentId": "pattern_im_name",
           "blankSentence": "___ James.",
           "correctAnswerId": "arrival_04_c",
           "explanation": "Kendini tanıtmak için 'I'm James.' denir.",
@@ -161,6 +165,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_fine_thanks",
           "blankSentence": "Ece: How are you?",
           "correctAnswerId": "arrival_05_b",
           "explanation": "'How are you?' sorusuna 'Fine, thanks.' uygun bir cevaptır.",
@@ -253,6 +258,7 @@
           }
         ],
         "question": {
+          "contentId": "phrase_youre_welcome",
           "blankSentence": "Ece: Thank you.",
           "correctAnswerId": "arrival_07_c",
           "explanation": "'Thank you.' ifadesine 'You're welcome.' ile karşılık verilir.",
@@ -285,6 +291,7 @@
           }
         ],
         "question": {
+          "contentId": "word_first_name",
           "blankSentence": "James is your ___.",
           "correctAnswerId": "arrival_08_c",
           "explanation": "Kişinin adı 'first name' olarak adlandırılır.",
@@ -317,6 +324,7 @@
           }
         ],
         "question": {
+          "contentId": "word_surname",
           "blankSentence": "Carter is your ___.",
           "correctAnswerId": "arrival_09_b",
           "explanation": "Aile adı 'surname' olarak adlandırılır.",
@@ -349,6 +357,7 @@
           }
         ],
         "question": {
+          "contentId": "word_age",
           "blankSentence": "Your ___ is 21, right?",
           "correctAnswerId": "arrival_10_b",
           "explanation": "21 bir yaş bilgisidir: 'age'.",
@@ -381,6 +390,7 @@
           }
         ],
         "question": {
+          "contentId": "pattern_which_country_are_you_from",
           "blankSentence": "Which ___ are you from?",
           "correctAnswerId": "arrival_11_c",
           "explanation": "Nereden geldiğini sorarken 'Which country are you from?' denir.",
@@ -408,12 +418,13 @@
         "turns": [
           {
             "speaker": "Ece",
-            "text": "Where will you stay in Türkiye? I need your _____.",
+            "text": "Where will you stay in Turkey? I need your _____.",
             "audioFile": ""
           }
         ],
         "question": {
-          "blankSentence": "Where will you stay in Türkiye? I need your ___.",
+          "contentId": "word_address",
+          "blankSentence": "Where will you stay in Turkey? I need your ___.",
           "correctAnswerId": "arrival_12_c",
           "explanation": "Kalınacak yer bilgisi 'address' yani adrestir.",
           "options": [
@@ -445,6 +456,7 @@
           }
         ],
         "question": {
+          "contentId": "word_postcode",
           "blankSentence": "And what is the ___ for that address?",
           "correctAnswerId": "arrival_13_b",
           "explanation": "Adresin posta kodu 'postcode' olarak adlandırılır.",
@@ -484,6 +496,7 @@
         "exchangeId": "arrival_14",
         "turns": [],
         "question": {
+          "contentId": "phrase_good_morning",
           "blankSentence": "Saat: 09.00\nDoğru selamlaşmayı seç.",
           "correctAnswerId": "arrival_14_c",
           "explanation": "09.00 sabah olduğu için 'Good morning.' seçilir.",
@@ -510,6 +523,7 @@
         "exchangeId": "arrival_15",
         "turns": [],
         "question": {
+          "contentId": "phrase_good_afternoon",
           "blankSentence": "Saat: 15.00\nDoğru selamlaşmayı seç.",
           "correctAnswerId": "arrival_15_b",
           "explanation": "15.00 öğleden sonra olduğu için 'Good afternoon.' seçilir.",
@@ -536,6 +550,7 @@
         "exchangeId": "arrival_16",
         "turns": [],
         "question": {
+          "contentId": "phrase_good_evening",
           "blankSentence": "Saat: 20.00\nDoğru selamlaşmayı seç.",
           "correctAnswerId": "arrival_16_c",
           "explanation": "20.00 akşam olduğu için 'Good evening.' seçilir.",

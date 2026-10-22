@@ -157,7 +157,13 @@ public class DialogueChoiceManager : MonoBehaviour
             }
         }
 
-        if (exchange.question == null) yield break;
+        // JsonUtility can create an empty question object for a dialogue-only exchange.
+        // Finish its dialogue normally, then return to the sequenced lesson manager.
+        if (exchange.question == null ||
+            string.IsNullOrWhiteSpace(exchange.question.correctAnswerId) ||
+            exchange.question.options == null ||
+            exchange.question.options.Count == 0)
+            yield break;
 
         bool questionSolved = false;
         while (!questionSolved)

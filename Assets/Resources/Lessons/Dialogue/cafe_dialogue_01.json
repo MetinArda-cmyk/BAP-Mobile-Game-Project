@@ -12,6 +12,7 @@
         }
       ],
       "question": {
+        "contentId": "pattern_id_like_a_coffee",
         "blankSentence": "I'd like ___, please.",
         "correctAnswerId": "opt_a",
         "explanation": "'A coffee' doğru seçimdir. Kafede sipariş verirken 'I'd like + nesne' kalıbı kullanılır.",
@@ -37,6 +38,7 @@
         }
       ],
       "question": {
+        "contentId": "pattern_how_much_is_that",
         "blankSentence": "How much ___ that?",
         "correctAnswerId": "opt_b",
         "explanation": "'Is' doğru seçimdir. 'How much is that?' fiyat sormak için kullanılan yaygın bir kalıptır.",
