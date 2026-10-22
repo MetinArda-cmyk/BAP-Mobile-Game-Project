@@ -5,6 +5,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using UnityEngine.SceneManagement;
+using UnityEngine.Serialization;
 
 public class DialogueChoiceManager : MonoBehaviour
 {
@@ -37,8 +38,9 @@ public class DialogueChoiceManager : MonoBehaviour
     [Header("Feedback")]
     [SerializeField] GameObject feedbackPanel;
     [SerializeField] TextMeshProUGUI feedbackText;
-    [Tooltip("Eski sahnelerde atanmış olabilir. Yeni akışta kullanılmaz ve otomatik gizlenir.")]
-    [SerializeField] Button continueButton;
+    [Tooltip("Eski sahne atamasını korur; yeni akışta otomatik gizlenir.")]
+    [FormerlySerializedAs("continueButton")]
+    [SerializeField] Button legacyContinueButton;
 
     [Header("Bölüm Sonu")]
     [SerializeField] GameObject completionPanel;
@@ -74,7 +76,7 @@ public class DialogueChoiceManager : MonoBehaviour
     {
         // Eski "devam" butonu artık gerekmez: diyalog ve geri bildirim
         // ekranda herhangi bir yere dokunularak ilerler.
-        if (continueButton) continueButton.gameObject.SetActive(false);
+        if (legacyContinueButton) legacyContinueButton.gameObject.SetActive(false);
 
         audioSource = gameObject.AddComponent<AudioSource>();
 
@@ -215,6 +217,17 @@ public class DialogueChoiceManager : MonoBehaviour
 
     IEnumerator ShowQuestion(ChoiceQuestion question)
     {
+        // JSON'da contentId varsa bu soru öğrenme içeriği olarak pratik
+        // havuzuna kaydedilir. Eski JSON'larda alan boş olabileceği için
+        // optionId'yi içerik kimliği olarak kullanmıyoruz.
+        string contentId = question.contentId?.Trim();
+        if (!string.IsNullOrEmpty(contentId))
+            LearningContentTracker.RecordEncounter(
+                contentId,
+                $"DialogueChoice_{lessonData?.lessonId}",
+                BuildPracticeDefinition(question)
+            );
+
         if (blankSentencePanel) blankSentencePanel.SetActive(true);
         if (blankSentenceText) blankSentenceText.text = question.blankSentence;
         if (choicePanel) choicePanel.SetActive(true);
@@ -251,6 +264,7 @@ public class DialogueChoiceManager : MonoBehaviour
     {
         bool isCorrect = lastChoiceId.Trim() == question.correctAnswerId.Trim();
         lastAnswerCorrect = isCorrect;
+        RecordDialogueLearningResult(question, isCorrect);
 
         // Seçilen butonu renklendir
         for (int i = 0; i < choiceButtons.Count; i++)
@@ -280,13 +294,11 @@ public class DialogueChoiceManager : MonoBehaviour
                         $"<color=#4CAF50><b>{GetOptionText(question, lastChoiceId)}</b></color>"
                     );
 
-                PlayerWordProgress.Instance?.RecordCorrect(lastChoiceId);
             }
             else
             {
                 feedbackText.text = $"✗ {question.explanation}";
                 feedbackText.color = new Color(0.9f, 0.3f, 0.3f);
-                PlayerWordProgress.Instance?.RecordWrong(lastChoiceId);
             }
         }
 
@@ -306,6 +318,46 @@ public class DialogueChoiceManager : MonoBehaviour
         foreach (var opt in question.options)
             if (opt.optionId.Trim() == optionId.Trim()) return opt.text;
         return "";
+    }
+
+    void RecordDialogueLearningResult(ChoiceQuestion question, bool wasCorrect)
+    {
+        string contentId = question.contentId?.Trim();
+        if (string.IsNullOrEmpty(contentId)) return;
+
+        string context = $"DialogueChoice_{lessonData?.lessonId}";
+        if (wasCorrect)
+            LearningContentTracker.RecordLearningCorrect(contentId, context);
+        else
+            LearningContentTracker.RecordLearningWrong(contentId, context, BuildPracticeDefinition(question));
+    }
+
+    PracticeContentDefinition BuildPracticeDefinition(ChoiceQuestion question)
+    {
+        string correctAnswer = string.IsNullOrWhiteSpace(question.practiceCorrectAnswer)
+            ? GetOptionText(question, question.correctAnswerId)
+            : question.practiceCorrectAnswer;
+
+        List<string> distractors = question.practiceDistractorAnswers != null && question.practiceDistractorAnswers.Count > 0
+            ? new List<string>(question.practiceDistractorAnswers)
+            : new List<string>();
+
+        if (distractors.Count == 0 && question.options != null)
+        {
+            foreach (ChoiceOption option in question.options)
+                if (!string.Equals(option.optionId?.Trim(), question.correctAnswerId?.Trim(), System.StringComparison.OrdinalIgnoreCase))
+                    distractors.Add(option.text);
+        }
+
+        return new PracticeContentDefinition
+        {
+            contentId = question.contentId,
+            prompt = string.IsNullOrWhiteSpace(question.practicePrompt)
+                ? question.blankSentence
+                : question.practicePrompt,
+            correctAnswer = correctAnswer,
+            distractorAnswers = distractors
+        };
     }
 
     // ─── Typewriter 

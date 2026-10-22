@@ -74,6 +74,26 @@ public class PlayerWordProgress : MonoBehaviour
         SaveProgress();
     }
 
+    /// <summary>
+    /// Pratik oturumundaki sonucu öğrenme mekaniklerinden ayrı saklar.
+    /// Böylece araştırma analizinde ilk öğrenme hataları ile tekrar hataları
+    /// birbirine karışmaz.
+    /// </summary>
+    public void RecordPracticeAttempt(string wordId, bool wasCorrect, bool timedOut = false)
+    {
+        WordProgress wp = GetOrCreate(wordId);
+
+        if (wasCorrect)
+            wp.practiceCorrectCount++;
+        else if (timedOut)
+            wp.practiceTimeoutCount++;
+        else
+            wp.practiceWrongCount++;
+
+        AddAttempt(wp, wasCorrect, timedOut ? "Practice.Timeout" : "Practice.MultipleChoice");
+        SaveProgress();
+    }
+
     void AddAttempt(WordProgress wp, bool correct, string context)
     {
         wp.attempts.Add(new WordAttempt

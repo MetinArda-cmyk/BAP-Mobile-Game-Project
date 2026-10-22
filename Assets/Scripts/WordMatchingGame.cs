@@ -30,6 +30,7 @@ public class WordMatchingGame : MonoBehaviour
     readonly Dictionary<Button, string> turkishIds = new Dictionary<Button, string>();
     readonly Dictionary<string, Button> englishById = new Dictionary<string, Button>();
     readonly Dictionary<string, Button> turkishById = new Dictionary<string, Button>();
+    readonly Dictionary<string, PracticeContentDefinition> practiceDefinitions = new Dictionary<string, PracticeContentDefinition>();
 
     string selectedEnglishId;
     string selectedTurkishId;
@@ -88,6 +89,19 @@ public class WordMatchingGame : MonoBehaviour
         }
 
         currentContext = context;
+        practiceDefinitions.Clear();
+        foreach (ResolvedPair pair in pairs)
+        {
+            PracticeContentDefinition definition = new PracticeContentDefinition
+            {
+                contentId = pair.id,
+                prompt = $"{pair.english} kelimesinin anlamı nedir?",
+                correctAnswer = pair.turkish
+            };
+            practiceDefinitions[pair.id] = definition;
+            LearningContentTracker.RecordEncounter(pair.id, currentContext, definition);
+        }
+
         roundComplete = false;
         resolvingPair = false;
         matchedCount = 0;
@@ -209,7 +223,7 @@ public class WordMatchingGame : MonoBehaviour
             SetButtonColor(turkishById[selectedTurkishId], correctColor);
             englishById[selectedEnglishId].interactable = false;
             turkishById[selectedTurkishId].interactable = false;
-            PlayerWordProgress.Instance?.RecordCorrect(selectedEnglishId, currentContext);
+            LearningContentTracker.RecordLearningCorrect(selectedEnglishId, currentContext);
 
             matchedCount++;
             selectedEnglishId = null;
@@ -226,7 +240,8 @@ public class WordMatchingGame : MonoBehaviour
         resolvingPair = true;
         SetButtonColor(englishById[selectedEnglishId], wrongColor);
         SetButtonColor(turkishById[selectedTurkishId], wrongColor);
-        PlayerWordProgress.Instance?.RecordWrong(selectedEnglishId, currentContext);
+        practiceDefinitions.TryGetValue(selectedEnglishId, out PracticeContentDefinition definition);
+        LearningContentTracker.RecordLearningWrong(selectedEnglishId, currentContext, definition);
         yield return new WaitForSeconds(wrongFeedbackDuration);
 
         selectedEnglishId = null;

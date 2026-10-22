@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using TMPro;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.Serialization;
 
 public class SceneDialogueSystem : MonoBehaviour
 {
@@ -14,7 +15,9 @@ public class SceneDialogueSystem : MonoBehaviour
     [SerializeField] GameObject dialogueBubble;
     [SerializeField] TextMeshProUGUI dialogueText;
     [SerializeField] TextMeshProUGUI continueHint;
-    [SerializeField] Button continueButton; // ContinueHint'in üzerine veya DialogueBubble'a
+    [Tooltip("Eski sahne atamasını korur; yeni akışta otomatik gizlenir.")]
+    [FormerlySerializedAs("continueButton")]
+    [SerializeField] Button legacyContinueButton;
 
     [Header("Kelime Vurgu")]
     [SerializeField] GameObject wordPopup;           // Türkçe anlam popup'ı
@@ -38,6 +41,9 @@ public class SceneDialogueSystem : MonoBehaviour
 
     void Awake()
     {
+        if (legacyContinueButton != null)
+            legacyContinueButton.gameObject.SetActive(false);
+
         audioSource = gameObject.AddComponent<AudioSource>();
         
         if (linkClickHandler != null)
@@ -129,7 +135,9 @@ public class SceneDialogueSystem : MonoBehaviour
         }
 
         yield return StartCoroutine(TypewriterEffect(line.text, line.highlightWord));
-        if (continueHint) continueHint.gameObject.SetActive(true);
+        // Görünür bir devam düğmesi/ipucu yok: oyuncu ekranın herhangi bir
+        // yerine dokunarak sonraki repliğe geçer.
+        if (continueHint) continueHint.gameObject.SetActive(false);
     }
 
     IEnumerator TypewriterEffect(string fullText, string highlightWord)
@@ -159,18 +167,17 @@ public class SceneDialogueSystem : MonoBehaviour
         dialogueText.text = processedText;
     }
 
-    bool continueClicked = false;
-
     IEnumerator WaitForTap()
     {
-        continueClicked = false;
-    
-        void OnClick() => continueClicked = true;
-        continueButton.onClick.AddListener(OnClick);
-    
-        yield return new WaitUntil(() => continueClicked);
-    
-        continueButton.onClick.RemoveListener(OnClick);
+        bool tapReceived = false;
+        while (!tapReceived)
+        {
+            if (Input.GetMouseButtonDown(0)) tapReceived = true;
+            if (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)
+                tapReceived = true;
+            yield return null;
+        }
+
         yield return new WaitForSeconds(0.1f);
     }
 

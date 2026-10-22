@@ -19,12 +19,16 @@ public class MainMenuManager : MonoBehaviour
     [Header("Butonlar")]
     [SerializeField] Button playButton;
     [SerializeField] Button dailyReviewButton;
+    [SerializeField] Button practiceButton;
     [SerializeField] Button settingsButton;
     [SerializeField] Button profileButton;
     [SerializeField] Button dialogueButton;
 
     [Header("Story Mode")]
     [SerializeField] StoryLevelSelectManager storyLevelSelect;
+
+    [Header("Pratik")]
+    [SerializeField] PracticeSessionManager practiceSessionManager;
 
     [Header("Animasyon")]
     [SerializeField] float panelFadeDuration = 0.25f;
@@ -37,6 +41,11 @@ public class MainMenuManager : MonoBehaviour
     {
         if (storyLevelSelect == null)
             storyLevelSelect = GetComponent<StoryLevelSelectManager>();
+        if (practiceSessionManager == null)
+            practiceSessionManager = GetComponent<PracticeSessionManager>();
+
+        if (practiceSessionManager != null)
+            practiceSessionManager.ExitRequested += BackToMainMenu;
 
         SetupButtons();
         RefreshUI();
@@ -48,13 +57,21 @@ public class MainMenuManager : MonoBehaviour
     void SetupButtons()
     {
         playButton?.onClick.AddListener(OpenStoryMode);
-        dailyReviewButton?.onClick.AddListener(OnDailyReviewPressed);
+        // Eski Daily Review alanı sahnede Pratik için kullanılmış olabilir.
+        // Yeni bir Practice Button atanırsa yalnızca o kullanılır.
+        (practiceButton != null ? practiceButton : dailyReviewButton)?.onClick.AddListener(OpenPractice);
         settingsButton?.onClick.AddListener(OpenSettings);
         profileButton?.onClick.AddListener(() => ShowPanel(profilePanel));
 
         // Mevcut iki ana menü butonunu Story Mode ve Ayarlar olarak kullanır.
         if (settingsButton == null)
             dialogueButton?.onClick.AddListener(OpenSettings);
+    }
+
+    void OnDestroy()
+    {
+        if (practiceSessionManager != null)
+            practiceSessionManager.ExitRequested -= BackToMainMenu;
     }
 
     void RefreshUI()
@@ -88,6 +105,23 @@ public class MainMenuManager : MonoBehaviour
         Debug.LogError("[MainMenu] Ayarlar paneli atanmadı.");
     }
 
+    void OpenPractice()
+    {
+        if (practiceSessionManager == null || practiceSessionManager.RootPanel == null)
+        {
+            Debug.LogError("[MainMenu] PracticeSessionManager veya Practice Panel atanmamış.");
+            return;
+        }
+
+        StartCoroutine(OpenPracticePanel());
+    }
+
+    IEnumerator OpenPracticePanel()
+    {
+        yield return StartCoroutine(TransitionToPanel(practiceSessionManager.RootPanel));
+        practiceSessionManager.OpenPractice();
+    }
+
     void OnDailyReviewPressed()
     {
         bool hasDailyTask = PlayerPrefs.GetInt("DailyTaskDone", 0) == 0;
@@ -118,7 +152,10 @@ public class MainMenuManager : MonoBehaviour
     IEnumerator TransitionToPanel(GameObject targetPanel)
     {
         // Tüm panelleri bul ve gizle (fade out)
-        GameObject[] allPanels = { mainMenuPanel, settingsPanel, profilePanel };
+        GameObject practicePanel = practiceSessionManager != null
+            ? practiceSessionManager.RootPanel
+            : null;
+        GameObject[] allPanels = { mainMenuPanel, settingsPanel, profilePanel, practicePanel };
         
         foreach (var panel in allPanels)
         {

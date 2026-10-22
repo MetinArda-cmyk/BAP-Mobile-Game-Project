@@ -27,6 +27,13 @@ public class DialogueTurn
 [System.Serializable]
 public class ChoiceQuestion
 {
+    // Pratik havuzu için kalıcı içerik kimliği. Örnek: "12" veya "airport_pattern_how_much".
+    // optionId kullanılmaz; optionId yalnızca bu tek sorudaki seçenekleri ayırır.
+    public string contentId;
+    // Boş bırakılırsa blankSentence ve mevcut seçenekler pratik sorusu olarak kullanılır.
+    public string practicePrompt;
+    public string practiceCorrectAnswer;
+    public List<string> practiceDistractorAnswers;
     public string blankSentence;     // "I'd like ___, please."
     public string correctAnswerId;   // "opt_a"
     public string explanation;       // Yanlış cevapta gösterilecek açıklama

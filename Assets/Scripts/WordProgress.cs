@@ -23,6 +23,9 @@ public class WordProgress
     public int timesShown;
     public int timesCorrect;
     public int timesWrong;
+    public int practiceCorrectCount;
+    public int practiceWrongCount;
+    public int practiceTimeoutCount;
     public long lastSeenTicks;
     public int masteryLevel;      // 0=Yeni, 1=Öğreniliyor, 2=Öğrenildi, 3=Ustalaşıldı
 

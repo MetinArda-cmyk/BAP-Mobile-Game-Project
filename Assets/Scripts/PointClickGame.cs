@@ -25,6 +25,7 @@ public class PointClickGame : MonoBehaviour
 
     string currentTargetId;
     string currentWordId;
+    PracticeContentDefinition currentPracticeDefinition;
     int wrongAttempts = 0;
     System.Action onTaskComplete;
     bool taskActive = false;
@@ -48,6 +49,17 @@ public class PointClickGame : MonoBehaviour
         wrongAttempts = 0;
         taskActive = true;           
         processingClick = false;
+
+        // Bu içerik öğrenme bölümünde ilk kez gösterildiğinde aktif pratik
+        // havuzuna eklenir. Aynı içerik daha sonra yeniden gösterilse de
+        // havuzda ikinci kayıt oluşmaz.
+        currentPracticeDefinition = new PracticeContentDefinition
+        {
+            contentId = currentWordId,
+            prompt = $"{task.english} kelimesinin anlamı nedir?",
+            correctAnswer = task.turkish
+        };
+        LearningContentTracker.RecordEncounter(currentWordId, "PointClick", currentPracticeDefinition);
         
         if (taskTextTR) taskTextTR.gameObject.SetActive(task.showTurkish); // jsonda kontrol etmek için
         // "showTurkish": true   // Türkçe görünür
@@ -113,7 +125,7 @@ public class PointClickGame : MonoBehaviour
             feedbackText.color = new Color(0.2f, 0.8f, 0.2f);
         }
 
-        PlayerWordProgress.Instance?.RecordCorrect(currentWordId, "PointClick");
+        LearningContentTracker.RecordLearningCorrect(currentWordId, "PointClick");
 
         yield return new WaitForSeconds(feedbackDuration);
         Debug.Log($"[HandleCorrect] Bekleme bitti. generation: {generation}, taskGeneration: {taskGeneration}");
@@ -157,7 +169,7 @@ public class PointClickGame : MonoBehaviour
         if (wrongAttempts >= maxWrongAttempts)
             ShowHintOnTarget();
 
-        PlayerWordProgress.Instance?.RecordWrong(currentWordId, "PointClick");
+        LearningContentTracker.RecordLearningWrong(currentWordId, "PointClick", currentPracticeDefinition);
 
         yield return new WaitForSeconds(feedbackDuration);
 
