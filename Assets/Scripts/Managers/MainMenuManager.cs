@@ -44,6 +44,10 @@ public class MainMenuManager : MonoBehaviour
         if (practiceSessionManager == null)
             practiceSessionManager = GetComponent<PracticeSessionManager>();
 
+        // Story ekranının hangi paneli gizleyeceğini tek noktadan bildir.
+        // Inspector'daki bağlantı taşınma sırasında silinse bile menü çalışır.
+        storyLevelSelect?.SetMainMenuPanel(mainMenuPanel);
+
         if (practiceSessionManager != null)
             practiceSessionManager.ExitRequested += BackToMainMenu;
 

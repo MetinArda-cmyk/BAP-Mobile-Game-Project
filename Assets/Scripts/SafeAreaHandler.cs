@@ -7,40 +7,71 @@ public class SafeAreaHandler : MonoBehaviour
 {
     RectTransform rectTransform;
     Rect lastSafeArea = Rect.zero;
-    Vector2 lastScreenSize = Vector2.zero;
+    int lastScreenWidth = -1;
+    int lastScreenHeight = -1;
+    bool isApplying;
 
     void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
-        ApplySafeArea();
+        ApplySafeAreaIfNeeded(true);
     }
 
-    void Update()
+    void OnEnable()
     {
-        // Ekran döndüğünde veya boyutu değiştiğinde yeniden uygula
-        if (Screen.safeArea != lastSafeArea || 
-            new Vector2(Screen.width, Screen.height) != lastScreenSize)
-        {
-            ApplySafeArea();
-        }
+        ApplySafeAreaIfNeeded(true);
     }
 
-    void ApplySafeArea()
+    void OnRectTransformDimensionsChange()
     {
+        ApplySafeAreaIfNeeded();
+    }
+
+    void OnApplicationFocus(bool hasFocus)
+    {
+        if (hasFocus) ApplySafeAreaIfNeeded();
+    }
+
+    void OnApplicationPause(bool pauseStatus)
+    {
+        if (!pauseStatus) ApplySafeAreaIfNeeded();
+    }
+
+    void ApplySafeAreaIfNeeded(bool force = false)
+    {
+        if (isApplying) return;
+
+        if (rectTransform == null)
+            rectTransform = GetComponent<RectTransform>();
+
         Rect safeArea = Screen.safeArea;
+        int screenWidth = Screen.width;
+        int screenHeight = Screen.height;
+
+        if (!force && safeArea == lastSafeArea &&
+            screenWidth == lastScreenWidth && screenHeight == lastScreenHeight)
+            return;
+
         lastSafeArea = safeArea;
-        lastScreenSize = new Vector2(Screen.width, Screen.height);
+        lastScreenWidth = screenWidth;
+        lastScreenHeight = screenHeight;
 
         // Normalize et (0-1 arası)
         Vector2 anchorMin = safeArea.position;
         Vector2 anchorMax = safeArea.position + safeArea.size;
 
-        anchorMin.x /= Screen.width;
-        anchorMin.y /= Screen.height;
-        anchorMax.x /= Screen.width;
-        anchorMax.y /= Screen.height;
+        anchorMin.x /= screenWidth;
+        anchorMin.y /= screenHeight;
+        anchorMax.x /= screenWidth;
+        anchorMax.y /= screenHeight;
 
+        isApplying = true;
         rectTransform.anchorMin = anchorMin;
         rectTransform.anchorMax = anchorMax;
+        // SafeArea üzerinde eski Inspector offsetleri varsa çentik payını
+        // tekrar bozmasın; panel anchor'larına tam otursun.
+        rectTransform.offsetMin = Vector2.zero;
+        rectTransform.offsetMax = Vector2.zero;
+        isApplying = false;
     }
 }

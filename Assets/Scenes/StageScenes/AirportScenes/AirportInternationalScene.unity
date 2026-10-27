@@ -2325,7 +2325,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1557809123}
-  m_Father: {fileID: 1479449009}
+  m_Father: {fileID: 1464596643}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
@@ -6165,6 +6165,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 526756767}
   - {fileID: 1708797881}
   - {fileID: 1171794793}
   m_Father: {fileID: 1479449009}
@@ -6172,7 +6173,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1080, y: 2400}
+  m_SizeDelta: {x: 1080, y: 1920}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1464596644
 MonoBehaviour:
@@ -6282,7 +6283,6 @@ RectTransform:
   m_Children:
   - {fileID: 705344589}
   - {fileID: 1464596643}
-  - {fileID: 526756767}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -7049,7 +7049,7 @@ MonoBehaviour:
   - {fileID: 813620045}
   feedbackPanel: {fileID: 998587470}
   feedbackText: {fileID: 96063949}
-  continueButton: {fileID: 1377673376}
+  legacyContinueButton: {fileID: 1377673376}
   completionPanel: {fileID: 1580992477}
   completionText: {fileID: 1815574688}
   completionBackButton: {fileID: 1650247266}

@@ -513,6 +513,6 @@ public class DialogueChoiceManager : MonoBehaviour
     {
         PlayerWordProgress.Instance?.SaveProgress();
         StoryProgress.CancelActiveLevel();
-        SceneManager.LoadScene("MainScene");
+        SceneNavigation.TryLoadMainMenu();
     }
 }

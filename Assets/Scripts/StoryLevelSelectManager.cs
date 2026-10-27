@@ -18,6 +18,17 @@ public class StoryLevelSelectManager : MonoBehaviour
     [Header("Seviyeler")]
     [SerializeField] List<StoryLevelDefinition> levels = new List<StoryLevelDefinition>();
 
+    /// <summary>
+    /// Ana menü yöneticisi, kendi yönettiği paneli çalışma anında da bildirir.
+    /// Böylece UI hiyerarşisi SafeArea altına taşınırken Inspector ataması
+    /// unutulursa Story paneli ana menünün arkasında kalmaz.
+    /// </summary>
+    public void SetMainMenuPanel(GameObject panel)
+    {
+        if (panel != null)
+            mainMenuPanel = panel;
+    }
+
     void Awake()
     {
         if (backButton != null)

@@ -6,41 +6,44 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainScene.unity
+    path: Assets/Scenes/MenuScenes/MainMenuScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/CafeScene.unity
+    path: Assets/Scenes/StageScenes/CafeScene.unity
     guid: 6465d6288a9ad50408be7a2f29a74c85
   - enabled: 1
-    path: Assets/Scenes/DialogueScene.unity
+    path: Assets/Scenes/StageScenes/DialogueScene.unity
     guid: 0542526116b77ac4e8b6dab570ffc8fc
   - enabled: 1
-    path: Assets/Scenes/AirportArrivalScene.unity
+    path: Assets/Scenes/StageScenes/AirportScenes/AirportArrivalScene.unity
     guid: 6e4d895bec71ffa4985b1e5415c86386
   - enabled: 1
-    path: Assets/Scenes/AirportNumbersScene.unity
+    path: Assets/Scenes/StageScenes/AirportScenes/AirportNumbersScene.unity
     guid: 04e18f3c9f4836d4ba079719c3f824dc
   - enabled: 1
-    path: Assets/Scenes/AirportInternationalScene.unity
+    path: Assets/Scenes/StageScenes/AirportScenes/AirportInternationalScene.unity
     guid: d78c86337e0473741b6d8ed3dc65d8b1
   - enabled: 1
-    path: Assets/Scenes/ClassroomFirstDayScene.unity
+    path: Assets/Scenes/StageScenes/ClassroomScenes/ClassroomFirstDayScene.unity
     guid: 033d10cf16fb482b93377e59e8335a2e
   - enabled: 1
-    path: Assets/Scenes/ClassroomInClassScene.unity
+    path: Assets/Scenes/StageScenes/ClassroomScenes/ClassroomInClassScene.unity
     guid: b093e2242b254e33bfdbb4f92abf17c2
   - enabled: 1
-    path: Assets/Scenes/ClassroomScheduleScene.unity
+    path: Assets/Scenes/StageScenes/ClassroomScenes/ClassroomScheduleScene.unity
     guid: 23da0246bf4346728635524e2afe112f
   - enabled: 1
-    path: Assets/Scenes/DormitoryAroundBuildingScene.unity
+    path: Assets/Scenes/StageScenes/DormitoryScenes/DormitoryAroundBuildingScene.unity
     guid: 492bbde98ecc4e4790253b5196181e64
   - enabled: 1
-    path: Assets/Scenes/DormitoryCheckInScene.unity
+    path: Assets/Scenes/StageScenes/DormitoryScenes/DormitoryCheckInScene.unity
     guid: 623f99a961924aebab1040514842dba6
   - enabled: 1
-    path: Assets/Scenes/DormitoryFirstEveningScene.unity
+    path: Assets/Scenes/StageScenes/DormitoryScenes/DormitoryFirstEveningScene.unity
     guid: cfa6d428a0be452eb9eaa0319e9bc44d
+  - enabled: 1
+    path: Assets/Scenes/PracticeScenes/PracticeScene.unity
+    guid: 10078051bacd2eb4a9e708166b01f068
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

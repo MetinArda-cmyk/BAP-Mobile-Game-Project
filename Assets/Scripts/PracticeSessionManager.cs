@@ -40,7 +40,7 @@ public class PracticeSessionManager : MonoBehaviour
     [SerializeField] Button resultExitButton;
 
     [Header("Geri Dönüş")]
-    [SerializeField] string mainMenuSceneName = "MainScene";
+    [SerializeField] string mainMenuSceneName = SceneNavigation.MainMenuSceneName;
 
     [Header("Oturum Kuralları")]
     [SerializeField, Min(1)] int maximumQuestionCount = 10;
@@ -125,8 +125,8 @@ public class PracticeSessionManager : MonoBehaviour
 
         // Inspector'da MainMenuManager bağlantısı unutulursa oyuncu pratikte
         // kilitli kalmasın; ana menü sahnesini güvenli şekilde yeniden aç.
-        Debug.LogWarning("[Practice] MainMenuManager bağlantısı bulunamadı; MainScene yeniden açılıyor.");
-        SceneManager.LoadScene(mainMenuSceneName);
+        Debug.LogWarning("[Practice] MainMenuManager bağlantısı bulunamadı; ana menü yeniden açılıyor.");
+        LoadFallbackMainMenu();
     }
 
     void ShowQuestion()
@@ -340,6 +340,28 @@ public class PracticeSessionManager : MonoBehaviour
     void AddExitListener(Button button)
     {
         if (button != null) button.onClick.AddListener(ExitPractice);
+    }
+
+    void LoadFallbackMainMenu()
+    {
+        // Eski sahnelerde Inspector'da hâlâ "MainScene" yazıyor olabilir.
+        // Güncel ortak menü sahnesi varsa onu önceliklendiririz.
+        if (Application.CanStreamedLevelBeLoaded(SceneNavigation.MainMenuSceneName))
+        {
+            SceneNavigation.TryLoadMainMenu();
+            return;
+        }
+
+        if (!string.IsNullOrWhiteSpace(mainMenuSceneName) &&
+            Application.CanStreamedLevelBeLoaded(mainMenuSceneName))
+        {
+            SceneManager.LoadScene(mainMenuSceneName);
+            return;
+        }
+
+        Debug.LogError(
+            "[Practice] Ana menü sahnesi Build Profiles içindeki Scene List'te bulunamadı."
+        );
     }
 
     void UpdateTimerText(float seconds)
