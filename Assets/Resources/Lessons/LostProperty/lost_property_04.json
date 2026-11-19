@@ -1,0 +1,664 @@
+{
+  "lessonId": "lost_property_04",
+  "lessonName": "Lost Property 4 — Who Found It?",
+  "completionMessage": "LOST PROPERTY COMPLETE\n\nNext: Kampüs Kafe",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Amina iki kahveyle gelir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Here’s your coffee, James. Careful, it’s hot!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "232",
+            "english": "hot",
+            "turkish": "sıcak"
+          },
+          {
+            "pairId": "216",
+            "english": "cold",
+            "turkish": "soğuk"
+          },
+          {
+            "pairId": "226",
+            "english": "fast",
+            "turkish": "hızlı"
+          },
+          {
+            "pairId": "248",
+            "english": "slow",
+            "turkish": "yavaş"
+          },
+          {
+            "pairId": "222",
+            "english": "easy",
+            "turkish": "kolay"
+          },
+          {
+            "pairId": "220",
+            "english": "difficult",
+            "turkish": "zor"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_02",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Bilgisayar ekranındaki yükleme çubuğu çok yavaş ilerler.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Sorry. The computer is _____ today.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_computer_slow",
+          "blankSentence": "Hakan: Sorry. The computer is ___ today.",
+          "correctAnswerId": "lost_property_04_02_b",
+          "explanation": "Yükleme çubuğu çok yavaş ilerliyor.",
+          "options": [
+            {
+              "optionId": "lost_property_04_02_a",
+              "text": "fast"
+            },
+            {
+              "optionId": "lost_property_04_02_b",
+              "text": "slow"
+            },
+            {
+              "optionId": "lost_property_04_02_c",
+              "text": "hot"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_03",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Finding a phone is difficult.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_finding_difficult",
+          "blankSentence": "Hakan: Finding a phone is difficult.",
+          "correctAnswerId": "lost_property_04_03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_04_03_a",
+              "text": "Telefon bulmak kolaydır."
+            },
+            {
+              "optionId": "lost_property_04_03_b",
+              "text": "Telefon bulmak zordur."
+            },
+            {
+              "optionId": "lost_property_04_03_c",
+              "text": "Telefon bulmak yavaştır."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_04",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Bir süre geçer. James kahvesinden bir yudum alır ve yüzünü buruşturur; kahveden artık buhar çıkmıyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "My coffee is _____ now!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_coffee_cold",
+          "blankSentence": "James: My coffee is ___ now!",
+          "correctAnswerId": "lost_property_04_04_b",
+          "explanation": "Kahveden artık buhar çıkmıyor; kahve soğumuş.",
+          "options": [
+            {
+              "optionId": "lost_property_04_04_a",
+              "text": "hot"
+            },
+            {
+              "optionId": "lost_property_04_04_b",
+              "text": "cold"
+            },
+            {
+              "optionId": "lost_property_04_04_c",
+              "text": "fast"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_05",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Ekranda bir kayıt açılır.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Here! A phone. A man brought it this morning.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Who?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Let me read it.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_04_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "251",
+            "english": "tall",
+            "turkish": "uzun boylu"
+          },
+          {
+            "pairId": "258",
+            "english": "young",
+            "turkish": "genç"
+          },
+          {
+            "pairId": "250",
+            "english": "strong",
+            "turkish": "güçlü"
+          },
+          {
+            "pairId": "256",
+            "english": "weak",
+            "turkish": "zayıf"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_06",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "He’s tall and young.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_tall_young",
+          "blankSentence": "Hakan: He’s tall and young.",
+          "correctAnswerId": "lost_property_04_06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_04_06_a",
+              "text": "Kısa boylu ve genç."
+            },
+            {
+              "optionId": "lost_property_04_06_b",
+              "text": "Uzun boylu ve genç."
+            },
+            {
+              "optionId": "lost_property_04_06_c",
+              "text": "Uzun boylu ve yaşlı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_07",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "And he’s very strong.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_very_strong",
+          "blankSentence": "Hakan: And he’s very strong.",
+          "correctAnswerId": "lost_property_04_07_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_04_07_a",
+              "text": "Ve çok güçlü."
+            },
+            {
+              "optionId": "lost_property_04_07_b",
+              "text": "Ve çok zayıf."
+            },
+            {
+              "optionId": "lost_property_04_07_c",
+              "text": "Ve oldukça yaşlı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_08",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Tall, young and strong… from the dormitory? That’s Deniz!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Yes. Deniz Yılmaz. He found it in the dormitory lobby.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "The lobby! Last night!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_09",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is it your phone? Let’s call it.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>Hakan ofis telefonundan James’in numarasını arar. Arama bağlanmaz.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Hmm. The signal is weak here.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_signal_weak",
+          "blankSentence": "Hakan: Hmm. The signal is weak here.",
+          "correctAnswerId": "lost_property_04_09_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_04_09_a",
+              "text": "Burada sinyal zayıf."
+            },
+            {
+              "optionId": "lost_property_04_09_b",
+              "text": "Burada sinyal güçlü."
+            },
+            {
+              "optionId": "lost_property_04_09_c",
+              "text": "Burada sinyal hızlı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_10",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Good news, bad news… Let’s practise while we wait.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_04_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "229",
+            "english": "good",
+            "turkish": "iyi"
+          },
+          {
+            "pairId": "211",
+            "english": "bad",
+            "turkish": "kötü"
+          },
+          {
+            "pairId": "230",
+            "english": "great",
+            "turkish": "harika"
+          },
+          {
+            "pairId": "225",
+            "english": "fantastic",
+            "turkish": "muhteşem"
+          },
+          {
+            "pairId": "210",
+            "english": "awful",
+            "turkish": "berbat"
+          },
+          {
+            "pairId": "252",
+            "english": "terrible",
+            "turkish": "korkunç"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_11",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No bag, no phone… This day is _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_day_terrible",
+          "blankSentence": "James: No bag, no phone… This day is ___!",
+          "correctAnswerId": "lost_property_04_11_b",
+          "explanation": "Ne çanta ne telefon var; gün çok kötü geçiyor.",
+          "options": [
+            {
+              "optionId": "lost_property_04_11_a",
+              "text": "great"
+            },
+            {
+              "optionId": "lost_property_04_11_b",
+              "text": "terrible"
+            },
+            {
+              "optionId": "lost_property_04_11_c",
+              "text": "easy"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_12",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Oh no, that’s awful!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_thats_awful",
+          "blankSentence": "Amina: Oh no, that’s awful!",
+          "correctAnswerId": "lost_property_04_12_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_04_12_a",
+              "text": "Olamaz, bu berbat!"
+            },
+            {
+              "optionId": "lost_property_04_12_b",
+              "text": "Harika, bu çok iyi!"
+            },
+            {
+              "optionId": "lost_property_04_12_c",
+              "text": "Olamaz, bu kolay!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_13",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Arama sonunda bağlanır. Hakan’ın masasındaki kutudan bir zil sesi gelir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Listen! Which one is yours?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "My phone is new.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "237",
+        "english": "new",
+        "turkish": "yeni",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "My phone is new.",
+        "targetObjectId": "new_phone_object",
+        "taskInstruction": "Find the new phone.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_14",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Here you are. Your phone.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_fantastic_thank_you",
+          "blankSentence": "Hakan: Here you are. Your phone.",
+          "correctAnswerId": "lost_property_04_14_b",
+          "explanation": "James telefonunu geri aldı ve çok mutlu.",
+          "options": [
+            {
+              "optionId": "lost_property_04_14_a",
+              "text": "Sorry I’m late."
+            },
+            {
+              "optionId": "lost_property_04_14_b",
+              "text": "Fantastic! Thank you very much!"
+            },
+            {
+              "optionId": "lost_property_04_14_c",
+              "text": "That’s awful."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_15",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Fantastic! Thank you very much!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "You’re welcome. That was easy in the end!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_16",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And that was fast!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_that_was_fast",
+          "blankSentence": "Amina: And that was fast!",
+          "correctAnswerId": "lost_property_04_16_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_04_16_a",
+              "text": "Ve bu çok yavaştı!"
+            },
+            {
+              "optionId": "lost_property_04_16_b",
+              "text": "Ve bu hızlıydı!"
+            },
+            {
+              "optionId": "lost_property_04_16_c",
+              "text": "Ve bu zordu!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_17",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Have a good day, James.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James ofisten ayrılıyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp4_thank_you_bye",
+          "blankSentence": "Hakan: Have a good day, James.",
+          "correctAnswerId": "lost_property_04_17_b",
+          "explanation": "Ayrılırken teşekkür edip vedalaşılır.",
+          "options": [
+            {
+              "optionId": "lost_property_04_17_a",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "lost_property_04_17_b",
+              "text": "Thank you. Bye!"
+            },
+            {
+              "optionId": "lost_property_04_17_c",
+              "text": "I don’t know."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_04_18",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Thank you. Bye!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "A bad start, but a great day!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

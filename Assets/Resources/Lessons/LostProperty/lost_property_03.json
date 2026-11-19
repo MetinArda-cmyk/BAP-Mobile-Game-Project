@@ -1,0 +1,628 @@
+{
+  "lessonId": "lost_property_03",
+  "lessonName": "Lost Property 3 — Check Your Things",
+  "completionMessage": "LOST PROPERTY 3 COMPLETE\n\nNext: Who Found It?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Hakan çantayı masaya boşalttı. Amina kahve almaya gitti.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Let’s check your things. First, some useful words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "223",
+            "english": "empty",
+            "turkish": "boş"
+          },
+          {
+            "pairId": "228",
+            "english": "full",
+            "turkish": "dolu"
+          },
+          {
+            "pairId": "227",
+            "english": "fat",
+            "turkish": "şişman / şişkin"
+          },
+          {
+            "pairId": "246",
+            "english": "safe",
+            "turkish": "güvenli"
+          },
+          {
+            "pairId": "217",
+            "english": "dangerous",
+            "turkish": "tehlikeli"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_02",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is your wallet here?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "208",
+        "english": "wallet",
+        "turkish": "cüzdan",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Is your wallet here?",
+        "targetObjectId": "desk_wallet_object",
+        "taskInstruction": "Find the wallet.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_03",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Cüzdan çok şişkin.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Is it empty?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_wallet_full",
+          "blankSentence": "Hakan: Is it empty?",
+          "correctAnswerId": "lost_property_03_03_a",
+          "explanation": "Cüzdan şişkin; yani boş değil, dolu.",
+          "options": [
+            {
+              "optionId": "lost_property_03_03_a",
+              "text": "No, it’s full."
+            },
+            {
+              "optionId": "lost_property_03_03_b",
+              "text": "Yes, it’s safe."
+            },
+            {
+              "optionId": "lost_property_03_03_c",
+              "text": "No, it’s dangerous."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_04",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, it’s full.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "That’s a fat wallet!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "My bank card, my identity card, some coins and a photo.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_05",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is your bank card here?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "183",
+        "english": "bank card",
+        "turkish": "banka kartı",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Is your bank card here?",
+        "targetObjectId": "desk_bank_card_object",
+        "taskInstruction": "Find the bank card.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_06",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Good. Your bank card is _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_bank_card_safe",
+          "blankSentence": "Hakan: Good. Your bank card is ___.",
+          "correctAnswerId": "lost_property_03_06_b",
+          "explanation": "Banka kartı bulundu; artık güvende (safe).",
+          "options": [
+            {
+              "optionId": "lost_property_03_06_a",
+              "text": "empty"
+            },
+            {
+              "optionId": "lost_property_03_06_b",
+              "text": "safe"
+            },
+            {
+              "optionId": "lost_property_03_06_c",
+              "text": "fat"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_07",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "A lost bank card is dangerous.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_lost_card_dangerous",
+          "blankSentence": "Hakan: A lost bank card is dangerous.",
+          "correctAnswerId": "lost_property_03_07_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_03_07_a",
+              "text": "Kayıp bir banka kartı güvenlidir."
+            },
+            {
+              "optionId": "lost_property_03_07_b",
+              "text": "Kayıp bir banka kartı tehlikelidir."
+            },
+            {
+              "optionId": "lost_property_03_07_c",
+              "text": "Kayıp bir banka kartı boştur."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_08",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Hakan masadaki büyük, şık kulak üstü kulaklığı eline alır.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Hmm, what’s this? Let’s check some words first.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "214",
+            "english": "cheap",
+            "turkish": "ucuz"
+          },
+          {
+            "pairId": "224",
+            "english": "expensive",
+            "turkish": "pahalı"
+          },
+          {
+            "pairId": "243",
+            "english": "rich",
+            "turkish": "zengin"
+          },
+          {
+            "pairId": "240",
+            "english": "poor",
+            "turkish": "fakir"
+          },
+          {
+            "pairId": "245",
+            "english": "right",
+            "turkish": "doğru"
+          },
+          {
+            "pairId": "257",
+            "english": "wrong",
+            "turkish": "yanlış"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_09",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Are these your headphones? They’re really expensive.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_my_earphones_cheap",
+          "blankSentence": "Hakan: Are these your headphones? They’re really expensive.",
+          "correctAnswerId": "lost_property_03_09_b",
+          "explanation": "James’in kulaklığı ucuz bir kulak içi kulaklık.",
+          "options": [
+            {
+              "optionId": "lost_property_03_09_a",
+              "text": "Yes, I’m rich."
+            },
+            {
+              "optionId": "lost_property_03_09_b",
+              "text": "No. My earphones are cheap."
+            },
+            {
+              "optionId": "lost_property_03_09_c",
+              "text": "Yes, they’re safe."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No. My earphones are cheap.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_11",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I’m a student. I’m not _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_not_rich",
+          "blankSentence": "James: I’m a student. I’m not ___!",
+          "correctAnswerId": "lost_property_03_11_b",
+          "explanation": "James öğrenci; pahalı bir kulaklığı yok. Zengin değil.",
+          "options": [
+            {
+              "optionId": "lost_property_03_11_a",
+              "text": "poor"
+            },
+            {
+              "optionId": "lost_property_03_11_b",
+              "text": "rich"
+            },
+            {
+              "optionId": "lost_property_03_11_c",
+              "text": "cheap"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_12",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Me too!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_13",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Sorry. These are the _____ headphones. They’re from a different bag.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_wrong_headphones",
+          "blankSentence": "Hakan: Sorry. These are the ___ headphones. They’re from a different bag.",
+          "correctAnswerId": "lost_property_03_13_b",
+          "explanation": "Kulaklık başka bir çantadan; yani yanlış kulaklık.",
+          "options": [
+            {
+              "optionId": "lost_property_03_13_a",
+              "text": "right"
+            },
+            {
+              "optionId": "lost_property_03_13_b",
+              "text": "wrong"
+            },
+            {
+              "optionId": "lost_property_03_13_c",
+              "text": "cheap"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_14",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My earphones are here. These are the right ones.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "186",
+        "english": "earphones",
+        "turkish": "kulak içi kulaklık",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "My earphones are here.",
+        "targetObjectId": "desk_earphones_object",
+        "taskInstruction": "Find the earphones.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_15",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Hakan kayıp eşya formunu doldurur.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Let me write it down.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_03_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "255",
+            "english": "very",
+            "turkish": "çok"
+          },
+          {
+            "pairId": "242",
+            "english": "really",
+            "turkish": "gerçekten"
+          },
+          {
+            "pairId": "241",
+            "english": "quite",
+            "turkish": "oldukça"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_16",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Your bag is very old.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_very_old",
+          "blankSentence": "Hakan: Your bag is very old.",
+          "correctAnswerId": "lost_property_03_16_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_03_16_a",
+              "text": "Çantan oldukça yeni."
+            },
+            {
+              "optionId": "lost_property_03_16_b",
+              "text": "Çantan çok eski."
+            },
+            {
+              "optionId": "lost_property_03_16_c",
+              "text": "Çantan gerçekten küçük."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_17",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "It’s quite small.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_quite_small",
+          "blankSentence": "Hakan: It’s quite small.",
+          "correctAnswerId": "lost_property_03_17_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_03_17_a",
+              "text": "Oldukça küçük."
+            },
+            {
+              "optionId": "lost_property_03_17_b",
+              "text": "Çok büyük."
+            },
+            {
+              "optionId": "lost_property_03_17_c",
+              "text": "Gerçekten kirli."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_18",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "And your wallet is really full.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp3_really_full",
+          "blankSentence": "Hakan: And your wallet is really full.",
+          "correctAnswerId": "lost_property_03_18_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_03_18_a",
+              "text": "Ve cüzdanın oldukça boş."
+            },
+            {
+              "optionId": "lost_property_03_18_b",
+              "text": "Ve cüzdanın gerçekten dolu."
+            },
+            {
+              "optionId": "lost_property_03_18_c",
+              "text": "Ve cüzdanın çok güvenli."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_03_19",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Everything is here. But your phone isn’t.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Where is my phone?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Let me check the computer.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

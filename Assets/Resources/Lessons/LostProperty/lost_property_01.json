@@ -1,0 +1,590 @@
+{
+  "lessonId": "lost_property_01",
+  "lessonName": "Lost Property 1 — What Did You Lose?",
+  "completionMessage": "LOST PROPERTY 1 COMPLETE\n\nNext: Describe Your Bag",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James ve Amina ofisin kapısından girer. James çantasını hâlâ bulamıyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "James, where is your bag?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp1_where_is_your_bag",
+          "blankSentence": "Amina: James, where is your bag?",
+          "correctAnswerId": "lost_property_01_01_b",
+          "explanation": "James çantasının nerede olduğunu bilmiyor.",
+          "options": [
+            {
+              "optionId": "lost_property_01_01_a",
+              "text": "It’s nice. I like it."
+            },
+            {
+              "optionId": "lost_property_01_01_b",
+              "text": "I don’t know."
+            },
+            {
+              "optionId": "lost_property_01_01_c",
+              "text": "Thank you."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_02",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I don’t know.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "OK. Let’s ask here.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_03",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Saat 16.00. James ofise girer ve görevliyi selamlar.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "phrase_good_afternoon",
+          "blankSentence": "Durum: Saat 16.00. James görevliyi selamlıyor.",
+          "correctAnswerId": "lost_property_01_03_b",
+          "explanation": "Öğleden sonra (16.00) “Good afternoon.” denir.",
+          "options": [
+            {
+              "optionId": "lost_property_01_03_a",
+              "text": "Good morning."
+            },
+            {
+              "optionId": "lost_property_01_03_b",
+              "text": "Good afternoon."
+            },
+            {
+              "optionId": "lost_property_01_03_c",
+              "text": "Good evening."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_04",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Good afternoon.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Good afternoon. I’m Hakan.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_05",
+        "turns": [],
+        "question": {
+          "contentId": "phrase_can_you_help_me",
+          "blankSentence": "Durum: James görevliden yardım istemek istiyor.",
+          "correctAnswerId": "lost_property_01_05_a",
+          "explanation": "Yardım istemek için “Can you help me, please?” kullanılır.",
+          "options": [
+            {
+              "optionId": "lost_property_01_05_a",
+              "text": "Can you help me, please?"
+            },
+            {
+              "optionId": "lost_property_01_05_b",
+              "text": "Can I take a photo?"
+            },
+            {
+              "optionId": "lost_property_01_05_c",
+              "text": "Sorry I’m late."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Can you help me, please?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Of course. What’s the problem?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_07",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I lost my _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp1_i_lost_my_bag",
+          "blankSentence": "James: I lost my ___.",
+          "correctAnswerId": "lost_property_01_07_b",
+          "explanation": "James çantasını kaybetti.",
+          "options": [
+            {
+              "optionId": "lost_property_01_07_a",
+              "text": "ticket"
+            },
+            {
+              "optionId": "lost_property_01_07_b",
+              "text": "bag"
+            },
+            {
+              "optionId": "lost_property_01_07_c",
+              "text": "photo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_08",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "OK. What’s in your bag?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I’m not sure how to say it in English.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "That’s OK. People lose a lot of things. Let’s look at them.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_09",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "First, things for money and cards.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_01_round_1",
+        "instruction": "Eşya adlarını Türkçe anlamlarıyla eşleştir.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "208",
+            "english": "wallet",
+            "turkish": "cüzdan"
+          },
+          {
+            "pairId": "201",
+            "english": "purse",
+            "turkish": "bozuk para cüzdanı"
+          },
+          {
+            "pairId": "181",
+            "english": "coin",
+            "turkish": "bozuk para"
+          },
+          {
+            "pairId": "183",
+            "english": "bank card",
+            "turkish": "banka kartı"
+          },
+          {
+            "pairId": "190",
+            "english": "identity card",
+            "turkish": "kimlik kartı"
+          },
+          {
+            "pairId": "199",
+            "english": "photo",
+            "turkish": "fotoğraf"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_10",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "People often lose these.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_01_round_2",
+        "instruction": "Eşya adlarını Türkçe anlamlarıyla eşleştir.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "179",
+            "english": "bag",
+            "turkish": "çanta"
+          },
+          {
+            "pairId": "195",
+            "english": "phone",
+            "turkish": "telefon"
+          },
+          {
+            "pairId": "182",
+            "english": "charger",
+            "turkish": "şarj aleti"
+          },
+          {
+            "pairId": "186",
+            "english": "earphones",
+            "turkish": "kulak içi kulaklık"
+          },
+          {
+            "pairId": "189",
+            "english": "headphones",
+            "turkish": "kulak üstü kulaklık"
+          },
+          {
+            "pairId": "209",
+            "english": "watch",
+            "turkish": "kol saati"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_11",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "And these.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_01_round_3",
+        "instruction": "Eşya adlarını Türkçe anlamlarıyla eşleştir.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "191",
+            "english": "key",
+            "turkish": "anahtar"
+          },
+          {
+            "pairId": "188",
+            "english": "glasses",
+            "turkish": "gözlük"
+          },
+          {
+            "pairId": "203",
+            "english": "sunglasses",
+            "turkish": "güneş gözlüğü"
+          },
+          {
+            "pairId": "207",
+            "english": "umbrella",
+            "turkish": "şemsiye"
+          },
+          {
+            "pairId": "194",
+            "english": "mask",
+            "turkish": "maske"
+          },
+          {
+            "pairId": "206",
+            "english": "tissue",
+            "turkish": "kâğıt mendil"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_12",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Now tell me. What’s in your bag?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Show me on the poster.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My wallet.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "208",
+        "english": "wallet",
+        "turkish": "cüzdan",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "My wallet.",
+        "targetObjectId": "poster_wallet_object",
+        "taskInstruction": "Find the wallet.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_14",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My earphones.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "186",
+        "english": "earphones",
+        "turkish": "kulak içi kulaklık",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "My earphones.",
+        "targetObjectId": "poster_earphones_object",
+        "taskInstruction": "Find the earphones.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_15",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My charger.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "182",
+        "english": "charger",
+        "turkish": "şarj aleti",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "My charger.",
+        "targetObjectId": "poster_charger_object",
+        "taskInstruction": "Find the charger.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_16",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And my key.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "191",
+        "english": "key",
+        "turkish": "anahtar",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "And my key.",
+        "targetObjectId": "poster_key_object",
+        "taskInstruction": "Find the key.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_17",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "And your phone? Is it in the bag?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James ceplerine bakar. Telefonu yoktur.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp1_phone_i_dont_know",
+          "blankSentence": "Durum: James telefonunun nerede olduğunu bilmiyor.",
+          "correctAnswerId": "lost_property_01_17_b",
+          "explanation": "James telefonunun nerede olduğunu bilmiyor.",
+          "options": [
+            {
+              "optionId": "lost_property_01_17_a",
+              "text": "Sure."
+            },
+            {
+              "optionId": "lost_property_01_17_b",
+              "text": "No… I don’t know!"
+            },
+            {
+              "optionId": "lost_property_01_17_c",
+              "text": "Good afternoon."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_18",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No… I don’t know!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Don’t worry. Sometimes people bring phones here.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_01_19",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "We have a lot of bags. Can you describe yours?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I’ll try.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

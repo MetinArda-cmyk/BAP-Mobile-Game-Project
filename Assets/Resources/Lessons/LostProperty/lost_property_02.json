@@ -1,0 +1,594 @@
+{
+  "lessonId": "lost_property_02",
+  "lessonName": "Lost Property 2 — Describe Your Bag",
+  "completionMessage": "LOST PROPERTY 2 COMPLETE\n\nNext: Check Your Things",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_01",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "So, what’s your bag like?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Hmm…",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Wait! I have a photo. Remember? At the airport.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>Amina, Airport’ta çektikleri fotoğrafı gösterir. Fotoğrafta James’in çantası görünüyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Great. Let’s describe it.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "213",
+            "english": "big",
+            "turkish": "büyük"
+          },
+          {
+            "pairId": "249",
+            "english": "small",
+            "turkish": "küçük"
+          },
+          {
+            "pairId": "239",
+            "english": "old",
+            "turkish": "eski"
+          },
+          {
+            "pairId": "237",
+            "english": "new",
+            "turkish": "yeni"
+          },
+          {
+            "pairId": "234",
+            "english": "light",
+            "turkish": "açık renkli"
+          },
+          {
+            "pairId": "218",
+            "english": "dark",
+            "turkish": "koyu renkli"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_02",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is your bag big or small?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "It’s _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_bag_small",
+          "blankSentence": "James: It’s ___.",
+          "correctAnswerId": "lost_property_02_02_b",
+          "explanation": "Fotoğrafa bak: James’in çantası küçük.",
+          "options": [
+            {
+              "optionId": "lost_property_02_02_a",
+              "text": "big"
+            },
+            {
+              "optionId": "lost_property_02_02_b",
+              "text": "small"
+            },
+            {
+              "optionId": "lost_property_02_02_c",
+              "text": "new"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_03",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is it new?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "No. It’s _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_bag_old",
+          "blankSentence": "James: No. It’s ___.",
+          "correctAnswerId": "lost_property_02_03_b",
+          "explanation": "Çanta yeni değil, eski.",
+          "options": [
+            {
+              "optionId": "lost_property_02_03_a",
+              "text": "dark"
+            },
+            {
+              "optionId": "lost_property_02_03_b",
+              "text": "old"
+            },
+            {
+              "optionId": "lost_property_02_03_c",
+              "text": "big"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_04",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "And the colour? Is it light or dark?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_bag_dark",
+          "blankSentence": "Hakan: And the colour? Is it light or dark?",
+          "correctAnswerId": "lost_property_02_04_a",
+          "explanation": "Fotoğraftaki çanta koyu renkli.",
+          "options": [
+            {
+              "optionId": "lost_property_02_04_a",
+              "text": "It’s dark."
+            },
+            {
+              "optionId": "lost_property_02_04_b",
+              "text": "It’s light."
+            },
+            {
+              "optionId": "lost_property_02_04_c",
+              "text": "It’s new."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_05",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "It’s dark.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "A lot of bags here are similar. Let’s check some more words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "215",
+            "english": "clean",
+            "turkish": "temiz"
+          },
+          {
+            "pairId": "221",
+            "english": "dirty",
+            "turkish": "kirli"
+          },
+          {
+            "pairId": "235",
+            "english": "long",
+            "turkish": "uzun"
+          },
+          {
+            "pairId": "247",
+            "english": "short",
+            "turkish": "kısa"
+          },
+          {
+            "pairId": "212",
+            "english": "beautiful",
+            "turkish": "güzel"
+          },
+          {
+            "pairId": "254",
+            "english": "ugly",
+            "turkish": "çirkin"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_06",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is it clean?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_bag_dirty",
+          "blankSentence": "Hakan: Is it clean?",
+          "correctAnswerId": "lost_property_02_06_b",
+          "explanation": "Fotoğraftaki çanta kirli.",
+          "options": [
+            {
+              "optionId": "lost_property_02_06_a",
+              "text": "Yes, it’s beautiful."
+            },
+            {
+              "optionId": "lost_property_02_06_b",
+              "text": "No, it’s dirty."
+            },
+            {
+              "optionId": "lost_property_02_06_c",
+              "text": "No, it’s long."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_07",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, it’s dirty.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_08",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Amina gülerek fotoğrafa bakar.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "James, your bag is ugly!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_your_bag_is_ugly",
+          "blankSentence": "Amina: James, your bag is ugly!",
+          "correctAnswerId": "lost_property_02_08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "lost_property_02_08_a",
+              "text": "James, çantan güzel!"
+            },
+            {
+              "optionId": "lost_property_02_08_b",
+              "text": "James, çantan çirkin!"
+            },
+            {
+              "optionId": "lost_property_02_08_c",
+              "text": "James, çantan uzun!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_09",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I know. But it’s nice.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_10",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "OK. Now let’s look at the shelves.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "lost_property_02_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "233",
+            "english": "left",
+            "turkish": "sol"
+          },
+          {
+            "pairId": "244",
+            "english": "right",
+            "turkish": "sağ"
+          },
+          {
+            "pairId": "231",
+            "english": "high",
+            "turkish": "yüksek"
+          },
+          {
+            "pairId": "236",
+            "english": "low",
+            "turkish": "alçak"
+          },
+          {
+            "pairId": "253",
+            "english": "the same",
+            "turkish": "aynı"
+          },
+          {
+            "pairId": "219",
+            "english": "different",
+            "turkish": "farklı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_11",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Bags are on the left. Long and short umbrellas are on the right.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "233",
+        "english": "left",
+        "turkish": "sol",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Bags are on the left.",
+        "targetObjectId": "left_shelves_object",
+        "taskInstruction": "Find the shelves on the left.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_12",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Small bags are on the low shelf.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "236",
+        "english": "low",
+        "turkish": "alçak",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Small bags are on the low shelf.",
+        "targetObjectId": "low_shelf_object",
+        "taskInstruction": "Find the low shelf.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_13",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Alt rafta iki küçük, koyu renkli, eski çanta ve bir açık renkli çanta var. İki koyu çantadan biri temiz, biri kirli.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Look! These two bags are the same.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James çantaları fotoğrafla karşılaştırır.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_bags_different",
+          "blankSentence": "Amina: Look! These two bags are the same.",
+          "correctAnswerId": "lost_property_02_13_b",
+          "explanation": "Çantalardan biri temiz, biri kirli. Yani farklılar.",
+          "options": [
+            {
+              "optionId": "lost_property_02_13_a",
+              "text": "Yes, they’re on the left."
+            },
+            {
+              "optionId": "lost_property_02_13_b",
+              "text": "No, they’re different."
+            },
+            {
+              "optionId": "lost_property_02_13_c",
+              "text": "No, it’s high."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_14",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, they’re different.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Which one is yours?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "221",
+        "english": "dirty",
+        "turkish": "kirli",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "My bag is dirty.",
+        "targetObjectId": "bag_dirty_object",
+        "taskInstruction": "Find the dirty bag.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_15",
+        "turns": [
+          {
+            "speaker": "Hakan",
+            "text": "Is this your bag?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "lp2_yes_it_is",
+          "blankSentence": "Hakan: Is this your bag?",
+          "correctAnswerId": "lost_property_02_15_b",
+          "explanation": "“Is this…?” sorusuna “Yes, it is.” ile cevap verilir.",
+          "options": [
+            {
+              "optionId": "lost_property_02_15_a",
+              "text": "Yes, I am."
+            },
+            {
+              "optionId": "lost_property_02_15_b",
+              "text": "Yes, it is."
+            },
+            {
+              "optionId": "lost_property_02_15_c",
+              "text": "You’re welcome."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "lost_property_02_16",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes, it is.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "That’s my bag!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Hakan",
+            "text": "Good. Let’s open it and check your things.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

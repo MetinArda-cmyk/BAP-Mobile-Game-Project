@@ -42,6 +42,18 @@ EditorBuildSettings:
     path: Assets/Scenes/StageScenes/DormitoryScenes/DormitoryFirstEveningScene.unity
     guid: cfa6d428a0be452eb9eaa0319e9bc44d
   - enabled: 1
+    path: Assets/Scenes/StageScenes/LostPropertyScenes/LostPropertyWhatDidYouLoseScene.unity
+    guid: f9321a1429d512b59e01a4f6d8efc691
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/LostPropertyScenes/LostPropertyDescribeBagScene.unity
+    guid: 7b27ed198102bc707a48013b8309969e
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/LostPropertyScenes/LostPropertyCheckThingsScene.unity
+    guid: dc8f9410d44bb3990933087cf44697dc
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/LostPropertyScenes/LostPropertyWhoFoundItScene.unity
+    guid: 51639d357ce33af02dbaace9a71dd484
+  - enabled: 1
     path: Assets/Scenes/PracticeScenes/PracticeScene.unity
     guid: 10078051bacd2eb4a9e708166b01f068
   m_configObjects:
