@@ -10,7 +10,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James ve Amina kasaya yaklaşır.</i>",
+            "text": "James ve Amina kasaya yaklaşır.",
             "audioFile": ""
           },
           {
@@ -152,7 +152,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James açtır. Vitrindeki yiyeceklere bakar.</i>",
+            "text": "James açtır. Vitrindeki yiyeceklere bakar.",
             "audioFile": ""
           },
           {
@@ -261,7 +261,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James bir de kahve istiyor.</i>",
+            "text": "James bir de kahve istiyor.",
             "audioFile": ""
           },
           {
@@ -304,7 +304,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James ve Amina’nın dersi birazdan başlıyor. Siparişlerini yanlarında götürecekler.</i>",
+            "text": "James ve Amina’nın dersi birazdan başlıyor. Siparişlerini yanlarında götürecekler.",
             "audioFile": ""
           }
         ],
@@ -423,7 +423,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James kartla öder.</i>",
+            "text": "James kartla öder.",
             "audioFile": ""
           }
         ]

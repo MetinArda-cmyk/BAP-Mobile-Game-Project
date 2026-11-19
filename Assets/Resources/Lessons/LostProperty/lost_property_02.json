@@ -25,7 +25,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>Amina, Airport’ta çektikleri fotoğrafı gösterir. Fotoğrafta James’in çantası görünüyor.</i>",
+            "text": "Amina, Airport’ta çektikleri fotoğrafı gösterir. Fotoğrafta James’in çantası görünüyor.",
             "audioFile": ""
           },
           {
@@ -296,7 +296,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Amina gülerek fotoğrafa bakar.</i>",
+            "text": "Amina gülerek fotoğrafa bakar.",
             "audioFile": ""
           },
           {
@@ -462,7 +462,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Alt rafta iki küçük, koyu renkli, eski çanta ve bir açık renkli çanta var. İki koyu çantadan biri temiz, biri kirli.</i>",
+            "text": "Alt rafta iki küçük, koyu renkli, eski çanta ve bir açık renkli çanta var. İki koyu çantadan biri temiz, biri kirli.",
             "audioFile": ""
           },
           {
@@ -472,7 +472,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James çantaları fotoğrafla karşılaştırır.</i>",
+            "text": "James çantaları fotoğrafla karşılaştırır.",
             "audioFile": ""
           }
         ],

@@ -10,7 +10,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James ve Amina ofisin kapısından girer. James çantasını hâlâ bulamıyor.</i>",
+            "text": "James ve Amina ofisin kapısından girer. James çantasını hâlâ bulamıyor.",
             "audioFile": ""
           },
           {
@@ -66,7 +66,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Saat 16.00. James ofise girer ve görevliyi selamlar.</i>",
+            "text": "Saat 16.00. James ofise girer ve görevliyi selamlar.",
             "audioFile": ""
           }
         ],
@@ -524,7 +524,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James ceplerine bakar. Telefonu yoktur.</i>",
+            "text": "James ceplerine bakar. Telefonu yoktur.",
             "audioFile": ""
           }
         ],

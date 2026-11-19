@@ -208,7 +208,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James, Leyla’nın neden doktor olduğunu merak ediyor.</i>",
+            "text": "James, Leyla’nın neden doktor olduğunu merak ediyor.",
             "audioFile": ""
           },
           {
@@ -259,7 +259,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Amina, Leyla’nın ne tür bir doktor olduğunu soruyor.</i>",
+            "text": "Amina, Leyla’nın ne tür bir doktor olduğunu soruyor.",
             "audioFile": ""
           },
           {
@@ -310,7 +310,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James, Leyla’nın hangi hastanede çalıştığını soruyor.</i>",
+            "text": "James, Leyla’nın hangi hastanede çalıştığını soruyor.",
             "audioFile": ""
           },
           {
@@ -361,7 +361,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James, hastanede kaç doktor çalıştığını soruyor.</i>",
+            "text": "James, hastanede kaç doktor çalıştığını soruyor.",
             "audioFile": ""
           },
           {
@@ -409,7 +409,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>Standın yanında büyük bir pano var. Üzerinde “Who am I?” yazan bilmece kartları asılı.</i>",
+            "text": "Standın yanında büyük bir pano var. Üzerinde “Who am I?” yazan bilmece kartları asılı.",
             "audioFile": ""
           },
           {
@@ -467,7 +467,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Amina ilk kartı okur.</i>",
+            "text": "Amina ilk kartı okur.",
             "audioFile": ""
           },
           {
@@ -702,7 +702,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Son kart bir aşçı ve bir şef resmi gösterir.</i>",
+            "text": "Son kart bir aşçı ve bir şef resmi gösterir.",
             "audioFile": ""
           },
           {

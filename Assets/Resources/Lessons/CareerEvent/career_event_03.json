@@ -10,7 +10,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Mert mühendislik standının önünde duruyor; üzerinde kafe önlüğü yok. James, Mert’e kafedeki işinin nasıl gittiğini sormak istiyor.</i>",
+            "text": "Mert mühendislik standının önünde duruyor; üzerinde kafe önlüğü yok. James, Mert’e kafedeki işinin nasıl gittiğini sormak istiyor.",
             "audioFile": ""
           }
         ],
@@ -237,7 +237,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>James, Zeynep’in hangi şirkette çalıştığını soruyor.</i>",
+            "text": "James, Zeynep’in hangi şirkette çalıştığını soruyor.",
             "audioFile": ""
           }
         ],
@@ -432,7 +432,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James, Amina’nın bir işi olduğunu bilmiyordu.</i>",
+            "text": "James, Amina’nın bir işi olduğunu bilmiyordu.",
             "audioFile": ""
           }
         ],

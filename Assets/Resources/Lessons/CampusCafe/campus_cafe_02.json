@@ -10,7 +10,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Ertesi gün James ve Amina kafede bir masada oturuyor. Mert masaya yaklaşır.</i>",
+            "text": "Ertesi gün James ve Amina kafede bir masada oturuyor. Mert masaya yaklaşır.",
             "audioFile": ""
           },
           {
@@ -205,7 +205,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James, Mert’in hem okuyup hem çalışmasına şaşırır.</i>",
+            "text": "James, Mert’in hem okuyup hem çalışmasına şaşırır.",
             "audioFile": ""
           }
         ],
@@ -355,7 +355,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James de kafeyi seviyor.</i>",
+            "text": "James de kafeyi seviyor.",
             "audioFile": ""
           }
         ],
@@ -512,7 +512,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Amina telefonundaki fotoğrafları gösterir.</i>",
+            "text": "Amina telefonundaki fotoğrafları gösterir.",
             "audioFile": ""
           },
           {
@@ -555,7 +555,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James, Mert’in fotoğraflarını ilgi çekici bulur.</i>",
+            "text": "James, Mert’in fotoğraflarını ilgi çekici bulur.",
             "audioFile": ""
           }
         ],

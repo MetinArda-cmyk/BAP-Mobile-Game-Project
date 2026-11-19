@@ -825,8 +825,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 500000005}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.19, y: 0.25}
-  m_AnchorMax: {x: 0.47, y: 0.49}
+  m_AnchorMin: {x: 0.22, y: 0.37}
+  m_AnchorMax: {x: 0.44, y: 0.56}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1014,10 +1014,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 500000005}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.33, y: 0.37}
-  m_AnchorMax: {x: 0.33, y: 0.37}
+  m_AnchorMin: {x: 0.33, y: 0.465}
+  m_AnchorMax: {x: 0.33, y: 0.465}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 237.6, y: 467.44}
+  m_SizeDelta: {x: 216, y: 397.324}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &500000033
 CanvasRenderer:
@@ -1090,8 +1090,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ResponsiveClickTarget
   referenceArea: {fileID: 500000005}
   useNormalizedLayout: 1
-  normalizedPosition: {x: 0.33, y: 0.37}
-  normalizedSize: {x: 0.22, y: 0.2}
+  normalizedPosition: {x: 0.33, y: 0.465}
+  normalizedSize: {x: 0.2, y: 0.17}
 --- !u!1 &500000037
 GameObject:
   m_ObjectHideFlags: 0
@@ -2221,11 +2221,11 @@ RectTransform:
   - {fileID: 500000089}
   m_Father: {fileID: 500000081}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 24, y: -6}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -24, y: -6}
   m_SizeDelta: {x: 260, y: 380}
-  m_Pivot: {x: 0, y: 0}
+  m_Pivot: {x: 1, y: 0}
 --- !u!222 &500000086
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2433,11 +2433,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 500000081}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -24, y: -6}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 24, y: -6}
   m_SizeDelta: {x: 280, y: 400}
-  m_Pivot: {x: 1, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!222 &500000094
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2815,7 +2815,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Devam etmek için ekrana dokun ▸"
+  m_text: "Devam etmek için ekrana dokun »"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4360,7 +4360,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Devam etmek için ekrana dokun ▸"
+  m_text: "Devam etmek için ekrana dokun »"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

@@ -4962,7 +4962,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 278, y: 700}
+  m_AnchoredPosition: {x: -302, y: 700}
   m_SizeDelta: {x: 300, y: 500}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1074684984
@@ -4985,9 +4985,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5920301393241073290, guid: 9dacad7e59765164b91b2fd07e31a297, type: 3}
+  m_Sprite: {fileID: 3286163911610860551, guid: c42392924331c1b44b9824fe945bbac0, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -6324,7 +6324,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -302, y: 700}
+  m_AnchoredPosition: {x: 278, y: 700}
   m_SizeDelta: {x: 300, y: 500}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1480168047
@@ -7056,7 +7056,7 @@ MonoBehaviour:
   backButton: {fileID: 526756768}
   typewriterSpeed: 0.04
   slideInDuration: 0.4
-  animateCharacterEntrance: 1
+  animateCharacterEntrance: 0
   dimInactiveSpeaker: 1
 --- !u!1 &1733535436
 GameObject:

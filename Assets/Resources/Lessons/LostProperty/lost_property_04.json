@@ -10,7 +10,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Amina iki kahveyle gelir.</i>",
+            "text": "Amina iki kahveyle gelir.",
             "audioFile": ""
           },
           {
@@ -68,7 +68,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Bilgisayar ekranındaki yükleme çubuğu çok yavaş ilerler.</i>",
+            "text": "Bilgisayar ekranındaki yükleme çubuğu çok yavaş ilerler.",
             "audioFile": ""
           },
           {
@@ -139,7 +139,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Bir süre geçer. James kahvesinden bir yudum alır ve yüzünü buruşturur; kahveden artık buhar çıkmıyor.</i>",
+            "text": "Bir süre geçer. James kahvesinden bir yudum alır ve yüzünü buruşturur; kahveden artık buhar çıkmıyor.",
             "audioFile": ""
           },
           {
@@ -177,7 +177,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Ekranda bir kayıt açılır.</i>",
+            "text": "Ekranda bir kayıt açılır.",
             "audioFile": ""
           },
           {
@@ -329,7 +329,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>Hakan ofis telefonundan James’in numarasını arar. Arama bağlanmaz.</i>",
+            "text": "Hakan ofis telefonundan James’in numarasını arar. Arama bağlanmaz.",
             "audioFile": ""
           },
           {
@@ -486,7 +486,7 @@
         "turns": [
           {
             "speaker": "",
-            "text": "<i>Arama sonunda bağlanır. Hakan’ın masasındaki kutudan bir zil sesi gelir.</i>",
+            "text": "Arama sonunda bağlanır. Hakan’ın masasındaki kutudan bir zil sesi gelir.",
             "audioFile": ""
           },
           {
@@ -616,7 +616,7 @@
           },
           {
             "speaker": "",
-            "text": "<i>James ofisten ayrılıyor.</i>",
+            "text": "James ofisten ayrılıyor.",
             "audioFile": ""
           }
         ],
