@@ -1,0 +1,630 @@
+{
+  "lessonId": "career_event_04",
+  "lessonName": "Career 4 — Big Dreams",
+  "completionMessage": "CAREER EVENT COMPLETE\n\nNext: Öğrenci Yurt Odası",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_01",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Welcome to our last event: Big Dreams! Let’s talk about famous jobs.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "314",
+            "english": "actor",
+            "turkish": "oyuncu / aktör"
+          },
+          {
+            "pairId": "332",
+            "english": "model",
+            "turkish": "model"
+          },
+          {
+            "pairId": "333",
+            "english": "musician",
+            "turkish": "müzisyen"
+          },
+          {
+            "pairId": "327",
+            "english": "footballer",
+            "turkish": "futbolcu"
+          },
+          {
+            "pairId": "635",
+            "english": "singer",
+            "turkish": "şarkıcı"
+          },
+          {
+            "pairId": "627",
+            "english": "dancer",
+            "turkish": "dansçı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_02",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "A singer sings, and a dancer dances.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_singer_dancer",
+          "blankSentence": "Priya: A singer sings, and a dancer dances.",
+          "correctAnswerId": "career_event_04_02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_04_02_a",
+              "text": "Dansçı şarkı söyler, şarkıcı dans eder."
+            },
+            {
+              "optionId": "career_event_04_02_b",
+              "text": "Şarkıcı şarkı söyler, dansçı dans eder."
+            },
+            {
+              "optionId": "career_event_04_02_c",
+              "text": "Müzisyen şarkı söyler, model dans eder."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_03",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Sing — singer. Dance — dancer. Can you see it?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_04",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Who plays football?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_footballer",
+          "blankSentence": "Priya: Who plays football?",
+          "correctAnswerId": "career_event_04_04_b",
+          "explanation": "Futbol oynayan kişi futbolcudur.",
+          "options": [
+            {
+              "optionId": "career_event_04_04_a",
+              "text": "A musician."
+            },
+            {
+              "optionId": "career_event_04_04_b",
+              "text": "A footballer."
+            },
+            {
+              "optionId": "career_event_04_04_c",
+              "text": "A model."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_05",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A footballer.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya",
+            "text": "More jobs from words: paint — painter, write — writer.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_04_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "632",
+            "english": "painter",
+            "turkish": "ressam"
+          },
+          {
+            "pairId": "636",
+            "english": "writer",
+            "turkish": "yazar"
+          },
+          {
+            "pairId": "631",
+            "english": "novelist",
+            "turkish": "romancı"
+          },
+          {
+            "pairId": "626",
+            "english": "composer",
+            "turkish": "besteci"
+          },
+          {
+            "pairId": "628",
+            "english": "director",
+            "turkish": "yönetmen"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_06",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "This woman paints pictures. She’s a _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_painter",
+          "blankSentence": "Priya: This woman paints pictures. She’s a ___.",
+          "correctAnswerId": "career_event_04_06_b",
+          "explanation": "Resim yapan kişi ressamdır.",
+          "options": [
+            {
+              "optionId": "career_event_04_06_a",
+              "text": "writer"
+            },
+            {
+              "optionId": "career_event_04_06_b",
+              "text": "painter"
+            },
+            {
+              "optionId": "career_event_04_06_c",
+              "text": "dancer"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_07",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Who writes novels?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_novelist",
+          "blankSentence": "Priya: Who writes novels?",
+          "correctAnswerId": "career_event_04_07_c",
+          "explanation": "Roman yazan kişi romancıdır.",
+          "options": [
+            {
+              "optionId": "career_event_04_07_a",
+              "text": "A composer."
+            },
+            {
+              "optionId": "career_event_04_07_b",
+              "text": "A director."
+            },
+            {
+              "optionId": "career_event_04_07_c",
+              "text": "A novelist."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_08",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A novelist.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_09",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "And who writes music?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_composer",
+          "blankSentence": "Priya: And who writes music?",
+          "correctAnswerId": "career_event_04_09_a",
+          "explanation": "Müzik yazan kişi bestecidir.",
+          "options": [
+            {
+              "optionId": "career_event_04_09_a",
+              "text": "A composer."
+            },
+            {
+              "optionId": "career_event_04_09_b",
+              "text": "A painter."
+            },
+            {
+              "optionId": "career_event_04_09_c",
+              "text": "A novelist."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A composer.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya",
+            "text": "A director makes films.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "628",
+        "english": "director",
+        "turkish": "yönetmen",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "A director makes films.",
+        "targetObjectId": "screen_director_object",
+        "taskInstruction": "Find the director.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_11",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Last group! Art — artist. Science — scientist. Invent — inventor.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_04_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "625",
+            "english": "artist",
+            "turkish": "sanatçı"
+          },
+          {
+            "pairId": "634",
+            "english": "scientist",
+            "turkish": "bilim insanı"
+          },
+          {
+            "pairId": "629",
+            "english": "inventor",
+            "turkish": "mucit"
+          },
+          {
+            "pairId": "633",
+            "english": "politician",
+            "turkish": "politikacı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_12",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "An inventor has new ideas.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_inventor_ideas",
+          "blankSentence": "Priya: An inventor has new ideas.",
+          "correctAnswerId": "career_event_04_12_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_04_12_a",
+              "text": "Bir politikacının yeni fikirleri vardır."
+            },
+            {
+              "optionId": "career_event_04_12_b",
+              "text": "Bir mucidin yeni fikirleri vardır."
+            },
+            {
+              "optionId": "career_event_04_12_c",
+              "text": "Bir sanatçının yeni fikirleri vardır."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_13",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "A _____ works in a lab.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_scientist_lab",
+          "blankSentence": "Priya: A ___ works in a lab.",
+          "correctAnswerId": "career_event_04_13_b",
+          "explanation": "Laboratuvarda bilim insanı çalışır.",
+          "options": [
+            {
+              "optionId": "career_event_04_13_a",
+              "text": "politician"
+            },
+            {
+              "optionId": "career_event_04_13_b",
+              "text": "scientist"
+            },
+            {
+              "optionId": "career_event_04_13_c",
+              "text": "artist"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_14",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Great job, everyone! Thank you for playing.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>Oyundan sonra Amina not defterini ve telefonunu çıkarır.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "OK, James. Questions for the magazine!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_15",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "What do you want to be?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James, Zeynep gibi mühendis olmak istiyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_want_to_be_engineer",
+          "blankSentence": "Amina: What do you want to be?",
+          "correctAnswerId": "career_event_04_15_b",
+          "explanation": "James mühendis olmak istiyor.",
+          "options": [
+            {
+              "optionId": "career_event_04_15_a",
+              "text": "I want to be a politician."
+            },
+            {
+              "optionId": "career_event_04_15_b",
+              "text": "I want to be an engineer."
+            },
+            {
+              "optionId": "career_event_04_15_c",
+              "text": "I’m working as a waiter."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_16",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I want to be an engineer.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_17",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Why?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James bilimi ve bilgisayarları seviyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_because_science",
+          "blankSentence": "Amina: Why?",
+          "correctAnswerId": "career_event_04_17_c",
+          "explanation": "James bilimi ve bilgisayarları seviyor.",
+          "options": [
+            {
+              "optionId": "career_event_04_17_a",
+              "text": "Because I’m a dancer."
+            },
+            {
+              "optionId": "career_event_04_17_b",
+              "text": "Because it’s on the left."
+            },
+            {
+              "optionId": "career_event_04_17_c",
+              "text": "Because I like science and computers."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_18",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Because I like science and computers.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_19",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And when do you finish university?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career4_when_finish",
+          "blankSentence": "Amina: And when do you finish university?",
+          "correctAnswerId": "career_event_04_19_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_04_19_a",
+              "text": "Üniversiteyi ne zaman bitiriyorsun?"
+            },
+            {
+              "optionId": "career_event_04_19_b",
+              "text": "Üniversiteyi neden bitiriyorsun?"
+            },
+            {
+              "optionId": "career_event_04_19_c",
+              "text": "Üniversiteyi nerede bitiriyorsun?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_04_20",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I don’t know. Maybe in two years.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Thanks, James! That’s a great interview.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "An engineer… That’s my big dream.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

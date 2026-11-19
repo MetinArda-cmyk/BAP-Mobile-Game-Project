@@ -1,0 +1,755 @@
+{
+  "lessonId": "career_event_02",
+  "lessonName": "Career 2 — Health and Service",
+  "completionMessage": "CAREER 2 COMPLETE\n\nNext: I’m Working As…",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_01",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "Hello! I’m Leyla. I’m a doctor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Leyla",
+            "text": "These people help us every day.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "323",
+            "english": "doctor",
+            "turkish": "doktor"
+          },
+          {
+            "pairId": "334",
+            "english": "nurse",
+            "turkish": "hemşire"
+          },
+          {
+            "pairId": "322",
+            "english": "dentist",
+            "turkish": "diş hekimi"
+          },
+          {
+            "pairId": "342",
+            "english": "vet",
+            "turkish": "veteriner"
+          },
+          {
+            "pairId": "336",
+            "english": "police officer",
+            "turkish": "polis memuru"
+          },
+          {
+            "pairId": "339",
+            "english": "soldier",
+            "turkish": "asker"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_02",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "A vet helps animals.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_vet_helps_animals",
+          "blankSentence": "Leyla: A vet helps animals.",
+          "correctAnswerId": "career_event_02_02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_02_02_a",
+              "text": "Diş hekimi hayvanlara yardım eder."
+            },
+            {
+              "optionId": "career_event_02_02_b",
+              "text": "Veteriner hayvanlara yardım eder."
+            },
+            {
+              "optionId": "career_event_02_02_c",
+              "text": "Hemşire hayvanlara yardım eder."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_03",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "Our dentist isn’t here today. Look at the poster.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "322",
+        "english": "dentist",
+        "turkish": "diş hekimi",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Our dentist isn’t here today.",
+        "targetObjectId": "poster_dentist_object",
+        "taskInstruction": "Find the dentist.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_04",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "My friend Can is a nurse.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_can_is_a_nurse",
+          "blankSentence": "Leyla: My friend Can is a nurse.",
+          "correctAnswerId": "career_event_02_04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_02_04_a",
+              "text": "Arkadaşım Can bir doktor."
+            },
+            {
+              "optionId": "career_event_02_04_b",
+              "text": "Arkadaşım Can bir asker."
+            },
+            {
+              "optionId": "career_event_02_04_c",
+              "text": "Arkadaşım Can bir hemşire."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_05",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "Do you have any questions? Here are some useful words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "358",
+            "english": "Which",
+            "turkish": "Hangi"
+          },
+          {
+            "pairId": "360",
+            "english": "Why",
+            "turkish": "Neden"
+          },
+          {
+            "pairId": "353",
+            "english": "How many",
+            "turkish": "Kaç"
+          },
+          {
+            "pairId": "355",
+            "english": "What kind of",
+            "turkish": "Ne tür"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_06",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, Leyla’nın neden doktor olduğunu merak ediyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ are you a doctor?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_why_doctor",
+          "blankSentence": "James: ___ are you a doctor?",
+          "correctAnswerId": "career_event_02_06_b",
+          "explanation": "Sebep sormak için “Why” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_02_06_a",
+              "text": "Which"
+            },
+            {
+              "optionId": "career_event_02_06_b",
+              "text": "Why"
+            },
+            {
+              "optionId": "career_event_02_06_c",
+              "text": "How many"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_07",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "Because I like helping people.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_08",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Amina, Leyla’nın ne tür bir doktor olduğunu soruyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "_____ doctor are you?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_what_kind_of_doctor",
+          "blankSentence": "Amina: ___ doctor are you?",
+          "correctAnswerId": "career_event_02_08_a",
+          "explanation": "Tür sormak için “What kind of” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_02_08_a",
+              "text": "What kind of"
+            },
+            {
+              "optionId": "career_event_02_08_b",
+              "text": "When"
+            },
+            {
+              "optionId": "career_event_02_08_c",
+              "text": "How many"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_09",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "I’m a children’s doctor.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_10",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, Leyla’nın hangi hastanede çalıştığını soruyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ hospital do you work in?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_which_hospital",
+          "blankSentence": "James: ___ hospital do you work in?",
+          "correctAnswerId": "career_event_02_10_b",
+          "explanation": "Seçenekler arasından sormak için “Which” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_02_10_a",
+              "text": "Who"
+            },
+            {
+              "optionId": "career_event_02_10_b",
+              "text": "Which"
+            },
+            {
+              "optionId": "career_event_02_10_c",
+              "text": "Why"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_11",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "Beykoz State Hospital.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_12",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, hastanede kaç doktor çalıştığını soruyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ doctors work there?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_how_many_doctors",
+          "blankSentence": "James: ___ doctors work there?",
+          "correctAnswerId": "career_event_02_12_b",
+          "explanation": "Sayı sormak için “How many” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_02_12_a",
+              "text": "What kind of"
+            },
+            {
+              "optionId": "career_event_02_12_b",
+              "text": "How many"
+            },
+            {
+              "optionId": "career_event_02_12_c",
+              "text": "Which"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_13",
+        "turns": [
+          {
+            "speaker": "Leyla",
+            "text": "Eighty-eight!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Wow. That’s a big hospital.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>Standın yanında büyük bir pano var. Üzerinde “Who am I?” yazan bilmece kartları asılı.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Look! A job game. Let’s check the words first.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_02_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "319",
+            "english": "chef",
+            "turkish": "şef"
+          },
+          {
+            "pairId": "321",
+            "english": "cook",
+            "turkish": "aşçı"
+          },
+          {
+            "pairId": "329",
+            "english": "hairdresser",
+            "turkish": "kuaför"
+          },
+          {
+            "pairId": "320",
+            "english": "cleaner",
+            "turkish": "temizlik görevlisi"
+          },
+          {
+            "pairId": "338",
+            "english": "shop assistant",
+            "turkish": "mağaza çalışanı"
+          },
+          {
+            "pairId": "340",
+            "english": "taxi driver",
+            "turkish": "taksi şoförü"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_14",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Amina ilk kartı okur.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I cut hair. Who am I?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_riddle_hairdresser",
+          "blankSentence": "Amina: I cut hair. Who am I?",
+          "correctAnswerId": "career_event_02_14_b",
+          "explanation": "Saç kesen kişi kuafördür.",
+          "options": [
+            {
+              "optionId": "career_event_02_14_a",
+              "text": "A cleaner!"
+            },
+            {
+              "optionId": "career_event_02_14_b",
+              "text": "A hairdresser!"
+            },
+            {
+              "optionId": "career_event_02_14_c",
+              "text": "A taxi driver!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_15",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A hairdresser!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_16",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I drive a car in the city. People pay me. Who am I?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_riddle_taxi_driver",
+          "blankSentence": "Amina: I drive a car in the city. People pay me. Who am I?",
+          "correctAnswerId": "career_event_02_16_a",
+          "explanation": "Şehirde araba kullanıp para alan kişi taksi şoförüdür.",
+          "options": [
+            {
+              "optionId": "career_event_02_16_a",
+              "text": "A taxi driver!"
+            },
+            {
+              "optionId": "career_event_02_16_b",
+              "text": "A shop assistant!"
+            },
+            {
+              "optionId": "career_event_02_16_c",
+              "text": "A soldier!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A taxi driver!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_18",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I work in a shop. I help people. Who am I?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_riddle_shop_assistant",
+          "blankSentence": "Amina: I work in a shop. I help people. Who am I?",
+          "correctAnswerId": "career_event_02_18_c",
+          "explanation": "Mağazada çalışan kişi mağaza çalışanıdır.",
+          "options": [
+            {
+              "optionId": "career_event_02_18_a",
+              "text": "A police officer!"
+            },
+            {
+              "optionId": "career_event_02_18_b",
+              "text": "A hairdresser!"
+            },
+            {
+              "optionId": "career_event_02_18_c",
+              "text": "A shop assistant!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_19",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A shop assistant!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_20",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I clean the offices every evening. Who am I?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_riddle_cleaner",
+          "blankSentence": "Amina: I clean the offices every evening. Who am I?",
+          "correctAnswerId": "career_event_02_20_a",
+          "explanation": "Ofisleri temizleyen kişi temizlik görevlisidir.",
+          "options": [
+            {
+              "optionId": "career_event_02_20_a",
+              "text": "A cleaner!"
+            },
+            {
+              "optionId": "career_event_02_20_b",
+              "text": "A dentist!"
+            },
+            {
+              "optionId": "career_event_02_20_c",
+              "text": "A taxi driver!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_21",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A cleaner!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_22",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I help people in the street. I stop bad drivers. Who am I?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_riddle_police_officer",
+          "blankSentence": "Amina: I help people in the street. I stop bad drivers. Who am I?",
+          "correctAnswerId": "career_event_02_22_b",
+          "explanation": "Kötü sürücüleri durduran kişi polis memurudur.",
+          "options": [
+            {
+              "optionId": "career_event_02_22_a",
+              "text": "A soldier!"
+            },
+            {
+              "optionId": "career_event_02_22_b",
+              "text": "A police officer!"
+            },
+            {
+              "optionId": "career_event_02_22_c",
+              "text": "A cleaner!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_23",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "A police officer!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_24",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Son kart bir aşçı ve bir şef resmi gösterir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "A chef works in a big restaurant. A cook can work in a small café.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career2_chef_and_cook",
+          "blankSentence": "Amina: A chef works in a big restaurant. A cook can work in a small café.",
+          "correctAnswerId": "career_event_02_24_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_02_24_a",
+              "text": "Şef küçük bir kafede çalışır. Aşçı büyük bir restoranda çalışır."
+            },
+            {
+              "optionId": "career_event_02_24_b",
+              "text": "Şef büyük bir restoranda çalışır. Aşçı küçük bir kafede çalışabilir."
+            },
+            {
+              "optionId": "career_event_02_24_c",
+              "text": "Kuaför büyük bir restoranda çalışır. Aşçı küçük bir kafede çalışabilir."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_02_25",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "There are so many jobs!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Let’s go to the engineering stand.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

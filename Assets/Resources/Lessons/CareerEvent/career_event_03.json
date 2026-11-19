@@ -1,0 +1,490 @@
+{
+  "lessonId": "career_event_03",
+  "lessonName": "Career 3 — I’m Working As…",
+  "completionMessage": "CAREER 3 COMPLETE\n\nNext: Big Dreams",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Mert mühendislik standının önünde duruyor; üzerinde kafe önlüğü yok. James, Mert’e kafedeki işinin nasıl gittiğini sormak istiyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "369",
+          "blankSentence": "Durum: James, Mert’e kafedeki işinin nasıl gittiğini sormak istiyor.",
+          "correctAnswerId": "career_event_03_01_b",
+          "explanation": "İşin nasıl gittiğini sormak için “How’s the job?” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_03_01_a",
+              "text": "How much is that?"
+            },
+            {
+              "optionId": "career_event_03_01_b",
+              "text": "How’s the job?"
+            },
+            {
+              "optionId": "career_event_03_01_c",
+              "text": "What kind of doctor are you?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_02",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "How’s the job?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Good! But it’s my break. Today I’m here for engineering.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_03",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "This is Zeynep. She studied here at Beykoz University.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Zeynep",
+            "text": "Hi! I’m working as an engineer now.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "660",
+          "blankSentence": "Zeynep: Hi! I’m working as an engineer now.",
+          "correctAnswerId": "career_event_03_03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_03_03_a",
+              "text": "Şu an mühendislik okuyorum."
+            },
+            {
+              "optionId": "career_event_03_03_b",
+              "text": "Şu an mühendis olarak çalışıyorum."
+            },
+            {
+              "optionId": "career_event_03_03_c",
+              "text": "Şu an mimar olarak çalışıyorum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_04",
+        "turns": [
+          {
+            "speaker": "Zeynep",
+            "text": "We make and build things. Let’s look at some jobs.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "324",
+            "english": "engineer",
+            "turkish": "mühendis"
+          },
+          {
+            "pairId": "316",
+            "english": "architect",
+            "turkish": "mimar"
+          },
+          {
+            "pairId": "318",
+            "english": "builder",
+            "turkish": "inşaat işçisi"
+          },
+          {
+            "pairId": "325",
+            "english": "factory worker",
+            "turkish": "fabrika işçisi"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_05",
+        "turns": [
+          {
+            "speaker": "Zeynep",
+            "text": "Builders work on new buildings.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "318",
+        "english": "builder",
+        "turkish": "inşaat işçisi",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "Builders work on new buildings.",
+        "targetObjectId": "poster_builder_object",
+        "taskInstruction": "Find the builder.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_06",
+        "turns": [
+          {
+            "speaker": "Zeynep",
+            "text": "And this is our factory.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "325",
+        "english": "factory worker",
+        "turkish": "fabrika işçisi",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "And this is our factory.",
+        "targetObjectId": "poster_factory_worker_object",
+        "taskInstruction": "Find the factory worker.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_07",
+        "turns": [
+          {
+            "speaker": "Zeynep",
+            "text": "An _____ draws the buildings.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career3_architect_draws",
+          "blankSentence": "Zeynep: An ___ draws the buildings.",
+          "correctAnswerId": "career_event_03_07_c",
+          "explanation": "Binaları çizen kişi mimardır.",
+          "options": [
+            {
+              "optionId": "career_event_03_07_a",
+              "text": "engineer"
+            },
+            {
+              "optionId": "career_event_03_07_b",
+              "text": "builder"
+            },
+            {
+              "optionId": "career_event_03_07_c",
+              "text": "architect"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_08",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, Zeynep’in hangi şirkette çalıştığını soruyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career3_which_company",
+          "blankSentence": "Durum: James, Zeynep’in hangi şirkette çalıştığını soruyor.",
+          "correctAnswerId": "career_event_03_08_b",
+          "explanation": "Şirket sormak için “Which company…?” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_03_08_a",
+              "text": "How many company do you work for?"
+            },
+            {
+              "optionId": "career_event_03_08_b",
+              "text": "Which company do you work for?"
+            },
+            {
+              "optionId": "career_event_03_08_c",
+              "text": "Who company do you work for?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_09",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Which company do you work for?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Zeynep",
+            "text": "BeykozTech. It’s a small company.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Zeynep",
+            "text": "We have an office team too.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "313",
+            "english": "accountant",
+            "turkish": "muhasebeci"
+          },
+          {
+            "pairId": "315",
+            "english": "administrator",
+            "turkish": "idari personel"
+          },
+          {
+            "pairId": "317",
+            "english": "bank manager",
+            "turkish": "banka müdürü"
+          },
+          {
+            "pairId": "331",
+            "english": "lawyer",
+            "turkish": "avukat"
+          },
+          {
+            "pairId": "330",
+            "english": "journalist",
+            "turkish": "gazeteci"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_10",
+        "turns": [
+          {
+            "speaker": "Zeynep",
+            "text": "Our accountant works with numbers.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career3_accountant_numbers",
+          "blankSentence": "Zeynep: Our accountant works with numbers.",
+          "correctAnswerId": "career_event_03_10_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_03_10_a",
+              "text": "Avukatımız sayılarla çalışır."
+            },
+            {
+              "optionId": "career_event_03_10_b",
+              "text": "Muhasebecimiz sayılarla çalışır."
+            },
+            {
+              "optionId": "career_event_03_10_c",
+              "text": "Banka müdürümüz sayılarla çalışır."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_11",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Hakan works in the Lost Property Office. He’s an administrator.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career3_hakan_administrator",
+          "blankSentence": "Amina: Hakan works in the Lost Property Office. He’s an administrator.",
+          "correctAnswerId": "career_event_03_11_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_03_11_a",
+              "text": "Hakan Kayıp Eşya Ofisi’nde çalışır. O bir idari personel."
+            },
+            {
+              "optionId": "career_event_03_11_b",
+              "text": "Hakan Kayıp Eşya Ofisi’nde çalışır. O bir avukat."
+            },
+            {
+              "optionId": "career_event_03_11_c",
+              "text": "Hakan Kayıp Eşya Ofisi’nde çalışır. O bir muhasebeci."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_12",
+        "turns": [
+          {
+            "speaker": "Zeynep",
+            "text": "My friend Burak is the boss of a bank. He’s a _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career3_bank_manager",
+          "blankSentence": "Zeynep: My friend Burak is the boss of a bank. He’s a ___.",
+          "correctAnswerId": "career_event_03_12_b",
+          "explanation": "Bankanın patronu banka müdürüdür.",
+          "options": [
+            {
+              "optionId": "career_event_03_12_a",
+              "text": "journalist"
+            },
+            {
+              "optionId": "career_event_03_12_b",
+              "text": "bank manager"
+            },
+            {
+              "optionId": "career_event_03_12_c",
+              "text": "factory worker"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_13",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And me? I’m working as a journalist for the university magazine!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James, Amina’nın bir işi olduğunu bilmiyordu.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career3_really",
+          "blankSentence": "Amina: I’m working as a journalist for the university magazine!",
+          "correctAnswerId": "career_event_03_13_a",
+          "explanation": "Şaşırınca “Really?” denir.",
+          "options": [
+            {
+              "optionId": "career_event_03_13_a",
+              "text": "Really?"
+            },
+            {
+              "optionId": "career_event_03_13_b",
+              "text": "How many?"
+            },
+            {
+              "optionId": "career_event_03_13_c",
+              "text": "Me too."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_03_14",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Really?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Yes! Can I ask you some questions for the magazine?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Sure!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Great. But first, let’s go to the stage. There’s a game!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

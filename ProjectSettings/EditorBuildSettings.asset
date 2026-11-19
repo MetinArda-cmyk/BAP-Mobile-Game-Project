@@ -63,6 +63,18 @@ EditorBuildSettings:
     path: Assets/Scenes/StageScenes/CampusCafeScenes/CampusCafeYourUsualScene.unity
     guid: e1ca9539b8dd27bb0103f6db5310aa4c
   - enabled: 1
+    path: Assets/Scenes/StageScenes/CareerEventScenes/CareerEventWhosWhoScene.unity
+    guid: c6997e654ad43dd126fc243d3de4d41d
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CareerEventScenes/CareerEventHealthServiceScene.unity
+    guid: 4964057604bcb6bb7eb1ddae93eb75e8
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CareerEventScenes/CareerEventWorkingAsScene.unity
+    guid: d73471e694f538c6733029886aafbf3f
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CareerEventScenes/CareerEventBigDreamsScene.unity
+    guid: 950d57d742d43896e663604538d576c5
+  - enabled: 1
     path: Assets/Scenes/PracticeScenes/PracticeScene.unity
     guid: 10078051bacd2eb4a9e708166b01f068
   m_configObjects:

@@ -1,0 +1,516 @@
+{
+  "lessonId": "career_event_01",
+  "lessonName": "Career 1 — Who’s Who?",
+  "completionMessage": "CAREER 1 COMPLETE\n\nNext: Health and Service",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_01",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "Hello, James! Hello, Amina! Welcome to the Career Event.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya",
+            "text": "Talk to people. Ask questions about their jobs.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya",
+            "text": "First, some question words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "354",
+            "english": "What",
+            "turkish": "Ne"
+          },
+          {
+            "pairId": "357",
+            "english": "Where",
+            "turkish": "Nerede"
+          },
+          {
+            "pairId": "356",
+            "english": "When",
+            "turkish": "Ne zaman"
+          },
+          {
+            "pairId": "359",
+            "english": "Who",
+            "turkish": "Kim"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_02",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "And you know some people here. Let’s check their jobs.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "career_event_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "341",
+            "english": "teacher",
+            "turkish": "öğretmen"
+          },
+          {
+            "pairId": "337",
+            "english": "receptionist",
+            "turkish": "resepsiyon görevlisi"
+          },
+          {
+            "pairId": "343",
+            "english": "waiter",
+            "turkish": "garson"
+          },
+          {
+            "pairId": "328",
+            "english": "guide",
+            "turkish": "rehber"
+          },
+          {
+            "pairId": "335",
+            "english": "pilot",
+            "turkish": "pilot"
+          },
+          {
+            "pairId": "326",
+            "english": "flight attendant",
+            "turkish": "kabin memuru"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_03",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "And me? What’s my job? I’m a _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career1_priya_teacher",
+          "blankSentence": "Priya: And me? What’s my job? I’m a ___.",
+          "correctAnswerId": "career_event_01_03_b",
+          "explanation": "Priya üniversitede İngilizce öğretiyor.",
+          "options": [
+            {
+              "optionId": "career_event_01_03_a",
+              "text": "pilot"
+            },
+            {
+              "optionId": "career_event_01_03_b",
+              "text": "teacher"
+            },
+            {
+              "optionId": "career_event_01_03_c",
+              "text": "waiter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_04",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Look! Mert is here. He’s a waiter at the café.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "343",
+        "english": "waiter",
+        "turkish": "garson",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "He’s a waiter at the café.",
+        "targetObjectId": "waiter_object",
+        "taskInstruction": "Find the waiter.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_05",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And Deniz! He’s a receptionist at the dormitory.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "337",
+        "english": "receptionist",
+        "turkish": "resepsiyon görevlisi",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "He’s a receptionist at the dormitory.",
+        "targetObjectId": "receptionist_object",
+        "taskInstruction": "Find the receptionist.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Deniz! Thank you for my phone!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Deniz",
+            "text": "You’re welcome, James.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James ve Amina salondaki havaalanı ve turizm standına yürür.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Ece",
+            "text": "James! Welcome to my stand.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_07",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, Ece’nin ne iş yaptığını sormak istiyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ do you do, Ece?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career1_what_do_you_do",
+          "blankSentence": "James: ___ do you do, Ece?",
+          "correctAnswerId": "career_event_01_07_b",
+          "explanation": "İş sormak için “What do you do?” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_01_07_a",
+              "text": "Where"
+            },
+            {
+              "optionId": "career_event_01_07_b",
+              "text": "What"
+            },
+            {
+              "optionId": "career_event_01_07_c",
+              "text": "Who"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_08",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "I meet new students at the airport. I’m like a guide!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_09",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, Ece’nin nerede çalıştığını öğrenmek istiyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ do you work? At the international arrivals?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career1_where_do_you_work",
+          "blankSentence": "James: ___ do you work? At the international arrivals?",
+          "correctAnswerId": "career_event_01_09_c",
+          "explanation": "Yer sormak için “Where” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_01_09_a",
+              "text": "When"
+            },
+            {
+              "optionId": "career_event_01_09_b",
+              "text": "Who"
+            },
+            {
+              "optionId": "career_event_01_09_c",
+              "text": "Where"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_10",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Yes. At international arrivals.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_11",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James, Ece’nin işe saat kaçta başladığını merak ediyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ do you start work?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career1_when_do_you_start",
+          "blankSentence": "James: ___ do you start work?",
+          "correctAnswerId": "career_event_01_11_a",
+          "explanation": "Zaman sormak için “When” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_01_11_a",
+              "text": "When"
+            },
+            {
+              "optionId": "career_event_01_11_b",
+              "text": "What"
+            },
+            {
+              "optionId": "career_event_01_11_c",
+              "text": "Where"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_12",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "At six in the morning!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James şaşırır.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "370",
+          "blankSentence": "Ece: At six in the morning!",
+          "correctAnswerId": "career_event_01_12_a",
+          "explanation": "Şaşırınca “Really?” denir.",
+          "options": [
+            {
+              "optionId": "career_event_01_12_a",
+              "text": "Really?"
+            },
+            {
+              "optionId": "career_event_01_12_b",
+              "text": "Me too."
+            },
+            {
+              "optionId": "career_event_01_12_c",
+              "text": "How’s the job?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Really?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_14",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Standın arkasında bir pilot ve bir kabin memurunun olduğu büyük bir poster var. James posterdeki kadının kim olduğunu soruyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ is she?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career1_who_is_she",
+          "blankSentence": "James: ___ is she?",
+          "correctAnswerId": "career_event_01_14_b",
+          "explanation": "Kişi sormak için “Who” kullanılır.",
+          "options": [
+            {
+              "optionId": "career_event_01_14_a",
+              "text": "What"
+            },
+            {
+              "optionId": "career_event_01_14_b",
+              "text": "Who"
+            },
+            {
+              "optionId": "career_event_01_14_c",
+              "text": "When"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_15",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "She’s a pilot. And he’s a flight attendant.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "career1_pilot_flight_attendant",
+          "blankSentence": "Ece: She’s a pilot. And he’s a flight attendant.",
+          "correctAnswerId": "career_event_01_15_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "career_event_01_15_a",
+              "text": "O bir pilot. O da bir kabin memuru."
+            },
+            {
+              "optionId": "career_event_01_15_b",
+              "text": "O bir kabin memuru. O da bir pilot."
+            },
+            {
+              "optionId": "career_event_01_15_c",
+              "text": "O bir rehber. O da bir pilot."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "career_event_01_16",
+        "turns": [
+          {
+            "speaker": "Ece",
+            "text": "Have a good day at the event!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Let’s go to the next stand.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}
