@@ -54,6 +54,15 @@ EditorBuildSettings:
     path: Assets/Scenes/StageScenes/LostPropertyScenes/LostPropertyWhoFoundItScene.unity
     guid: 51639d357ce33af02dbaace9a71dd484
   - enabled: 1
+    path: Assets/Scenes/StageScenes/CampusCafeScenes/CampusCafeFirstOrderScene.unity
+    guid: 0b781858525c7c8692f16b7fcbc03f61
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CampusCafeScenes/CampusCafeCoffeeBreakScene.unity
+    guid: 4486f316c5a92c4027866ee4903c60b5
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CampusCafeScenes/CampusCafeYourUsualScene.unity
+    guid: e1ca9539b8dd27bb0103f6db5310aa4c
+  - enabled: 1
     path: Assets/Scenes/PracticeScenes/PracticeScene.unity
     guid: 10078051bacd2eb4a9e708166b01f068
   m_configObjects:

@@ -1,0 +1,664 @@
+{
+  "lessonId": "campus_cafe_03",
+  "lessonName": "Café 3 — Your Usual?",
+  "completionMessage": "CAMPUS CAFÉ COMPLETE\n\nNext: Beykoz Üniversitesi Kariyer Etkinliği",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Birkaç hafta geçti. James ve Amina her zamanki masalarına oturur. Mert onları görünce masaya gelir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Hi, James! Your usual?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "phrase_your_usual",
+          "blankSentence": "Mert: Hi, James! Your usual?",
+          "correctAnswerId": "campus_cafe_03_01_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_01_a",
+              "text": "Paket mi?"
+            },
+            {
+              "optionId": "campus_cafe_03_01_b",
+              "text": "Başka bir şey?"
+            },
+            {
+              "optionId": "campus_cafe_03_01_c",
+              "text": "Her zamankinden mi?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_02",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James her zaman bir kahve ve bir sandviç alır.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_coffee_and_sandwich",
+          "blankSentence": "Durum: James her zaman bir kahve ve bir sandviç alır.",
+          "correctAnswerId": "campus_cafe_03_02_b",
+          "explanation": "James her zamanki siparişini veriyor.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_02_a",
+              "text": "Yes, we are."
+            },
+            {
+              "optionId": "campus_cafe_03_02_b",
+              "text": "Yes. Can I have a coffee and a sandwich, please?"
+            },
+            {
+              "optionId": "campus_cafe_03_02_c",
+              "text": "How interesting!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes. Can I have a coffee and a sandwich, please?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "To take away?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "No. I want to eat here today.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_04",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "That’s seventy-two lira.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_seventy_two_lira",
+          "blankSentence": "Mert: That’s seventy-two lira.",
+          "correctAnswerId": "campus_cafe_03_04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_04_a",
+              "text": "Altmış yedi lira."
+            },
+            {
+              "optionId": "campus_cafe_03_04_b",
+              "text": "Seksen sekiz lira."
+            },
+            {
+              "optionId": "campus_cafe_03_04_c",
+              "text": "Yetmiş iki lira."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_05",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Do you need a receipt?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James’in fişe ihtiyacı yok.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_no_thanks",
+          "blankSentence": "Mert: Do you need a receipt?",
+          "correctAnswerId": "campus_cafe_03_05_c",
+          "explanation": "Fiş istemiyorsan “No, thanks.” denir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_05_a",
+              "text": "Me too."
+            },
+            {
+              "optionId": "campus_cafe_03_05_b",
+              "text": "Really?"
+            },
+            {
+              "optionId": "campus_cafe_03_05_c",
+              "text": "No, thanks."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, thanks.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>Mert molasında James ve Amina’nın masasına gelir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "What do you do in your free time?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Hmm… Let’s check some words first.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "campus_cafe_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "303",
+            "english": "play",
+            "turkish": "oynamak / çalmak"
+          },
+          {
+            "pairId": "300",
+            "english": "listen",
+            "turkish": "dinlemek"
+          },
+          {
+            "pairId": "310",
+            "english": "watch",
+            "turkish": "izlemek"
+          },
+          {
+            "pairId": "304",
+            "english": "read",
+            "turkish": "okumak"
+          },
+          {
+            "pairId": "293",
+            "english": "cook",
+            "turkish": "yemek pişirmek"
+          },
+          {
+            "pairId": "311",
+            "english": "wear",
+            "turkish": "giymek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_07",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I play football on Saturday.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_play_football",
+          "blankSentence": "Mert: I play football on Saturday.",
+          "correctAnswerId": "campus_cafe_03_07_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_07_a",
+              "text": "Cumartesi günleri futbol izlerim."
+            },
+            {
+              "optionId": "campus_cafe_03_07_b",
+              "text": "Cumartesi günleri futbol oynarım."
+            },
+            {
+              "optionId": "campus_cafe_03_07_c",
+              "text": "Pazar günleri futbol oynarım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_08",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James her gün ucuz kulaklığıyla müzik dinler.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I _____ to music every day.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_listen_to_music",
+          "blankSentence": "James: I ___ to music every day.",
+          "correctAnswerId": "campus_cafe_03_08_b",
+          "explanation": "Müzik için “listen to” kullanılır.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_08_a",
+              "text": "watch"
+            },
+            {
+              "optionId": "campus_cafe_03_08_b",
+              "text": "listen"
+            },
+            {
+              "optionId": "campus_cafe_03_08_c",
+              "text": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_09",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "With your cheap earphones?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Yes!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_10",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I _____ books in English.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_read_books",
+          "blankSentence": "Amina: I ___ books in English.",
+          "correctAnswerId": "campus_cafe_03_10_c",
+          "explanation": "Kitap için “read” kullanılır.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_10_a",
+              "text": "cook"
+            },
+            {
+              "optionId": "campus_cafe_03_10_b",
+              "text": "wear"
+            },
+            {
+              "optionId": "campus_cafe_03_10_c",
+              "text": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_11",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And I _____ films in English.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_watch_films",
+          "blankSentence": "Amina: And I ___ films in English.",
+          "correctAnswerId": "campus_cafe_03_11_a",
+          "explanation": "Film için “watch” kullanılır.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_11_a",
+              "text": "watch"
+            },
+            {
+              "optionId": "campus_cafe_03_11_b",
+              "text": "read"
+            },
+            {
+              "optionId": "campus_cafe_03_11_c",
+              "text": "listen"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_12",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Do you cook, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James yalnızca makarna yapabiliyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_i_cook_pasta",
+          "blankSentence": "Mert: Do you cook, James?",
+          "correctAnswerId": "campus_cafe_03_12_b",
+          "explanation": "Yemek yapmak “cook” ile söylenir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_12_a",
+              "text": "Yes, I wear pasta."
+            },
+            {
+              "optionId": "campus_cafe_03_12_b",
+              "text": "Yes, I cook pasta."
+            },
+            {
+              "optionId": "campus_cafe_03_12_c",
+              "text": "Yes, I read pasta."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes, I cook pasta.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_14",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Mert önlüğünü gösterir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "I wear this at work.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_wear_at_work",
+          "blankSentence": "Mert: I wear this at work.",
+          "correctAnswerId": "campus_cafe_03_14_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_14_a",
+              "text": "İşte bunu giyerim."
+            },
+            {
+              "optionId": "campus_cafe_03_14_b",
+              "text": "İşte bunu izlerim."
+            },
+            {
+              "optionId": "campus_cafe_03_14_c",
+              "text": "Evde bunu giyerim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_15",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And I eat pizza every day!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Every day? Let’s check these words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "campus_cafe_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "296",
+            "english": "eat",
+            "turkish": "yemek yemek"
+          },
+          {
+            "pairId": "294",
+            "english": "drink",
+            "turkish": "içmek"
+          },
+          {
+            "pairId": "297",
+            "english": "go",
+            "turkish": "gitmek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_16",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And I drink a lot of coffee.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James de her gün kahve içiyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I _____ coffee every day too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_drink_coffee",
+          "blankSentence": "James: I ___ coffee every day too.",
+          "correctAnswerId": "campus_cafe_03_16_c",
+          "explanation": "Kahve için “drink” kullanılır.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_16_a",
+              "text": "eat"
+            },
+            {
+              "optionId": "campus_cafe_03_16_b",
+              "text": "go"
+            },
+            {
+              "optionId": "campus_cafe_03_16_c",
+              "text": "drink"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_17",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Mert, James’e ve Amina’ya döner.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Do you want to go out sometime? There’s a nice place in Kanlıca.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "368",
+          "blankSentence": "Mert: Do you want to go out sometime?",
+          "correctAnswerId": "campus_cafe_03_17_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_17_a",
+              "text": "Bir ara ders çalışmak ister misiniz?"
+            },
+            {
+              "optionId": "campus_cafe_03_17_b",
+              "text": "Bir ara dışarı çıkmak ister misiniz?"
+            },
+            {
+              "optionId": "campus_cafe_03_17_c",
+              "text": "Şimdi eve gitmek ister misiniz?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_18",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James daveti kabul etmek istiyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe3_sure",
+          "blankSentence": "Durum: James daveti kabul etmek istiyor.",
+          "correctAnswerId": "campus_cafe_03_18_b",
+          "explanation": "Daveti kabul etmek için “Sure!” denir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_03_18_a",
+              "text": "How much is that?"
+            },
+            {
+              "optionId": "campus_cafe_03_18_b",
+              "text": "Sure!"
+            },
+            {
+              "optionId": "campus_cafe_03_18_c",
+              "text": "Anything else?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_03_19",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Sure!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Me too!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "This café is great.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

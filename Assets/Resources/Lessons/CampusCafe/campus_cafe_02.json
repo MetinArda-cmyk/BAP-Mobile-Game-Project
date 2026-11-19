@@ -1,0 +1,608 @@
+{
+  "lessonId": "campus_cafe_02",
+  "lessonName": "Café 2 — Coffee Break",
+  "completionMessage": "CAFÉ 2 COMPLETE\n\nNext: Your Usual?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Ertesi gün James ve Amina kafede bir masada oturuyor. Mert masaya yaklaşır.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Hi again! Are you two friends?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "367",
+          "blankSentence": "Mert: Hi again! Are you two friends?",
+          "correctAnswerId": "campus_cafe_02_01_b",
+          "explanation": "“Are you two…?” sorusuna “Yes, we are.” ile cevap verilir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_01_a",
+              "text": "Yes, it is."
+            },
+            {
+              "optionId": "campus_cafe_02_01_b",
+              "text": "Yes, we are."
+            },
+            {
+              "optionId": "campus_cafe_02_01_c",
+              "text": "Yes, I am."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_02",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes, we are.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Can I sit with you? I have a break now.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Sure.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Let’s speak English!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "OK! Some words are difficult for me. Let’s check them.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "campus_cafe_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "301",
+            "english": "live",
+            "turkish": "yaşamak"
+          },
+          {
+            "pairId": "307",
+            "english": "study",
+            "turkish": "ders çalışmak / öğrenim görmek"
+          },
+          {
+            "pairId": "312",
+            "english": "work",
+            "turkish": "çalışmak"
+          },
+          {
+            "pairId": "306",
+            "english": "speak",
+            "turkish": "konuşmak"
+          },
+          {
+            "pairId": "305",
+            "english": "say",
+            "turkish": "söylemek"
+          },
+          {
+            "pairId": "299",
+            "english": "like",
+            "turkish": "sevmek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_03",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Where do you live, James?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_i_live_in_the_dormitory",
+          "blankSentence": "Mert: Where do you live, James?",
+          "correctAnswerId": "campus_cafe_02_03_b",
+          "explanation": "James yurtta yaşıyor.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_03_a",
+              "text": "I work in the dormitory."
+            },
+            {
+              "optionId": "campus_cafe_02_03_b",
+              "text": "I live in the dormitory."
+            },
+            {
+              "optionId": "campus_cafe_02_03_c",
+              "text": "I speak in the dormitory."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_04",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I live in the dormitory.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_05",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I’m a student here. I _____ engineering.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_i_study_engineering",
+          "blankSentence": "Mert: I’m a student here. I ___ engineering.",
+          "correctAnswerId": "campus_cafe_02_05_b",
+          "explanation": "Mert burada mühendislik okuyor.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_05_a",
+              "text": "live"
+            },
+            {
+              "optionId": "campus_cafe_02_05_b",
+              "text": "study"
+            },
+            {
+              "optionId": "campus_cafe_02_05_c",
+              "text": "say"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_06",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And I work in the café in the afternoons.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James, Mert’in hem okuyup hem çalışmasına şaşırır.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "370",
+          "blankSentence": "Mert: And I work in the café in the afternoons.",
+          "correctAnswerId": "campus_cafe_02_06_b",
+          "explanation": "Şaşırınca “Really?” denir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_06_a",
+              "text": "To take away."
+            },
+            {
+              "optionId": "campus_cafe_02_06_b",
+              "text": "Really?"
+            },
+            {
+              "optionId": "campus_cafe_02_06_c",
+              "text": "Anything else?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_07",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Really?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Yes! It’s difficult, but I like it.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_08",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Do you speak Turkish, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I _____ English. Turkish is difficult!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_i_speak_english",
+          "blankSentence": "James: I ___ English. Turkish is difficult!",
+          "correctAnswerId": "campus_cafe_02_08_c",
+          "explanation": "Dil için “speak” kullanılır.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_08_a",
+              "text": "work"
+            },
+            {
+              "optionId": "campus_cafe_02_08_b",
+              "text": "live"
+            },
+            {
+              "optionId": "campus_cafe_02_08_c",
+              "text": "speak"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_09",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Then let’s practise. How do you say “teşekkürler” in English?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_thank_you",
+          "blankSentence": "Mert: How do you say “teşekkürler” in English?",
+          "correctAnswerId": "campus_cafe_02_09_b",
+          "explanation": "“Teşekkürler” İngilizcede “Thank you.” demektir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_09_a",
+              "text": "You’re welcome."
+            },
+            {
+              "optionId": "campus_cafe_02_09_b",
+              "text": "Thank you."
+            },
+            {
+              "optionId": "campus_cafe_02_09_c",
+              "text": "Me too."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Thank you.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "And how do you say “thank you” in Turkish?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Teşekkürler!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_11",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I like this café.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James de kafeyi seviyor.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "373",
+          "blankSentence": "Amina: I like this café.",
+          "correctAnswerId": "campus_cafe_02_11_b",
+          "explanation": "Aynı fikirdeysen “Me too.” denir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_11_a",
+              "text": "Yes, we are."
+            },
+            {
+              "optionId": "campus_cafe_02_11_b",
+              "text": "Me too."
+            },
+            {
+              "optionId": "campus_cafe_02_11_c",
+              "text": "To take away."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_12",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Me too.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "My break is short. I need a coffee!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Let’s check some more words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "campus_cafe_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "302",
+            "english": "need",
+            "turkish": "ihtiyacı olmak"
+          },
+          {
+            "pairId": "309",
+            "english": "want",
+            "turkish": "istemek"
+          },
+          {
+            "pairId": "298",
+            "english": "have",
+            "turkish": "sahip olmak / yemek-içmek"
+          },
+          {
+            "pairId": "308",
+            "english": "take",
+            "turkish": "almak"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_13",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Do you want a coffee too, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Yes, I _____ a coffee too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_i_want_a_coffee",
+          "blankSentence": "James: Yes, I ___ a coffee too.",
+          "correctAnswerId": "campus_cafe_02_13_b",
+          "explanation": "Mert “Do you want…?” diye sordu; cevap “I want…”.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_13_a",
+              "text": "take"
+            },
+            {
+              "optionId": "campus_cafe_02_13_b",
+              "text": "want"
+            },
+            {
+              "optionId": "campus_cafe_02_13_c",
+              "text": "say"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_14",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I have a sandwich every day.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_have_a_sandwich",
+          "blankSentence": "Mert: I have a sandwich every day.",
+          "correctAnswerId": "campus_cafe_02_14_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_14_a",
+              "text": "Her gün bir sandviç yaparım."
+            },
+            {
+              "optionId": "campus_cafe_02_14_b",
+              "text": "Her gün bir sandviç yerim."
+            },
+            {
+              "optionId": "campus_cafe_02_14_c",
+              "text": "Her gün bir kahve içerim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_15",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>Amina telefonundaki fotoğrafları gösterir.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I take a lot of photos.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe2_take_photos",
+          "blankSentence": "Amina: I take a lot of photos.",
+          "correctAnswerId": "campus_cafe_02_15_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_15_a",
+              "text": "Çok fotoğrafım var."
+            },
+            {
+              "optionId": "campus_cafe_02_15_b",
+              "text": "Çok fotoğraf çekerim."
+            },
+            {
+              "optionId": "campus_cafe_02_15_c",
+              "text": "Çok fotoğraf isterim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_16",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Me too! I take photos of Beykoz. I have a lot of photos of the Bosphorus.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James, Mert’in fotoğraflarını ilgi çekici bulur.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "372",
+          "blankSentence": "Mert: I have a lot of photos of the Bosphorus.",
+          "correctAnswerId": "campus_cafe_02_16_c",
+          "explanation": "İlgi çekici bulduğunda “How interesting!” denir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_02_16_a",
+              "text": "Me too."
+            },
+            {
+              "optionId": "campus_cafe_02_16_b",
+              "text": "To take away."
+            },
+            {
+              "optionId": "campus_cafe_02_16_c",
+              "text": "How interesting!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_02_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "How interesting!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "My break is over. See you!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Bye, Mert!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

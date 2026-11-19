@@ -1,0 +1,535 @@
+{
+  "lessonId": "campus_cafe_01",
+  "lessonName": "Café 1 — First Order",
+  "completionMessage": "CAFÉ 1 COMPLETE\n\nNext: Coffee Break",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James ve Amina kasaya yaklaşır.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Hi! Can I help you?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "363",
+          "blankSentence": "Mert: Hi! Can I help you?",
+          "correctAnswerId": "campus_cafe_01_01_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_01_a",
+              "text": "Merhaba! Yardımcı olabilir miyim?"
+            },
+            {
+              "optionId": "campus_cafe_01_01_b",
+              "text": "Merhaba! Ne kadar?"
+            },
+            {
+              "optionId": "campus_cafe_01_01_c",
+              "text": "Merhaba! Başka bir şey?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_02",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Let’s look at the menu first.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Sure. Here’s the menu.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "campus_cafe_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "169",
+            "english": "pasta",
+            "turkish": "makarna"
+          },
+          {
+            "pairId": "171",
+            "english": "pizza",
+            "turkish": "pizza"
+          },
+          {
+            "pairId": "173",
+            "english": "salad",
+            "turkish": "salata"
+          },
+          {
+            "pairId": "174",
+            "english": "sandwich",
+            "turkish": "sandviç"
+          },
+          {
+            "pairId": "745",
+            "english": "coffee",
+            "turkish": "kahve"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_03",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "OK. What would you like?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "371",
+          "blankSentence": "Mert: OK. What would you like?",
+          "correctAnswerId": "campus_cafe_01_03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_03_a",
+              "text": "Fiş ister misiniz?"
+            },
+            {
+              "optionId": "campus_cafe_01_03_b",
+              "text": "Ne alırsınız?"
+            },
+            {
+              "optionId": "campus_cafe_01_03_c",
+              "text": "Paket mi?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_04",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Can I have a salad, please?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Of course.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_05",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James açtır. Vitrindeki yiyeceklere bakar.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I want a sandwich.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "174",
+        "english": "sandwich",
+        "turkish": "sandviç",
+        "partOfSpeech": "noun",
+        "pronunciation": "",
+        "exampleSentence": "I want a sandwich.",
+        "targetObjectId": "display_sandwich_object",
+        "taskInstruction": "Find the sandwich.",
+        "taskInstructionTR": "",
+        "audioFile": "",
+        "showHintOnFirst": false,
+        "isTeachOnly": false,
+        "showTurkish": false
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_06",
+        "turns": [],
+        "question": {
+          "contentId": "362",
+          "blankSentence": "Durum: James sandviç sipariş etmek istiyor.",
+          "correctAnswerId": "campus_cafe_01_06_b",
+          "explanation": "James sandviç istiyor: “Can I have a sandwich, please?”",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_06_a",
+              "text": "Can I have a pizza, please?"
+            },
+            {
+              "optionId": "campus_cafe_01_06_b",
+              "text": "Can I have a sandwich, please?"
+            },
+            {
+              "optionId": "campus_cafe_01_06_c",
+              "text": "How much is that?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_07",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Can I have a sandwich, please?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_08",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Anything else?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "361",
+          "blankSentence": "Mert: Anything else?",
+          "correctAnswerId": "campus_cafe_01_08_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_08_a",
+              "text": "Ne kadar?"
+            },
+            {
+              "optionId": "campus_cafe_01_08_b",
+              "text": "Yardımcı olabilir miyim?"
+            },
+            {
+              "optionId": "campus_cafe_01_08_c",
+              "text": "Başka bir şey?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_09",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James bir de kahve istiyor.</i>",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Yes. Can I have a _____, please?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe1_can_i_have_a_coffee",
+          "blankSentence": "James: Yes. Can I have a ___, please?",
+          "correctAnswerId": "campus_cafe_01_09_b",
+          "explanation": "James bir de kahve istiyor.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_09_a",
+              "text": "pasta"
+            },
+            {
+              "optionId": "campus_cafe_01_09_b",
+              "text": "coffee"
+            },
+            {
+              "optionId": "campus_cafe_01_09_c",
+              "text": "salad"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_10",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Here or to take away?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "<i>James ve Amina’nın dersi birazdan başlıyor. Siparişlerini yanlarında götürecekler.</i>",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "366",
+          "blankSentence": "Mert: Here or to take away?",
+          "correctAnswerId": "campus_cafe_01_10_b",
+          "explanation": "Siparişi yanında götürmek için “To take away.” denir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_10_a",
+              "text": "Anything else?"
+            },
+            {
+              "optionId": "campus_cafe_01_10_b",
+              "text": "To take away."
+            },
+            {
+              "optionId": "campus_cafe_01_10_c",
+              "text": "Me too."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_11",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "To take away.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_12",
+        "turns": [],
+        "question": {
+          "contentId": "365",
+          "blankSentence": "Durum: James fiyatı öğrenmek istiyor.",
+          "correctAnswerId": "campus_cafe_01_12_a",
+          "explanation": "Fiyat sormak için “How much is that?” kullanılır.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_12_a",
+              "text": "How much is that?"
+            },
+            {
+              "optionId": "campus_cafe_01_12_b",
+              "text": "What would you like?"
+            },
+            {
+              "optionId": "campus_cafe_01_12_c",
+              "text": "Anything else?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "How much is that?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_14",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "That’s eighty-eight lira.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe1_eighty_eight_lira",
+          "blankSentence": "Mert: That’s eighty-eight lira.",
+          "correctAnswerId": "campus_cafe_01_14_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_14_a",
+              "text": "Altmış yedi lira."
+            },
+            {
+              "optionId": "campus_cafe_01_14_b",
+              "text": "Seksen sekiz lira."
+            },
+            {
+              "optionId": "campus_cafe_01_14_c",
+              "text": "Doksan dört lira."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_15",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "<i>James kartla öder.</i>",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_16",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Thank you. Do you need a receipt?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "364",
+          "blankSentence": "Mert: Thank you. Do you need a receipt?",
+          "correctAnswerId": "campus_cafe_01_16_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_16_a",
+              "text": "Fiş ister misiniz?"
+            },
+            {
+              "optionId": "campus_cafe_01_16_b",
+              "text": "Paket mi?"
+            },
+            {
+              "optionId": "campus_cafe_01_16_c",
+              "text": "Başka bir şey?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, thanks.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_18",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Here you are. One sandwich, one coffee and one salad.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "cafe1_thanks",
+          "blankSentence": "Durum: James siparişi alır ve teşekkür eder.",
+          "correctAnswerId": "campus_cafe_01_18_b",
+          "explanation": "Siparişi alırken teşekkür edilir.",
+          "options": [
+            {
+              "optionId": "campus_cafe_01_18_a",
+              "text": "Me too."
+            },
+            {
+              "optionId": "campus_cafe_01_18_b",
+              "text": "Thanks!"
+            },
+            {
+              "optionId": "campus_cafe_01_18_c",
+              "text": "Anything else?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "campus_cafe_01_19",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Thanks!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Let’s go. The lesson is at two.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "OK.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}
