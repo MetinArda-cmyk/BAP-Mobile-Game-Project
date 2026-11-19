@@ -52,6 +52,33 @@
     {
       "type": "dialogue",
       "dialogue": {
+        "exchangeId": "classroom_03_window_intro",
+        "turns": [
+          {
+            "speaker": "Priya",
+            "text": "There’s the window.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "point_click",
+      "pointClick": {
+        "wordId": "138",
+        "english": "window",
+        "turkish": "pencere",
+        "targetObjectId": "window_object",
+        "taskInstruction": "Find the window.",
+        "taskInstructionTR": "",
+        "showTurkish": false,
+        "showHintOnFirst": false,
+        "audioFile": ""
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
         "exchangeId": "classroom_03_instructions_intro",
         "turns": [
           {

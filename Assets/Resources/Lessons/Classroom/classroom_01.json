@@ -1,7 +1,7 @@
 {
   "lessonId": "classroom_01_first_day",
   "lessonName": "Classroom 1 — First Day",
-  "completionMessage": "Now let’s look at your class schedule.",
+  "completionMessage": "CLASSROOM 1 COMPLETE\n\nNext: Class Schedule",
   "steps": [
     {
       "type": "dialogue",
@@ -183,33 +183,6 @@
         "turkish": "ekran",
         "targetObjectId": "screen_object",
         "taskInstruction": "Find the screen.",
-        "taskInstructionTR": "",
-        "showTurkish": false,
-        "showHintOnFirst": false,
-        "audioFile": ""
-      }
-    },
-    {
-      "type": "dialogue",
-      "dialogue": {
-        "exchangeId": "classroom_01_object_intro_6",
-        "turns": [
-          {
-            "speaker": "Priya",
-            "text": "And there’s the window.",
-            "audioFile": ""
-          }
-        ]
-      }
-    },
-    {
-      "type": "point_click",
-      "pointClick": {
-        "wordId": "138",
-        "english": "window",
-        "turkish": "pencere",
-        "targetObjectId": "window_object",
-        "taskInstruction": "Find the window.",
         "taskInstructionTR": "",
         "showTurkish": false,
         "showHintOnFirst": false,

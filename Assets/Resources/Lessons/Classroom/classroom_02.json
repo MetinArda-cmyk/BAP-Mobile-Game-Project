@@ -1,7 +1,7 @@
 {
   "lessonId": "classroom_02_class_schedule",
   "lessonName": "Classroom 2 — Class Schedule",
-  "completionMessage": "Classroom 2 — Class Schedule complete.",
+  "completionMessage": "CLASSROOM 2 COMPLETE\n\nNext: In Class",
   "steps": [
     {
       "type": "dialogue",
