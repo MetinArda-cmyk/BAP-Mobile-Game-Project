@@ -1,7 +1,7 @@
 {
   "lessonId": "dormitory_01_check_in",
   "lessonName": "Dormitory 1 — Check-In",
-  "completionMessage": "Next: Dormitory 2 — Around the Building",
+  "completionMessage": "DORMITORY 1 COMPLETE\n\nNext: Around the Building",
   "steps": [
     {
       "type": "dialogue",

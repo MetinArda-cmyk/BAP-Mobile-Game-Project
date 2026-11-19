@@ -1,7 +1,7 @@
 {
   "lessonId": "dormitory_02_around_building",
   "lessonName": "Dormitory 2 — Around the Building",
-  "completionMessage": "Next: Dormitory 3 — First Evening",
+  "completionMessage": "DORMITORY 2 COMPLETE\n\nNext: First Evening",
   "steps": [
     {
       "type": "dialogue",
