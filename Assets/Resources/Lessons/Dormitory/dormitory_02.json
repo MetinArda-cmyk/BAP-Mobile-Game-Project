@@ -99,24 +99,10 @@
         "turns": [
           {
             "speaker": "Deniz",
-            "text": "Your room is on the second floor. Use the lift.",
+            "text": "Your room is on the second floor.",
             "audioFile": ""
           }
         ]
-      }
-    },
-    {
-      "type": "point_click",
-      "pointClick": {
-        "wordId": "145",
-        "english": "the lift",
-        "turkish": "asansör",
-        "targetObjectId": "lift_object",
-        "taskInstruction": "Find the lift.",
-        "taskInstructionTR": "",
-        "showTurkish": false,
-        "showHintOnFirst": false,
-        "audioFile": ""
       }
     },
     {
