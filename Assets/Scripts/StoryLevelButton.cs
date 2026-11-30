@@ -4,7 +4,8 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Elle tasarlanan tek bir yuvarlak seviye düğmesine eklenir.
-/// Kilit görseli ve renk alanları isteğe bağlıdır.
+/// Açık/kilitli görselleri düğmede değil, StoryLevelSelectManager'da tek yerden atanır.
+/// Kilit overlay'i ve durum yazısı isteğe bağlıdır, boş bırakılabilir.
 /// </summary>
 [RequireComponent(typeof(Button))]
 public class StoryLevelButton : MonoBehaviour
@@ -13,8 +14,6 @@ public class StoryLevelButton : MonoBehaviour
     [SerializeField] GameObject lockOverlay;
     [SerializeField] TextMeshProUGUI stateText;
     [SerializeField] Image backgroundImage;
-    [SerializeField] Color unlockedColor = Color.white;
-    [SerializeField] Color lockedColor = new Color(0.38f, 0.38f, 0.38f, 1f);
 
     Button button;
     StoryLevelSelectManager levelSelectManager;
@@ -27,7 +26,12 @@ public class StoryLevelButton : MonoBehaviour
         EnsureReferences();
     }
 
-    public void SetState(StoryLevelSelectManager manager, bool unlocked, bool hasLevelData)
+    public void SetState(
+        StoryLevelSelectManager manager,
+        bool unlocked,
+        bool hasLevelData,
+        Sprite unlockedSprite = null,
+        Sprite lockedSprite = null)
     {
         EnsureReferences();
         levelSelectManager = manager;
@@ -39,9 +43,12 @@ public class StoryLevelButton : MonoBehaviour
 
         if (lockOverlay != null) lockOverlay.SetActive(!unlocked);
         if (stateText != null) stateText.text = unlocked ? "AÇIK" : "KİLİTLİ";
-        if (backgroundImage != null)
-            backgroundImage.color = unlocked ? unlockedColor : lockedColor;
 
+        if (backgroundImage != null)
+        {
+            Sprite target = unlocked ? unlockedSprite : lockedSprite;
+            if (target != null) backgroundImage.sprite = target;
+        }
     }
 
     void OnClicked()
@@ -53,6 +60,12 @@ public class StoryLevelButton : MonoBehaviour
     {
         if (button == null) button = GetComponent<Button>();
         if (backgroundImage == null) backgroundImage = GetComponent<Image>();
+
+        // Görseller hazır olduğu için hiçbir renk değişimi olmasın:
+        // Button'ın kendi tint'i (özellikle kilitliyken gri Disabled rengi) sprite'ı boyamasın.
+        if (button != null) button.transition = Selectable.Transition.None;
+        if (backgroundImage != null) backgroundImage.color = Color.white;
+
         if (!clickListenerAdded && button != null)
         {
             button.onClick.AddListener(OnClicked);
