@@ -261,7 +261,16 @@ public class WordMatchingGame : MonoBehaviour
     void SetButtonText(Button button, string value)
     {
         TextMeshProUGUI text = button.GetComponentInChildren<TextMeshProUGUI>(true);
-        if (text != null) text.text = value;
+        if (text == null) return;
+
+        text.text = value;
+        // Uzun İngilizce/Türkçe karşılıklar, sabit tasarımlı kutuların dışına
+        // taşmak yerine satıra bölünür ve gerekirse font küçülür.
+        text.enableWordWrapping = true;
+        text.enableAutoSizing = true;
+        text.fontSizeMin = 16f;
+        text.fontSizeMax = Mathf.Max(22f, text.fontSize);
+        text.overflowMode = TextOverflowModes.Ellipsis;
     }
 
     void SetButtonColor(Button button, Color color)

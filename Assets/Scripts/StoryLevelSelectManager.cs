@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -17,6 +18,8 @@ public class StoryLevelSelectManager : MonoBehaviour
 
     [Header("Seviyeler")]
     [SerializeField] List<StoryLevelDefinition> levels = new List<StoryLevelDefinition>();
+
+    Coroutine focusRoutine;
 
     /// <summary>
     /// Ana menü yöneticisi, kendi yönettiği paneli çalışma anında da bildirir.
@@ -59,8 +62,22 @@ public class StoryLevelSelectManager : MonoBehaviour
         storyLevelPanel.SetActive(true);
         RefreshLevelButtons();
 
-        if (levelScrollRect != null)
-            levelScrollRect.verticalNormalizedPosition = 1f;
+        // Inspector referansı kaybolmuşsa panelin içinden bul.
+        if (levelScrollRect == null)
+        {
+            levelScrollRect = storyLevelPanel.GetComponentInChildren<ScrollRect>(true);
+            if (levelScrollRect != null)
+                Debug.LogWarning("[StoryMode] Level Scroll Rect Inspector'da boştu, panelden otomatik bulundu. Inspector'dan atamayı unutma.");
+        }
+
+        if (levelScrollRect == null)
+        {
+            Debug.LogWarning("[StoryMode] ScrollRect bulunamadı, odaklama yapılamıyor.");
+            return;
+        }
+
+        if (focusRoutine != null) StopCoroutine(focusRoutine);
+        focusRoutine = StartCoroutine(FocusCurrentLevel());
     }
 
     public void BackToMainMenu()
@@ -81,6 +98,69 @@ public class StoryLevelSelectManager : MonoBehaviour
             bool unlocked = hasLevelData && StoryProgress.IsUnlocked(levelIndex);
             levelButton.SetState(this, unlocked, hasLevelData);
         }
+    }
+
+    IEnumerator FocusCurrentLevel()
+    {
+        // Panel yeni açıldı: layout'un tamamen oturması için iki kare bekle.
+        yield return null;
+        yield return null;
+
+        RectTransform content = levelScrollRect.content;
+        if (content == null)
+        {
+            Debug.LogWarning("[StoryMode] ScrollRect'in Content alanı atanmamış.");
+            yield break;
+        }
+
+        Canvas.ForceUpdateCanvases();
+        LayoutRebuilder.ForceRebuildLayoutImmediate(content);
+
+        RectTransform viewport = levelScrollRect.viewport != null
+            ? levelScrollRect.viewport
+            : levelScrollRect.GetComponent<RectTransform>();
+
+        float scrollableHeight = content.rect.height - viewport.rect.height;
+        if (scrollableHeight <= 1f)
+        {
+            Debug.LogWarning($"[StoryMode] Content ({content.rect.height:F0}) viewport'tan ({viewport.rect.height:F0}) uzun değil, kaydırılacak alan yok.");
+            levelScrollRect.verticalNormalizedPosition = 1f;
+            yield break;
+        }
+
+        int highestUnlocked = StoryProgress.HighestUnlockedIndex;
+        int targetLevelIndex = Mathf.Clamp(highestUnlocked, 0, Mathf.Max(0, levels.Count - 1));
+
+        StoryLevelButton targetButton = null;
+        foreach (StoryLevelButton candidate in storyLevelPanel.GetComponentsInChildren<StoryLevelButton>(true))
+        {
+            if (candidate.LevelIndex == targetLevelIndex)
+            {
+                targetButton = candidate;
+                break;
+            }
+        }
+
+        if (targetButton == null)
+        {
+            Debug.LogWarning($"[StoryMode] Level {targetLevelIndex} için StoryLevelButton bulunamadı (Level Index değerlerini kontrol et).");
+            levelScrollRect.verticalNormalizedPosition = 1f;
+            yield break;
+        }
+
+        Bounds targetBounds = RectTransformUtility.CalculateRelativeRectTransformBounds(
+            content,
+            targetButton.GetComponent<RectTransform>()
+        );
+
+        float distanceFromTop = content.rect.yMax - targetBounds.center.y;
+        float desiredTopOffset = distanceFromTop - viewport.rect.height * 0.5f;
+        float normalizedPosition = 1f - Mathf.Clamp01(desiredTopOffset / scrollableHeight);
+
+        levelScrollRect.StopMovement();
+        levelScrollRect.verticalNormalizedPosition = normalizedPosition;
+
+        Debug.Log($"[StoryMode] Odak: HighestUnlocked={highestUnlocked}, hedef level={targetLevelIndex}, normalized={normalizedPosition:F2}");
     }
 
     public void TryOpenLevel(int levelIndex)

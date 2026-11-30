@@ -372,7 +372,16 @@ public class PracticeSessionManager : MonoBehaviour
     static void SetButtonText(Button button, string value)
     {
         TextMeshProUGUI text = button.GetComponentInChildren<TextMeshProUGUI>(true);
-        if (text != null) text.text = value;
+        if (text == null) return;
+
+        text.text = value;
+        // Her kelime için elle kutu büyütmek yerine metin mevcut buton alanına
+        // sığar: önce satıra böler, gerekirse okunabilir alt sınıra kadar küçülür.
+        text.enableWordWrapping = true;
+        text.enableAutoSizing = true;
+        text.fontSizeMin = 16f;
+        text.fontSizeMax = Mathf.Max(22f, text.fontSize);
+        text.overflowMode = TextOverflowModes.Ellipsis;
     }
 
     static void SetButtonColor(Button button, Color color)
