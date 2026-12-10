@@ -84,33 +84,6 @@
     {
       "type": "dialogue",
       "dialogue": {
-        "exchangeId": "classroom_01_object_intro_2",
-        "turns": [
-          {
-            "speaker": "Priya",
-            "text": "Here’s a chair for you.",
-            "audioFile": ""
-          }
-        ]
-      }
-    },
-    {
-      "type": "point_click",
-      "pointClick": {
-        "wordId": "130",
-        "english": "chair",
-        "turkish": "sandalye",
-        "targetObjectId": "chair_object",
-        "taskInstruction": "Find the chair.",
-        "taskInstructionTR": "",
-        "showTurkish": false,
-        "showHintOnFirst": false,
-        "audioFile": ""
-      }
-    },
-    {
-      "type": "dialogue",
-      "dialogue": {
         "exchangeId": "classroom_01_object_intro_3",
         "turns": [
           {
