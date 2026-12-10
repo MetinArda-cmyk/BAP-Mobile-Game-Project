@@ -83,16 +83,6 @@
             "speaker": "James",
             "text": "Yes. Can I have a coffee and a sandwich, please?",
             "audioFile": ""
-          },
-          {
-            "speaker": "Mert",
-            "text": "To take away?",
-            "audioFile": ""
-          },
-          {
-            "speaker": "James",
-            "text": "No. I want to eat here today.",
-            "audioFile": ""
           }
         ]
       }

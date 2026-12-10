@@ -9,7 +9,7 @@
 - Eşleştirme sonrasında konuşma, tamamlanan görevle ilişkili bir sonuç veya sonraki ihtiyaç üzerinden devam eder.
 - Seviyenin tamamlanması sonraki seviyenin kilidini açar. Oyuncu tamamlanma ekranından ana menüye döner; sonraki seviye otomatik başlamaz.
 
-## 13.1.1 Airport
+# 13.1.1 Airport
 
 ### Bölüm Giriş Ekranı
 
@@ -1021,10 +1021,8 @@ Priya: Before we begin, let’s check some classroom instructions.
 
 **Priya:** Go to page 84.
 
-- 
-    1. sayfaya git.
-- 
-    1. sayfaya git.
+- 1. sayfaya git.
+- 27. sayfaya git.
 - **84. sayfaya git. ✓**
 
 ### Soru 11
@@ -1067,7 +1065,9 @@ James: Thank you. I understand the instructions better now.
 
 Ekranda CLASSROOM COMPLETE ve Next: Yurt Resepsiyonu gösterilir. Oyuncu tamamlanma ekranından ana menüye döner.
 
-## 13.1.3 Dormitory
+
+
+# 13.1.3 Dormitory
 
 ### Bölüm Giriş Ekranı
 
@@ -1110,6 +1110,8 @@ Amina ile kısa sosyal konuşma ve bölümde öğrenilen ifadelerin kullanımı.
 - James ile aynı yurtta kalıyor.
 
 **Kullanıldığı seviye:** Dormitory 3
+
+
 
 ## DORMITORY 1 — CHECK-IN
 
@@ -1183,6 +1185,8 @@ James: I need ___, please.
 **Deniz:** Let me show you where your room is.
 
 Dormitory 2 açılır.
+
+
 
 ## DORMITORY 2 — AROUND THE BUILDING
 
@@ -1322,6 +1326,8 @@ James: See you tomorrow.
 
 Ekranda DORMITORY COMPLETE ve Next: Beykoz Üniversitesi Kayıp Eşya Ofisi gösterilir. Oyuncu tamamlanma ekranından ana menüye döner.
 
+
+
 # 13.1.4 Beykoz Üniversitesi Kayıp Eşya Ofisi
 
 ## Bölüm Giriş Ekranı
@@ -1446,7 +1452,7 @@ Kelime desteği: lost = kaybettim
 | İngilizce | Türkçe |
 | --- | --- |
 | wallet | cüzdan |
-| purse | bozuk para cüzdanı |
+| purse | küçük cüzdan |
 | coin | bozuk para |
 | bank card | banka kartı |
 | identity card | kimlik kartı |
@@ -2159,8 +2165,6 @@ Oyuncu tamamlanma ekranından ana menüye döner. Kampüs Kafe ünitesi erişile
 
 Listedeki 19 eşyanın ve 48 sıfatın hepsi eşleştirmede yer alır. Çoğu ayrıca bir diyalog, boşluk doldurma, dinleme veya nesne bulma görevinde kullanılır.
 
-Yalnızca eşleştirmede kalanlar: **mask** ve **sunglasses**. İkisi de sonraki ünitelerde doğal olarak tekrar edilebilir; örneğin sunglasses, Kanlıca Meydanı’ndaki hava durumu (sunny, hot) içinde kullanılabilir.
-
 **ticket** ve **identity card** Airport’ta öğretilmiştir. Bu ünitede aynı içerik kimliğiyle tekrar edilir; pratik havuzunda yeni kayıt oluşturmaz.
 
 ## Uygulama Notları
@@ -2168,7 +2172,6 @@ Yalnızca eşleştirmede kalanlar: **mask** ve **sunglasses**. İkisi de sonraki
 - **right iki anlamlıdır.** Lost Property 2’de yön (sağ), Lost Property 3’te doğru anlamında öğretilir. İki anlam ayrı içerik kimliğiyle tutulur; pratik sorularında ve araştırma kayıtlarında da ayrı izlenir.
 - **light** bu ünitede yalnızca açık renkli anlamında kullanılır; hafif anlamı öğretilmez.
 - **fat** eşleştirmede şişman / şişkin olarak verilir ve yalnızca nesne (cüzdan) için kullanılır; kişileri tarif etmek için kullanılmaz.
-- **purse**, İngiliz kullanımına göre bozuk para cüzdanı olarak çevrilmiştir.
 - **key** listede tekil olduğu için çanta içeriğinde tek anahtar kullanılır.
 - **nice**, Dormitory’de It’s nice. I like it. kalıbıyla geçmiştir; bu ünitede kelime desteğiyle tek başına tekrar edilir.
 - Airport 3’teki fotoğraf sahnesinde James’in çantası (küçük, koyu, eski, kirli) görünmelidir; Lost Property 2 bu fotoğrafı kullanır.
@@ -2185,7 +2188,9 @@ Yalnızca eşleştirmede kalanlar: **mask** ve **sunglasses**. İkisi de sonraki
 - Telefon varyantları: eski, yeni.
 - Airport fotoğrafı kartı ve bilgisayar yükleme ekranı.
 
-## 13.1.5 Kampüs Kafe
+
+
+# 13.1.5 Kampüs Kafe
 
 ### Bölüm Giriş Ekranı
 
@@ -2389,6 +2394,8 @@ Durum: James siparişi alır ve teşekkür eder.
 
 Café 1 tamamlanır. Café 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
 
+
+
 ## CAFÉ 2 — COFFEE BREAK
 
 ### Hikâye
@@ -2490,10 +2497,6 @@ Durum: James, Mert’in hem okuyup hem çalışmasına şaşırır.
 
 **Mekanik:** Diyalog cevabı seçme
 
-**James:** And how do you say “thank you” in Turkish?
-
-**Mert:** Teşekkürler!
-
 ### Soru 7
 
 **Amina:** I like this café.
@@ -2583,7 +2586,9 @@ Café 2 tamamlanır. Café 3 erişilebilir hâle gelir. Oyuncu ana menüye döne
 
 ### Hikâye
 
+
 Birkaç hafta geçmiştir. James artık kafenin müdavimidir; her gün bir kahve ve bir sandviç alır. Mert onu görünce ne isteyeceğini bilir. Bu kez üçü boş zamanlarını konuşur ve Mert onları bir gezintiye davet eder. 
+
 
 Seviye baştan sona Café 2 ile aynı masa arka planında geçer.
 
@@ -2610,12 +2615,6 @@ Durum: James her zaman bir kahve ve bir sandviç alır.
 - How interesting!
 
 **Mekanik:** Diyalog cevabı seçme
-
-**Mert:** To take away?
-
-**James:** No. I want to eat here today.
-
-Kelime desteği: eat = yemek yemek
 
 ### Soru 3
 
@@ -2834,7 +2833,9 @@ Listedeki 37 öğenin hepsi en az bir görevde kullanılır.
 - Kahve bardağı, paket servis poşeti, kart okuyucu.
 - Cüzdan içeriği panelinde Lost Property eşya ikonları yeniden kullanılır.
 
-## 13.1.6 Beykoz Üniversitesi Kariyer Etkinliği
+
+
+# 13.1.6 Beykoz Üniversitesi Kariyer Etkinliği
 
 ### Bölüm Giriş Ekranı
 
@@ -3023,8 +3024,6 @@ Durum: James, Ece’nin işe saat kaçta başladığını merak ediyor.
 
 **Mekanik:** Boşluk doldurma
 
-**Ece:** At six in the morning!
-
 ### Soru 7
 
 **Ece:** At six in the morning!
@@ -3070,6 +3069,8 @@ Posterde pilot kadın, kabin memuru erkektir. Mesleklerin cinsiyet kalıp yargı
 **Amina:** Let’s go to the next stand.
 
 Career 1 tamamlanır. Career 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
 
 ## CAREER 2 — HEALTH AND SERVICE
 
@@ -3308,6 +3309,8 @@ chef ve cook aynı bilmecede seçenek olarak kullanılmaz; aradaki fark bu dinle
 
 Career 2 tamamlanır. Career 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
 
+
+
 ## CAREER 3 — I’M WORKING AS…
 
 ### Hikâye
@@ -3476,6 +3479,8 @@ Durum: James, Amina’nın bir işi olduğunu bilmiyordu.
 **Amina:** Great. But first, let’s go to the stage. There’s a game!
 
 Career 3 tamamlanır. Career 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
 
 ## CAREER 4 — BIG DREAMS
 
@@ -3683,8 +3688,6 @@ Oyuncu tamamlanma ekranından ana menüye döner. Öğrenci Yurt Odası ünitesi
 
 Listedeki 52 öğenin hepsi eşleştirmede veya bir diyalogda yer alır. Soru kelimelerinin sekizi de James’in sorduğu bir soruda doğru cevap olarak kullanılır.
 
-Yalnızca eşleştirmede veya çeldirici olarak kalanlar: **soldier, lawyer, model, actor, musician, artist, politician**. Musician, 10. ünitede (Polonezköy Amfi Tiyatrosu) yeniden listede yer aldığı için orada görevle işlenebilir.
-
 ### Uygulama Notları
 
 - **cook** bu ünitede isim (aşçı), Kampüs Kafe’de fiil (yemek pişirmek) olarak geçer. İki anlam ayrı içerik kimliğiyle tutulur.
@@ -3702,3 +3705,3471 @@ Yalnızca eşleştirmede veya çeldirici olarak kalanlar: **soldier, lawyer, mod
 - Posterler (hepsi seviyenin başından beri sahnede): pilot ve kabin memuru; sağlık meslekleri (diş hekimi, hemşire, polis memuru); şirket posteri (mimar, inşaat işçisi, fabrika işçisi); film seti (oyuncu, yönetmen, model). Posterler basit ikon tarzında çizilebilir.
 - “Who am I?” bilmece panosu ve şef ile aşçı kartı.
 - Nesne bulma görevleri sahne içinde yapılır; nesne seçme paneli kullanılmaz.
+
+
+
+# 13.1.7 Öğrenci Yurt Odası
+
+### Bölüm Giriş Ekranı
+
+**Student Dorm Room**
+
+Mert, James’in yurt odasına uğruyor. James’in ailesini, günlük hayatını ve alışkanlıklarını anlatmasına yardım et.
+
+### Genel Akış
+
+Ünite dört seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Dorm Room 1 — My Family | 18 aile kelimesi | Priya’nın verdiği soy ağacı ödevini bitirmek |
+| Dorm Room 2 — My Day | 24 günlük rutin | Neden hep geç kaldığını Mert’e anlatmak |
+| Dorm Room 3 — How Often? | 15 sıklık ifadesi, 4 zaman edatı (at, in, on, to) | Priya’nın anket ödevi için Mert’in sorularını cevaplamak |
+| Dorm Room 4 — Getting Ready | dress, earring, glasses, jacket, ring, relaxed | Alışverişe çıkmak için hazırlanmak |
+
+### Arka Plan
+
+Dört seviye de James’in yurt odasında geçer ve her seviye baştan sona bu tek arka planı kullanır. Oda tek kişiliktir: yatak, çalışma masası ve üzerinde dizüstü bilgisayar, dolap, pencere. Bu ünitede tıklanacak nesne olmadığı için odadaki eşyalar yalnızca dekordur.
+
+### NPC’ler
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter.
+- Priya’nın İngilizce dersini James’le birlikte alır.
+- Ailesiyle Beykoz’da yaşar; bir kız kardeşi ve bir köpeği vardır. Yurtta kalmaz; James’i ziyarete gelir.
+
+**Kullanıldığı seviyeler:** Dorm Room 1, 2, 3, 4
+
+Bu ünitede yeni NPC yoktur. James’in ailesi ekranda görünmez; yalnızca konuşmalarda adı geçer. Amina yalnızca Dorm Room 4’te adı geçen bir karakterdir; ekrana gelmez.
+
+### James’in Ailesi
+
+Aşağıdaki tablo yazım için referanstır; oyunda gösterilmez. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir.
+
+| Kişi | James’e göre | Not |
+| --- | --- | --- |
+| George | grandfather | Annesinin babası |
+| Rose | grandmother | Annesinin annesi |
+| Peter | uncle | Annesinin erkek kardeşi |
+| Susan | aunt | Peter’ın eşi |
+| Lily | cousin | Peter ve Susan’ın kızı |
+| Linda | mother | Boston’da yaşar |
+| Mark | stepfather | Linda’nın eşi |
+| David | father | Chicago’da yaşar |
+| Emma | sister | James’ten büyük; çalışır |
+| Tom | brother-in-law | Emma’nın eşi |
+| Leo | nephew | Emma’nın oğlu |
+| Mia | niece | Emma’nın kızı |
+| Ben | brother | James’ten küçük |
+
+## DORM ROOM 1 — MY FAMILY
+
+### Hikâye
+
+Akşam Mert, James’in yurt odasına gelir. İkisinin de Priya’ya teslim etmesi gereken bir ödevi vardır: İngilizce bir soy ağacı. Mert kendi ödevini bitirmiştir; James’inkini birlikte tamamlarlar.
+
+### Giriş Konuşması
+
+**Mert:** Hi, James! Is your homework for Priya ready?
+
+**James:** No. I need help with my family tree.
+
+Kelime desteği: homework = ödev, family tree = soy ağacı
+
+**Mert:** Let’s do it together. First, the words for your close family.
+
+### Tur 1 — Yakın aile
+
+| İngilizce | Türkçe |
+| --- | --- |
+| parents | anne ve baba |
+| father | baba |
+| stepfather | üvey baba |
+| brother | erkek kardeş |
+| sister | kız kardeş |
+| children | çocuklar |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** Who is Mark?
+
+Durum: Mark, James’in annesinin şimdiki eşidir. James’in babası David’dir.
+
+**James:** Mark is my _____. He’s my mother’s husband.
+
+Kelime desteği: mother = anne, husband = koca / eş
+
+- father
+- **stepfather ✓**
+- brother
+
+**Mekanik:** Boşluk doldurma
+
+**James:** My father, David, lives in Chicago.
+
+### Soru 2
+
+**James:** My mother and Mark live in Boston. My parents are divorced.
+
+Kelime desteği: divorced = boşanmış
+
+- Kardeşlerim boşanmış.
+- **Annemle babam boşanmış. ✓**
+- Çocuklarım boşanmış.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+**Mert:** Do you have a brother or a sister?
+
+Durum: James’in bir kız kardeşi (Emma) ve bir erkek kardeşi (Ben) vardır.
+
+- I have two sisters.
+- **I have a sister and a brother. ✓**
+- I don’t have a brother.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**James:** And my sister Emma has two children.
+
+### Tur 2 — Geniş aile
+
+**Mert:** Now the big family!
+
+| İngilizce | Türkçe |
+| --- | --- |
+| grandfather | dede |
+| grandmother | büyükanne |
+| uncle | amca / dayı |
+| aunt | teyze / hala |
+| cousin | kuzen |
+| wife | eş (kadın) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+**Mert:** Who is Rose?
+
+Durum: Rose, James’in annesinin annesidir.
+
+- She’s my cousin.
+- She’s my aunt.
+- **She’s my grandmother. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+**James:** And George is my grandfather.
+
+### Soru 5
+
+**James:** Peter is my mother’s brother. He’s my _____.
+
+- **uncle ✓**
+- cousin
+- grandfather
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**James:** Lily is my cousin.
+
+- Lily benim teyzem.
+- **Lily benim kuzenim. ✓**
+- Lily benim büyükannem.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 3 — Kardeşimin ailesi
+
+**Mert:** And Emma’s family?
+
+| İngilizce | Türkçe |
+| --- | --- |
+| son | oğul |
+| daughter | kız (evlat) |
+| nephew | erkek yeğen |
+| niece | kız yeğen |
+| brother-in-law | enişte |
+| mother-in-law | kayınvalide |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**James:** Leo is Emma’s _____.
+
+Durum: Leo, Emma’nın oğludur.
+
+- daughter
+- nephew
+- **son ✓**
+
+**Mekanik:** Boşluk doldurma
+
+**James:** He’s my nephew. And Lily is Peter’s daughter.
+
+### Soru 8
+
+**James:** And Mia is my _____.
+
+Durum: Mia, Emma’nın kızıdır.
+
+- **niece ✓**
+- nephew
+- daughter
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Mert:** Who is Tom?
+
+Durum: Tom, Emma’nın eşidir.
+
+- He’s my stepfather.
+- **He’s my brother-in-law. ✓**
+- He’s my cousin.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 10
+
+**James:** And my mother is Tom’s mother-in-law!
+
+- Ve annem Tom’un teyzesi!
+- Ve annem Tom’un büyükannesi!
+- **Ve annem Tom’un kayınvalidesi! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Dorm Room 1 Sonu
+
+**James:** My homework is ready. Thanks, Mert!
+
+**Mert:** You’re welcome. See you in class.
+
+Dorm Room 1 tamamlanır. Dorm Room 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## DORM ROOM 2 — MY DAY
+
+### Hikâye
+
+Birkaç gün sonra Mert, kafedeki işinden çıktıktan sonra akşam James’e uğrar. James bu hafta her sabah derse geç kalmıştır. Mert nedenini sorar; ikisi günlerini karşılaştırır. Mert ayrıca James’in ablası Emma’nın gününü merak eder.
+
+### Giriş Konuşması
+
+**Mert:** James, you’re late for class every morning!
+
+**James:** I know. Mornings are difficult for me.
+
+**Mert:** Tell me about your day. But first, some words.
+
+### Tur 1 — Sabah
+
+| İngilizce | Türkçe |
+| --- | --- |
+| wake up at 7 o’clock | saat 7’de uyanmak |
+| get up at 8 o’clock | saat 8’de kalkmak |
+| have a shower | duş almak |
+| have breakfast | kahvaltı yapmak |
+| get dressed | giyinmek |
+| have a coffee | kahve içmek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** What time do you wake up?
+
+Durum: James saat 7’de uyanır ama 8’de kalkar.
+
+- I go to bed at 7 o’clock.
+- **I wake up at 7 o’clock. ✓**
+- I wake up at 8 o’clock.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+**Mert:** I wake up at 7, I have a shower and I have breakfast.
+
+- 7’de uyanırım, banyo yaparım ve kahve içerim.
+- **7’de uyanırım, duş alırım ve kahvaltı yaparım. ✓**
+- 7’de uyanırım, giyinirim ve kahvaltı yaparım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+**Mert:** Do you have breakfast?
+
+Durum: James kahvaltı yapmaz, sadece kahve içer.
+
+- Yes, I have a shower.
+- No, I get dressed.
+- **No. I have a coffee. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 2 — Okul ve iş
+
+**Mert:** And your sister Emma? She works, right?
+
+**James:** Yes. Her day is very different.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| go to classes | derslere gitmek |
+| do homework | ödev yapmak |
+| go to work by bus | işe otobüsle gitmek |
+| start work at 8.30 | işe 8.30’da başlamak |
+| finish work at 6.30 | işten 6.30’da çıkmak |
+| have lunch at work | öğle yemeğini işte yemek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+**James:** Emma _____ at 8.30.
+
+Durum: Emma işe 8.30’da başlar ve 6.30’da işten çıkar.
+
+- finishes work
+- goes to classes
+- **starts work ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**James:** She goes to work by bus and she has lunch at work.
+
+- **İşe otobüsle gider ve öğle yemeğini işte yer. ✓**
+- İşe otobüsle gider ve öğle yemeğini evde yer.
+- Derse otobüsle gider ve öğle yemeğini işte yer.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+**James:** And she finishes work at _____.
+
+- 8.30
+- **6.30 ✓**
+- 7 o’clock
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 7
+
+**Mert:** And you? What do you do in the day?
+
+Durum: James sabah derse gider, akşam ödev yapar.
+
+- **I go to classes in the morning and I do homework in the evening. ✓**
+- I do homework in the morning and I go to work by bus.
+- I go to work by bus and I have lunch at work.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 3 — Evde
+
+**Mert:** I live with my family, so my day is different too.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| do the housework | ev işlerini yapmak |
+| make the dinner | akşam yemeğini hazırlamak |
+| go shopping | alışverişe gitmek |
+| take the dog for a walk | köpeği yürüyüşe çıkarmak |
+| do exercise | egzersiz yapmak |
+| have a bath | banyo yapmak (küvette) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 8
+
+**Mert:** I take the dog for a walk every morning.
+
+Kelime desteği: every morning = her sabah
+
+- Her sabah köpekle alışverişe giderim.
+- **Her sabah köpeği yürüyüşe çıkarırım. ✓**
+- Her akşam köpeği yürüyüşe çıkarırım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 9
+
+**Mert:** On Sunday I _____ the dinner for my family.
+
+- do
+- **make ✓**
+- take
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 10
+
+**Mert:** My sister never _____ the housework!
+
+Kelime desteği: never = asla
+
+- **does ✓**
+- makes
+- has
+
+**Mekanik:** Boşluk doldurma
+
+Soru 9 ve 10, do ve make fiillerinin hangi kelimelerle kullanıldığını öğretir: make the dinner, do the housework.
+
+### Soru 11
+
+**Mert:** I do exercise and then I have a bath.
+
+- **Egzersiz yaparım, sonra banyo yaparım. ✓**
+- Ev işi yaparım, sonra duş alırım.
+- Alışverişe giderim, sonra banyo yaparım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 4 — Akşam
+
+**Mert:** So why are you always tired in the morning?
+
+Kelime desteği: tired = yorgun
+
+| İngilizce | Türkçe |
+| --- | --- |
+| get home late | eve geç gelmek |
+| go home early | eve erken gitmek |
+| have pizza for dinner | akşam yemeğinde pizza yemek |
+| relax | dinlenmek |
+| go to bed late | geç yatmak |
+| sleep for eight hours | sekiz saat uyumak |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 12
+
+**James:** I get home late, I have pizza for dinner and I relax.
+
+- Eve erken giderim, akşam yemeğinde pizza yerim ve dinlenirim.
+- **Eve geç gelirim, akşam yemeğinde pizza yerim ve dinlenirim. ✓**
+- Eve geç gelirim, öğle yemeğinde pizza yerim ve uyurum.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 13
+
+**Mert:** And then?
+
+Durum: James her gece geç yatar.
+
+- I go home early.
+- I sleep for eight hours.
+- **I go to bed late. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 14
+
+**Mert:** That’s the problem! You need to _____ for eight hours.
+
+- go shopping
+- **sleep ✓**
+- get dressed
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 15
+
+**Mert:** And after classes, _____ early!
+
+- take the dog
+- do the housework
+- **go home ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Dorm Room 2 Sonu
+
+**James:** OK, OK. Thanks, Mert.
+
+**Mert:** See you in class tomorrow. Don’t be late!
+
+Kelime desteği: Don’t be late = Geç kalma
+
+Dorm Room 2 tamamlanır. Dorm Room 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## DORM ROOM 3 — HOW OFTEN?
+
+### Hikâye
+
+Priya yeni bir ödev verir: öğrenciler birbirine “How often…?” soruları sorarak öğrenci hayatı üzerine küçük bir anket hazırlayacaktır. Mert, James’in odasına gelir ve soruları ona sorar.
+
+### Giriş Konuşması
+
+**Mert:** Hi, James! Priya’s new homework: a survey. Can I ask you some questions?
+
+Kelime desteği: survey = anket
+
+**James:** Sure!
+
+**Mert:** How often do you do things?
+
+Kelime desteği: How often = ne sıklıkla
+
+### Tur 1 — Sıklık (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| always | her zaman |
+| usually | genellikle |
+| normally | normalde |
+| often | sık sık |
+| sometimes | bazen |
+| never | asla / hiçbir zaman |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** How often do you have a coffee?
+
+Durum: James her gün kahve içer.
+
+- I sometimes have a coffee.
+- **I always have a coffee. ✓**
+- I never have a coffee.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+**Mert:** And breakfast?
+
+Durum: James hiç kahvaltı yapmaz.
+
+- **I never have breakfast. ✓**
+- I usually have breakfast.
+- I often have breakfast.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 3
+
+**James:** I _____ do homework.
+
+Durum: James haftada beş gün ödev yapar.
+
+- never
+- **usually ✓**
+- always
+
+**Mekanik:** Boşluk doldurma
+
+normally ve often de haftada beş güne uyabileceği için seçeneklere konmamıştır.
+
+### Soru 4
+
+**Mert:** I normally go to bed at eleven.
+
+- Hiçbir zaman on birde yatmam.
+- **Normalde on birde yatarım. ✓**
+- Bazen on birde yatarım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Sıklık (2)
+
+**Mert:** Now some numbers.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| hardly ever | neredeyse hiç |
+| once | bir kez |
+| twice | iki kez |
+| three times | üç kez |
+| only | sadece |
+| every day | her gün |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**James:** I do exercise _____ a week.
+
+Kelime desteği: a week = haftada
+
+Durum: James haftada bir gün egzersiz yapar.
+
+- twice
+- **once ✓**
+- three times
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**James:** And I go shopping _____ a week.
+
+Durum: James haftada iki gün alışverişe gider.
+
+- **twice ✓**
+- once
+- three times
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 7
+
+**Mert:** I only work at the café three times a week.
+
+- Kafede haftada sadece iki kez çalışırım.
+- Kafede her gün çalışırım.
+- **Kafede haftada sadece üç kez çalışırım. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 3 — Hafta, ay, yıl
+
+**Mert:** And your family in the USA?
+
+| İngilizce | Türkçe |
+| --- | --- |
+| every week | her hafta |
+| every month | her ay |
+| every year | her yıl |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 8
+
+**James:** I call my grandmother _____. On Sunday.
+
+Kelime desteği: call = aramak
+
+- every year
+- **every week ✓**
+- every month
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**James:** And I see my cousin Lily every year.
+
+Kelime desteği: see = görmek
+
+- Kuzenim Lily’yi her ay görürüm.
+- **Kuzenim Lily’yi her yıl görürüm. ✓**
+- Kuzenim Lily’yi her hafta görürüm.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 4 — Zaman edatları
+
+**Mert:** Last questions. These little words are important.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| at | (saatte) -de / -da |
+| in | (sabah, akşam, ay, yıl) -de / -da |
+| on | (günde) -de / -da |
+| to | -e / -a (yön) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 10
+
+**Mert:** When do you call your grandmother?
+
+**James:** _____ Sunday.
+
+- At
+- **On ✓**
+- In
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 11
+
+**James:** I call her _____ 8 o’clock.
+
+- **at ✓**
+- on
+- in
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 12
+
+**Mert:** I do homework _____ the evening.
+
+- on
+- at
+- **in ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 13
+
+**James:** I go _____ classes every day.
+
+- at
+- **to ✓**
+- in
+
+**Mekanik:** Boşluk doldurma
+
+### Dorm Room 3 Sonu
+
+**Mert:** Great answers! Thank you, James.
+
+**James:** You’re welcome. Good luck with the homework.
+
+Kelime desteği: Good luck = İyi şanslar
+
+Dorm Room 3 tamamlanır. Dorm Room 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## DORM ROOM 4 — GETTING READY
+
+### Hikâye
+
+Cumartesi sabahıdır. Mert’in Kafe’de bahsettiği Kanlıca gezisi pazar günüdür ve Amina da onlarla gelecektir. Ama James’in ceketi çok eskidir. James ayrıca ailesine hediye göndermek ister. Mert, James’in odasına gelir; ikisi birlikte kıyafet mağazasına gitmek için hazırlanır.
+
+### Giriş Konuşması
+
+**Mert:** Good morning! Are you ready for the shop?
+
+**James:** Almost. I need some words for my shopping list.
+
+Kelime desteği: shopping list = alışveriş listesi
+
+### Tur 1 — Kişisel eşyalar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| dress | elbise |
+| earring | küpe |
+| glasses | gözlük |
+| jacket | ceket |
+| ring | yüzük |
+| relaxed | rahat / sakin |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**James:** I need a new _____.
+
+Durum: James’in kendisi için yeni bir ceket alması gerekiyor.
+
+- dress
+- ring
+- **jacket ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 2
+
+**James:** And a _____ for my niece Mia.
+
+Durum: James, yeğeni Mia’ya bir elbise almak istiyor.
+
+- **dress ✓**
+- jacket
+- ring
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**James:** My mother loves earrings.
+
+Kelime desteği: loves = çok sever
+
+- Annem yüzükleri çok sever.
+- **Annem küpeleri çok sever. ✓**
+- Annem elbiseleri çok sever.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+**Mert:** And a ring for Emma?
+
+Durum: Yüzükler çok pahalıdır; James yüzük almak istemiyor.
+
+- Yes, I’m relaxed.
+- **No, rings are really expensive! ✓**
+- Yes, it’s dirty.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 5
+
+Mert yatağın üzerinde bir gözlük görür.
+
+**Mert:** Are these your glasses?
+
+Durum: Gözlük James’indir; bilgisayarda çalışırken takar.
+
+- No, they’re my jacket.
+- **Yes! I wear them for the computer. ✓**
+- Yes, they’re my ring.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 6
+
+James eski ceketini giyer.
+
+**Mert:** James, your jacket is very old!
+
+- Gözlüğün çok eski!
+- Elbisen çok eski!
+- **Ceketin çok eski! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+**Mert:** How often do you go shopping for clothes?
+
+Kelime desteği: clothes = kıyafetler
+
+Durum: James kıyafet alışverişine neredeyse hiç gitmez.
+
+- I go shopping for clothes every day.
+- **I hardly ever go shopping for clothes. ✓**
+- I always go shopping for clothes.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 8
+
+**Mert:** Then get dressed! The shop closes at six.
+
+Kelime desteği: closes = kapanır
+
+- Duş al! Mağaza altıda kapanıyor.
+- **Giyin! Mağaza altıda kapanıyor. ✓**
+- Kahvaltı yap! Mağaza altıda kapanıyor.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 9
+
+Durum: James bugün erken kalkmış ve geç kalmamıştır. Kendini sakin hissediyor.
+
+**James:** I’m not late today. I feel _____.
+
+Kelime desteği: feel = hissetmek
+
+- old
+- **relaxed ✓**
+- expensive
+
+**Mekanik:** Boşluk doldurma
+
+### Bölüm Sonu
+
+**Mert:** Let’s go! And tomorrow, Kanlıca with Amina!
+
+**James:** Great!
+
+Ekranda:
+
+**DORM ROOM COMPLETE**
+
+**Next: Kıyafet Mağazası**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Kıyafet Mağazası ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Aile üyeleri | parents, father, stepfather, brother, sister, children, grandfather, grandmother, uncle, aunt, cousin, wife, son, daughter, nephew, niece, brother-in-law, mother-in-law | Dorm Room 1 |
+| Günlük rutinler | 24 rutin (Tur 1–4) | Dorm Room 2 |
+| Sıklık ifadeleri | always, usually, normally, often, sometimes, never, hardly ever, once, twice, three times, only, every day, every week, every month, every year | Dorm Room 3 |
+| Zaman edatları | at, in, on, to | Dorm Room 3 |
+| Kişisel eşyalar | dress, earring, glasses, jacket, ring, relaxed | Dorm Room 4 |
+
+Listedeki 67 öğenin hepsi eşleştirmede yer alır. Çoğu ayrıca bir boşluk doldurma, diyalog veya dinleme görevinde kullanılır.
+
+### Görsel İhtiyaçlar
+
+- Arka plan: James’in tek kişilik yurt odası (yatak, çalışma masası ve dizüstü bilgisayar, dolap, pencere). Dört seviyede aynı arka plan kullanılır.
+- Yeni NPC yoktur. Yalnızca Mert kullanılır (önlüksüz, günlük kıyafetiyle).
+- Dorm Room 4 için yatağın üzerinde bir gözlük dekoru yeterlidir. James’in eski ceketi için karakter varyantı çizilmeyecekse ceket yalnızca Durum metniyle anlatılır; görevler buna göre de çalışır.
+
+
+
+# 13.1.8 Kıyafet Mağazası
+
+### Bölüm Giriş Ekranı
+
+**Clothes Shop**
+
+James, Kanlıca gezisinden önce Mert’le birlikte kıyafet mağazasında. Kendine yeni bir ceket, ailesine de hediye seçmesine yardım et.
+
+### Genel Akış
+
+Ünite üç seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Shop 1 — What Do You Need? | jeans, shirt, T-shirt, trousers, sweater, skirt, shoes, dress, jacket, this, these | Neye ihtiyacı olduğunu görevliye söylemek |
+| Shop 2 — What Colour Is It? | 13 renk, What colour is…? | Ceketin, elbisenin ve küpelerin rengini seçmek |
+| Shop 3 — Can I Try It On? | small, medium, large, extra large, changing rooms, What size is it?, Can I try it on?, Just a moment., How much is it?, fifty pence, five pounds, five pounds fifty | Ceketi denemek ve doğru bedeni bulmak |
+
+### Arka Plan
+
+Üç seviye de aynı kıyafet mağazası arka planında geçer ve her seviye baştan sona bu tek arka planı kullanır: kıyafet askıları ve raflar, ayakkabı rafı, küçük bir aksesuar tezgâhı, arkada deneme kabinleri ve kasa. Bu ünitede tıklanacak nesne yoktur; mağazadaki eşyalar yalnızca dekordur.
+
+### NPC’ler
+
+#### Selin Aksoy
+
+- 26 yaşında.
+- Türk.
+- Beykoz’daki kıyafet mağazasında mağaza çalışanı (shop assistant). Yabancı müşterilerle İngilizce konuşur.
+
+**Kullanıldığı seviyeler:** Shop 1, 2, 3
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter. James’le birlikte alışverişe gelir (önlüksüz, günlük kıyafetiyle).
+
+**Kullanıldığı seviyeler:** Shop 1, 2, 3
+
+Bu ünitedeki tek yeni NPC Selin’dir.
+
+### James’in Alışveriş Listesi
+
+Yurt Odası 4’teki listeyle aynıdır: kendisi için yeni bir ceket, yeğeni Mia için bir elbise, annesi için küpe. Bu bilgiler görevlerde Durum metinleriyle verilir.
+
+## SHOP 1 — WHAT DO YOU NEED?
+
+### Hikâye
+
+Cumartesi öğleden sonra James ve Mert, Beykoz’daki kıyafet mağazasına gelir. Mağaza çalışanı Selin onları karşılar. James neye ihtiyacı olduğunu anlatır; Mert de kıyafetler hakkında yorum yapar.
+
+### Soru 1
+
+**Selin:** Hello! Can I help you?
+
+Durum: James yeni bir ceket arıyor.
+
+- Your usual?
+- **Yes. I need a new jacket. ✓**
+- I don’t know.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Selin:** Of course. Jackets are over there.
+
+**Mert:** Look, so many clothes! Let’s check the words.
+
+Kelime desteği: clothes = kıyafetler
+
+### Tur 1 — Kıyafetler (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| jeans | kot pantolon |
+| shirt | gömlek |
+| T-shirt | tişört |
+| trousers | pantolon |
+| sweater | kazak |
+| skirt | etek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 2
+
+Durum: Hava soğuk. James ceketin yanında kalın bir kazak da istiyor.
+
+**James:** It’s cold. I need a _____ too.
+
+- skirt
+- **sweater ✓**
+- T-shirt
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Selin:** Do you need trousers too?
+
+Durum: James’in pantolona ihtiyacı yok; yalnızca ceket ve kazak istiyor.
+
+- Yes, a skirt, please.
+- Can I have a coffee, please?
+- **No, thanks. Just a jacket and a sweater. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 2 — Kıyafetler (2)
+
+**Mert:** And some more words. This jacket, these shoes…
+
+| İngilizce | Türkçe |
+| --- | --- |
+| shoes | ayakkabılar |
+| dress | elbise |
+| jacket | ceket |
+| this | bu (tekil) |
+| these | bunlar (çoğul) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+Durum: James yeğeni Mia’ya bir elbise almak istiyor.
+
+**James:** And I need a _____ for my niece.
+
+- shirt
+- trousers
+- **dress ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+Durum: James tek bir ceketi gösteriyor.
+
+**James:** I like _____ jacket.
+
+- **this ✓**
+- these
+- it
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+Durum: Mert bir çift ayakkabıyı gösteriyor.
+
+**Mert:** And I like _____ shoes!
+
+- this
+- **these ✓**
+- it
+
+**Mekanik:** Boşluk doldurma
+
+### Shop 1 Sonu
+
+**Selin:** Take your time. I’m here if you need help.
+
+Kelime desteği: Take your time = Acele etme
+
+**James:** Thanks!
+
+Shop 1 tamamlanır. Shop 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## SHOP 2 — WHAT COLOUR IS IT?
+
+### Hikâye
+
+James ceketini, Mia için elbiseyi ve annesi için küpeleri seçer. Her biri için renge karar vermesi gerekir. Mert fikir verir, Selin de mağazada hangi renklerin olduğunu söyler.
+
+### Giriş Konuşması
+
+**Mert:** First, the jacket. But what colour?
+
+Kelime desteği: colour = renk
+
+### Tur 1 — Renkler (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| black | siyah |
+| white | beyaz |
+| grey | gri |
+| brown | kahverengi |
+| blue | mavi |
+| green | yeşil |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Selin:** We have this jacket in black, grey and blue.
+
+Durum: James mavi ceketi istiyor.
+
+- Can I have the green jacket, please?
+- **Can I have the blue jacket, please? ✓**
+- Can I have the white jacket, please?
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+Durum: James kazak için yeşili seçiyor.
+
+**James:** And this _____ sweater.
+
+- grey
+- white
+- **green ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 2 — Renkler (2)
+
+**Mert:** Now the dress for Mia. Kids love colours!
+
+Kelime desteği: kids = çocuklar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| red | kırmızı |
+| pink | pembe |
+| purple | mor |
+| orange | turuncu |
+| yellow | sarı |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 3
+
+Durum: Mia en çok moru sever.
+
+**James:** Mia loves _____.
+
+Kelime desteği: loves = çok sever
+
+- orange
+- **purple ✓**
+- yellow
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**Selin:** We have this dress in purple and in red.
+
+- Bu elbisenin pembesi ve kırmızısı var.
+- Bu elbisenin moru ve turuncusu var.
+- **Bu elbisenin moru ve kırmızısı var. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Mert üzerinde turuncu ve sarı çizgiler olan bir tişörtü gösterir.
+
+**Mert:** And this orange and yellow T-shirt for you, James?
+
+Durum: James tişörtü hiç beğenmiyor.
+
+- Sure!
+- **No! It’s ugly! ✓**
+- Yes, I’m relaxed.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** OK, OK!
+
+### Tur 3 — Altın ve gümüş
+
+James ve Mert aksesuar tezgâhına gelir. Tezgâhta küpeler vardır.
+
+**James:** And earrings for my mother.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| gold | altın rengi |
+| silver | gümüş rengi |
+| What colour is…? | … ne renk? |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Selin:** What colour is your mother’s ring?
+
+- Annenin yüzüğü nerede?
+- **Annenin yüzüğü ne renk? ✓**
+- Annenin yüzüğü ne kadar?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+Durum: James’in annesinin yüzüğü altın rengidir.
+
+**James:** It’s _____.
+
+- silver
+- grey
+- **gold ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+Selin tezgâhtaki bir çift altın rengi küpeyi gösterir.
+
+**Selin:** Then these gold earrings are good.
+
+Durum: James küpeleri beğeniyor.
+
+- I like this.
+- **Great! I like these. ✓**
+- No, they’re dirty.
+
+**Mekanik:** Diyalog cevabı seçme
+
+Küpeler çoğul olduğu için doğru cevap “these” ile kurulur; Shop 1’deki this / these ayrımı burada tekrar edilir.
+
+### Shop 2 Sonu
+
+**Mert:** Now try the jacket on!
+
+Kelime desteği: try on = (giyerek) denemek
+
+Shop 2 tamamlanır. Shop 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## SHOP 3 — CAN I TRY IT ON?
+
+### Hikâye
+
+James mavi ceketi denemek ister. Bedenini sorar, deneme kabinine gider ve ceketin küçük geldiğini fark eder. Selin ona daha büyük bir beden getirir. Ödeme sırasında Mert, Priya’nın İngiltere’deki paralardan söz ettiğini hatırlatır.
+
+### Giriş Konuşması
+
+**Selin:** Do you like the blue jacket?
+
+**James:** Yes! But I need the right size.
+
+Kelime desteği: size = beden
+
+### Tur 1 — Bedenler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| small | küçük (S) |
+| medium | orta (M) |
+| large | büyük (L) |
+| extra large | çok büyük (XL) |
+| changing rooms | deneme kabinleri |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Ceketin etiketinde beden yazmıyor. James bedenini öğrenmek istiyor.
+
+- Can I try it on?
+- How much is it?
+- **What size is it? ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+**Selin:** It’s a medium.
+
+- Büyük beden.
+- **Orta beden. ✓**
+- Küçük beden.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: James ceketi denemek istiyor.
+
+- **Can I try it on? ✓**
+- What size is it?
+- How much is it?
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 4
+
+**Selin:** Of course. The changing rooms are over there.
+
+- Tabii. Kasa şurada.
+- **Tabii. Deneme kabinleri şurada. ✓**
+- Tabii. Ayakkabılar şurada.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+James deneme kabininden çıkar. Ceket ona küçük gelmiştir.
+
+Durum: James bir beden büyüğünü istiyor.
+
+**James:** It’s small. Do you have a _____?
+
+- medium
+- small
+- **large ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Selin:** Just a moment.
+
+- Başka bir şey?
+- **Bir dakika. ✓**
+- Ne kadar?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+Selin büyük beden ceketi getirir. Ceket James’e olur.
+
+### Soru 7
+
+Durum: James fiyatı öğrenmek istiyor.
+
+- What size is it?
+- Can I try it on?
+- **How much is it? ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 8
+
+Selin kasadaki ekranı gösterir; fiyat ekranda rakamla yazar.
+
+**Selin:** It’s not expensive. It’s cheap today.
+
+- **Pahalı değil. Bugün ucuz. ✓**
+- Ucuz değil. Bugün pahalı.
+- Pahalı değil. Bugün yeni.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — İngiliz parası
+
+Kasada James ödemeyi yaparken Mert bir şey hatırlar.
+
+**Mert:** Priya says in England the prices are in pounds and pence.
+
+Kelime desteği: prices = fiyatlar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| fifty pence | elli peni |
+| five pounds | beş sterlin |
+| five pounds fifty | beş sterlin elli peni |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 9
+
+**Selin:** Here you are. Have a nice day!
+
+Durum: James alışverişini bitirdi ve mağazadan çıkıyor.
+
+- Just a moment.
+- **Thanks! Bye! ✓**
+- What colour is it?
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Bölüm Sonu
+
+**Mert:** A new jacket for Kanlıca!
+
+**James:** And gifts for my family!
+
+Ekranda:
+
+**CLOTHES SHOP COMPLETE**
+
+**Next: Kanlıca Meydanı**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Kanlıca Meydanı ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Kıyafetler | jacket, jeans, shirt, shoes, skirt, sweater, trousers, T-shirt, dress | Shop 1 |
+| Mağaza kelimeleri | this, these | Shop 1 |
+| Renkler | black, blue, brown, gold, green, grey, orange, pink, purple, red, silver, white, yellow | Shop 2 |
+| Alışveriş ifadeleri | What colour is…? | Shop 2 |
+| Bedenler ve mağaza kelimeleri | small, medium, large, extra large, changing rooms | Shop 3 |
+| Alışveriş ifadeleri | How much is it?, What size is it?, Can I try it on?, Just a moment. | Shop 3 |
+| Para | fifty pence, five pounds, five pounds fifty | Shop 3 |
+
+Listedeki 37 öğenin hepsi eşleştirmede veya bir görevde yer alır.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir.
+- **small** Lost Property’de sıfat olarak (küçük) öğretilmiştir. Bu ünitede beden anlamında (S) kullanılır; ayrı içerik kimliğiyle tutulur.
+- **this** ve **these**, English File kelime listesindeki gibi belirleç olarak öğretilir (“This bag is nice.”, “I want to buy these shoes.”).
+- **fifty pence, five pounds, five pounds fifty** yalnızca eşleştirmede öğretilir. Mağaza Beykoz’da olduğu için sorularda fiyat söylenmez. Ceketin fiyatı Shop 3 Soru 8’de kasa ekranında rakamla gösterilir; İngilizce sayı olarak okunmaz.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (clothes, Take your time, colour, kids, loves, try on, size, prices) yalnızca kelime desteğiyle verilir ve hiçbir görevde doğru cevap olarak sorulmaz.
+- Ünite, Yurt Odası 4’teki alışveriş planının devamıdır ve 9. üniteye (Kanlıca Meydanı) geçiş sağlar.
+
+### Görsel İhtiyaçlar
+
+- Arka plan: kıyafet mağazası içi (kıyafet askıları ve raflar, ayakkabı rafı, küçük bir aksesuar tezgâhı, arkada deneme kabinleri, kasa). Üç seviyede aynı arka plan kullanılır.
+- Yeni NPC: Selin (mağaza çalışanı). Mert günlük kıyafetiyle kullanılır.
+- Dekor: mavi ceket, turuncu-sarı çizgili tişört, mor ve kırmızı elbise, altın rengi küpeler. Bunlar tıklanmaz; karakterlerin elinde veya tezgâhta durur.
+- Kasa ekranı: Shop 3 Soru 8’de ceketin fiyatı ekranda rakamla görünür. Bu bir arayüz öğesidir; sahne yakınlaştırılmaz.
+- James’in mavi ceketi giydiği bir karakter varyantı istenirse kullanılabilir; çizilmeyecekse ceket yalnızca diyalogla anlatılır.
+
+
+
+# 13.1.9 Kanlıca Meydanı
+
+### Bölüm Giriş Ekranı
+
+**Kanlıca Square**
+
+James, Mert ve Amina’yla Kanlıca’ya gidiyor. Yolda, meydanda ve yağmurda ona yardım et.
+
+### Genel Akış
+
+Ünite dört seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Kanlıca 1 — On the Road | Let’s go., Be careful!, Don’t drive fast., Don’t worry., Turn right., Don’t turn left., Let’s not stop., Look for…, foggy | Sisli yolda Kanlıca’ya varmak |
+| Kanlıca 2 — What’s the Weather Like? | sunny, cloudy, windy, cool, warm, hot, cold, raining, snowing, spring, summer, autumn, winter | Havayı ve mevsimleri konuşmak |
+| Kanlıca 3 — Amina’s Article | swim, play, paint, draw, sing, dance, see, hear, take, use, talk, meet, buy, try, give | Amina’nın dergi yazısına yardım etmek |
+| Kanlıca 4 — Wait for Me! | wait for, send, call, tell, help, forget, run, leave, remember, look for, find | Yağmurda arabayı bulup dönmek |
+
+### Arka Planlar
+
+Her seviye baştan sona tek bir arka plan kullanır. Hava her seviyenin içinde sabittir; bu yüzden seviye içinde arka plan değişmez.
+
+- **Kanlıca 1:** Mert'in ailesinin arabasının içi, önden (ön cam tarafından) görünüm. İki ön koltuk ve arkada arka koltuk görünür; koltuklar boş çizilir, Mert ve Amina sprite'ları ön koltuklara yerleştirilir. Yan ve arka camlardan sisli bir Boğaz kıyısı yolu görünür.
+- **Kanlıca 2 ve 3:** Kanlıca meydanı. Boğaz kıyısı, iskele, çay bahçesi masaları; Boğaz’ın karşısında Avrupa yakası. Gökyüzü bulutlu, ağaçlar rüzgârda sallanır, sis yoktur.
+- **Kanlıca 4:** Aynı meydanın yağmurlu hâli. Çay bahçesinin tentesi görünür; karakterler tentenin altındadır.
+
+Bu ünitede tıklanacak nesne yoktur; sahnedeki her şey dekordur.
+
+### NPC’ler
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter. Ailesinin arabasıyla James’i ve Amina’yı Kanlıca’ya götürür (önlüksüz, günlük kıyafetiyle).
+
+**Kullanıldığı seviyeler:** Kanlıca 1, 2, 3, 4
+
+#### Amina El-Sayed
+
+- Önceki ünitelerde kullanılan karakter. Üniversite dergisinde gazetecidir (Kariyer Etkinliği); Kanlıca hakkında bir yazı hazırlar.
+
+**Kullanıldığı seviyeler:** Kanlıca 1, 2, 3, 4
+
+Bu ünitede yeni NPC yoktur. James’in annesi ve Mert’in kız kardeşi ekrana gelmez; yalnızca mesajları konuşmada aktarılır.
+
+## KANLICA 1 — ON THE ROAD
+
+### Hikâye
+
+Pazar sabahıdır. Mert, ailesinin arabasıyla James’i ve Amina’yı yurttan alır. Kanlıca’ya Boğaz kıyısındaki yoldan gideceklerdir. Hava sislidir. Amina ön koltukta telefonundaki haritadan yolu takip eder; James arkada oturur. Seviye baştan sona araba içi arka planında geçer.
+
+### Giriş Konuşması
+
+**Mert:** Good morning! Are you ready?
+
+**Amina:** Yes! But the weather is bad today.
+
+Kelime desteği: weather = hava (durumu), today = bugün
+
+**Mert:** First, some words for the road!
+
+Kelime desteği: road = yol
+
+### Tur 1 — Yolda (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| Let’s go. | Hadi gidelim. |
+| Be careful! | Dikkat et! |
+| Don’t drive fast. | Hızlı sürme. |
+| Don’t worry. | Merak etme. |
+| foggy | sisli |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Herkes arabaya bindi. James yola çıkmak istiyor.
+
+- Don’t worry.
+- **Let’s go. ✓**
+- Be careful!
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** OK!
+
+### Soru 2
+
+**Mert:** It’s foggy today.
+
+- Bugün hava güzel.
+- Bugün hava soğuk.
+- **Bugün hava sisli. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: Sis yüzünden yolu görmek zor ama Mert biraz hızlı gidiyor. James, Mert’in yavaşlamasını istiyor.
+
+- Let’s go.
+- **Don’t drive fast. ✓**
+- Don’t worry.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 4
+
+**Mert:** Don’t worry. I’m a good driver.
+
+Kelime desteği: driver = sürücü
+
+- **Merak etme. İyi bir sürücüyüm. ✓**
+- Dikkat et. İyi bir sürücüyüm.
+- Merak etme. Hızlı bir sürücüyüm.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Durum: Sisin içinde önlerindeki araç birden yavaşlıyor. James, Mert’i uyarmak istiyor.
+
+- Let’s go.
+- Don’t worry.
+- **Be careful! ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** Thanks, James!
+
+### Tur 2 — Yolda (2)
+
+**Amina:** I have the map on my phone.
+
+Kelime desteği: map = harita
+
+| İngilizce | Türkçe |
+| --- | --- |
+| Turn right. | Sağa dön. |
+| Don’t turn left. | Sola dönme. |
+| Let’s not stop. | Durmayalım. |
+| Look for… | …ara. |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Amina:** Turn right here.
+
+- Burada sola dön.
+- **Burada sağa dön. ✓**
+- Burada dur.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+Durum: Bir sonraki kavşakta Mert sola dönmek üzere. Haritaya göre bu yol yanlış.
+
+**Amina:** Don’t turn _____ here!
+
+- right
+- fast
+- **left ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+**Mert:** Let’s stop for a coffee.
+
+Kelime desteği: stop = durmak
+
+Durum: Kanlıca’ya az kaldı. James yolda mola vermek istemiyor.
+
+- Turn right.
+- **Let’s not stop. ✓**
+- Don’t drive fast.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Amina:** We can have a coffee in Kanlıca.
+
+**Mert:** OK, OK!
+
+### Soru 9
+
+**Mert:** We’re in Kanlıca! Now I need a car park.
+
+Kelime desteği: car park = otopark
+
+Durum: Amina, Mert’e sağ taraftaki otoparkı aramasını söylüyor.
+
+**Amina:** _____ a car park on the right.
+
+- Turn right
+- **Look for ✓**
+- Don’t worry
+
+**Mekanik:** Boşluk doldurma
+
+### Kanlıca 1 Sonu
+
+Mert sağdaki otoparka park eder.
+
+**Amina:** Let’s go to the square!
+
+Kelime desteği: square = meydan
+
+Kanlıca 1 tamamlanır. Kanlıca 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## KANLICA 2 — WHAT’S THE WEATHER LIKE?
+
+### Hikâye
+
+Üçü Kanlıca meydanına gelir ve çay bahçesinde bir masaya oturur. Sis dağılmıştır ama hava bulutlu, serin ve rüzgârlıdır. James, İstanbul’un havasını merak eder; üçü havayı ve mevsimleri konuşur. Seviye baştan sona meydan arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** Good! It isn’t foggy now.
+
+**James:** What’s the weather like in Istanbul?
+
+Kelime desteği: What’s the weather like? = Hava nasıl?
+
+**Mert:** It’s different every day! Let’s check some weather words.
+
+### Tur 1 — Bugünün havası
+
+| İngilizce | Türkçe |
+| --- | --- |
+| sunny | güneşli |
+| cloudy | bulutlu |
+| windy | rüzgârlı |
+| cool | serin |
+| warm | ılık |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Sis dağıldı. Gökyüzü bulutlu, güneş görünmüyor. Hava serin.
+
+**Amina:** It isn’t sunny today. It’s _____.
+
+- foggy
+- **cloudy ✓**
+- warm
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 2
+
+**Mert:** And it’s windy and cool.
+
+- **Ve hava rüzgârlı ve serin. ✓**
+- Ve hava güneşli ve serin.
+- Ve hava rüzgârlı ve ılık.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: Hava serin. James dün yeni bir ceket aldığı için memnun.
+
+**James:** It’s _____ today. Good, I have my new jacket!
+
+- hot
+- **cool ✓**
+- snowing
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+James telefonundan yarının havasına bakar.
+
+**James:** Tomorrow it’s sunny!
+
+Kelime desteği: tomorrow = yarın
+
+- Yarın hava bulutlu!
+- Yarın hava sisli!
+- **Yarın hava güneşli! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Mevsimler
+
+**Mert:** Istanbul is different in every season.
+
+Kelime desteği: season = mevsim
+
+| İngilizce | Türkçe |
+| --- | --- |
+| spring | ilkbahar |
+| summer | yaz |
+| autumn | sonbahar |
+| winter | kış |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**Mert:** James, a question for you! What season is it now?
+
+Durum: Şu an sonbahar.
+
+- It’s winter.
+- **It’s autumn. ✓**
+- It’s summer.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** Right!
+
+### Tur 3 — Sıcak, soğuk, yağmur, kar
+
+**Amina:** And summer in Istanbul?
+
+| İngilizce | Türkçe |
+| --- | --- |
+| hot | sıcak |
+| cold | soğuk |
+| raining | yağmur yağıyor |
+| snowing | kar yağıyor |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Mert:** In summer it’s very hot here.
+
+- Kışın burada hava çok sıcak.
+- **Yazın burada hava çok sıcak. ✓**
+- Yazın burada hava çok soğuk.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+Durum: Boston’da kışlar çok soğuk geçer.
+
+**James:** In Boston, winter is very _____.
+
+- hot
+- warm
+- **cold ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+James’in telefonuna annesinden bir mesaj gelir.
+
+**James:** Look! A message from my mother. It’s snowing in Boston!
+
+Kelime desteği: message = mesaj, mother = anne
+
+- **Bak! Annemden bir mesaj var. Boston’da kar yağıyor! ✓**
+- Bak! Annemden bir mesaj var. Boston’da yağmur yağıyor!
+- Bak! Annemden bir mesaj var. Boston’da hava güneşli!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 9
+
+Durum: İstanbul’da ilkbaharda hava ılıktır.
+
+**Mert:** And in spring it’s _____ here.
+
+- **warm ✓**
+- cold
+- snowing
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 10
+
+Mert’in telefonuna kız kardeşinden bir mesaj gelir.
+
+Durum: Mert’in kız kardeşi, Beykoz’daki evlerinin orada şu an yağmur yağdığını yazıyor.
+
+**Mert:** My sister says it’s _____ at home.
+
+- snowing
+- **raining ✓**
+- sunny
+
+**Mekanik:** Boşluk doldurma
+
+### Kanlıca 2 Sonu
+
+**Amina:** Oh no! Let’s go now. I need photos for the magazine!
+
+**James:** OK!
+
+Kanlıca 2 tamamlanır. Kanlıca 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## KANLICA 3 — AMINA’S ARTICLE
+
+### Hikâye
+
+Amina üniversite dergisi için Kanlıca hakkında bir yazı hazırlar. Meydanda Mert’e burada insanların ne yaptığını sorar ve fotoğraf çeker. Sonra üçü Kanlıca’nın ünlü yoğurdunu dener. Seviye baştan sona Kanlıca 2 ile aynı meydan arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** My next article for the magazine is about Kanlıca.
+
+Kelime desteği: article = makale / yazı
+
+**Amina:** Mert, what do people do here?
+
+Kelime desteği: people = insanlar
+
+**Mert:** Here are some words!
+
+### Tur 1 — Kanlıca’da insanlar ne yapar?
+
+| İngilizce | Türkçe |
+| --- | --- |
+| swim | yüzmek |
+| play | oynamak / çalmak |
+| paint | boyayla resim yapmak |
+| draw | çizmek |
+| sing | şarkı söylemek |
+| dance | dans etmek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** In summer people swim in the Bosphorus.
+
+Kelime desteği: Bosphorus = Boğaz
+
+- Kışın insanlar Boğaz’da yüzer.
+- **Yazın insanlar Boğaz’da yüzer. ✓**
+- Yazın insanlar Boğaz’da dans eder.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Ressamlar burada Boğaz’ın resmini boyayla yapar.
+
+**Mert:** Artists _____ the Bosphorus here.
+
+- dance
+- swim
+- **paint ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+Durum: James boya kullanmaz; defterine kalemle resim çizer.
+
+**James:** I _____ pictures with a pencil.
+
+- **draw ✓**
+- sing
+- swim
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**Mert:** On summer evenings there’s music here. People sing and dance.
+
+Kelime desteği: music = müzik
+
+- **Yaz akşamları burada müzik olur. İnsanlar şarkı söyler ve dans eder. ✓**
+- Yaz akşamları burada müzik olur. İnsanlar şarkı söyler ve yüzer.
+- Kış akşamları burada müzik olur. İnsanlar şarkı söyler ve dans eder.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Amina’nın işi
+
+**Amina:** And now, words for my work.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| see | görmek |
+| hear | duymak |
+| take | almak / (fotoğraf) çekmek |
+| use | kullanmak |
+| talk | konuşmak |
+| meet | tanışmak / buluşmak |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**Amina:** I _____ a lot of photos for the magazine.
+
+- meet
+- **take ✓**
+- hear
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Amina:** I use my phone for photos.
+
+- **Fotoğraflar için telefonumu kullanırım. ✓**
+- Fotoğraflar için telefonumu ararım.
+- Fotoğraflar için kameramı kullanırım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+Durum: Uzaktan bir vapur düdüğü duyulur.
+
+**Mert:** Listen! Can you _____ the ferry?
+
+Kelime desteği: ferry = vapur
+
+- draw
+- **hear ✓**
+- swim
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+Durum: Kanlıca, İstanbul’un Asya yakasındadır. Boğaz’ın karşısında Avrupa yakası görünür.
+
+**James:** I can _____ Europe from here!
+
+- hear
+- use
+- **see ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Amina:** I want to talk to people about Kanlıca.
+
+- Kanlıca hakkında insanlarla tanışmak istiyorum.
+- **Kanlıca hakkında insanlarla konuşmak istiyorum. ✓**
+- Kanlıca hakkında fotoğraf çekmek istiyorum.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Mert:** Then talk to me! I live in Beykoz.
+
+### Tur 3 — Kanlıca yoğurdu
+
+**Mert:** Kanlıca is famous for its yoghurt!
+
+Kelime desteği: famous = ünlü, yoghurt = yoğurt
+
+| İngilizce | Türkçe |
+| --- | --- |
+| buy | satın almak |
+| try | denemek |
+| give | vermek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 10
+
+Durum: James, Kanlıca yoğurdunu hiç tatmadı.
+
+**Mert:** You need to _____ it, James!
+
+- give
+- **try ✓**
+- hear
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 11
+
+Durum: James herkes için birer yoğurt satın almak istiyor.
+
+**James:** OK! Let’s _____ three yoghurts.
+
+- **buy ✓**
+- give
+- hear
+
+**Mekanik:** Boşluk doldurma
+
+James üç yoğurt alır.
+
+### Soru 12
+
+Durum: Kaşıklar James’te. Mert de bir kaşık istiyor.
+
+**Mert:** James, _____ me a spoon, please.
+
+Kelime desteği: spoon = kaşık
+
+- buy
+- try
+- **give ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 13
+
+**Mert:** Do you like it?
+
+Durum: James yoğurdu çok beğendi.
+
+- No, it’s awful.
+- **Yes! It’s fantastic! ✓**
+- Yes, it’s dirty.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Kanlıca 3 Sonu
+
+**Amina:** Great photos, great yoghurt!
+
+**Mert:** But rain is coming…
+
+Kelime desteği: rain = yağmur
+
+Kanlıca 3 tamamlanır. Kanlıca 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## KANLICA 4 — WAIT FOR ME!
+
+### Hikâye
+
+Mert’in kız kardeşinin haber verdiği yağmur Kanlıca’ya da gelmiştir. Üçü meydandaki çay bahçesinin tentesinin altında yağmurun dinmesini bekler. Beklerken Amina fotoğraflarını dergiye göndermek ister, James de annesini aramayı düşünür. Yağmur dinmeyince arabaya koşmaya karar verirler; ama Mert arabayı nereye park ettiğini hatırlayamaz. Seviye baştan sona meydanın yağmurlu arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** Oh no, it’s raining!
+
+**Mert:** We can wait here. First, some words!
+
+### Tur 1 — Yağmurda beklerken
+
+| İngilizce | Türkçe |
+| --- | --- |
+| wait for | beklemek |
+| send | göndermek |
+| call | (telefonla) aramak |
+| tell | söylemek / anlatmak |
+| help | yardım etmek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Yağmur çok kuvvetli. Üçü tentenin altında güneşin çıkmasını bekliyor.
+
+**Mert:** Let’s _____ the sun.
+
+Kelime desteği: sun = güneş
+
+- send
+- **wait for ✓**
+- tell
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 2
+
+**Amina:** I want to send my photos to the magazine today.
+
+- Fotoğraflarımı bugün James’e göndermek istiyorum.
+- Fotoğraflarımı bugün dergide görmek istiyorum.
+- **Fotoğraflarımı bugün dergiye göndermek istiyorum. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: James, Boston’daki annesini bu akşam telefonla aramak istiyor.
+
+**James:** I want to _____ my mother tonight.
+
+Kelime desteği: tonight = bu akşam
+
+- **call ✓**
+- send
+- find
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**Amina:** Tell your mother about Kanlıca!
+
+- Annene Kanlıca’nın fotoğrafını gönder!
+- **Annene Kanlıca’yı anlat! ✓**
+- Anneni Kanlıca’dan ara!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Durum: Amina, makalesi için Mert’ten bilgi almak istiyor.
+
+**Amina:** Mert, you live here. Can you _____ me with my article?
+
+- tell
+- call
+- **help ✓**
+
+**Mekanik:** Boşluk doldurma
+
+**Mert:** Sure!
+
+### Tur 2 — Arabaya dönüş
+
+Yağmur dinmez.
+
+**Amina:** And we don’t have umbrellas!
+
+| İngilizce | Türkçe |
+| --- | --- |
+| forget | unutmak |
+| remember | hatırlamak |
+| run | koşmak |
+| leave | bırakmak / ayrılmak |
+| look for | aramak (bulmaya çalışmak) |
+| find | bulmak |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+Durum: Üçünün de yanında şemsiye yok.
+
+**Amina:** Next time, let’s not _____ our umbrellas!
+
+Kelime desteği: next time = bir dahaki sefere
+
+- remember
+- **forget ✓**
+- find
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 7
+
+Durum: Yağmur dinmiyor. Mert arabaya koşarak gitmek istiyor.
+
+**Mert:** Let’s _____ to the car!
+
+Kelime desteği: car = araba
+
+- swim
+- sing
+- **run ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+Amina kalkar ama çantası sandalyenin üzerinde kalır.
+
+**Mert:** Amina, don’t leave your bag!
+
+- **Amina, çantanı bırakma! ✓**
+- Amina, şemsiyeni bırakma!
+- Amina, çantanı açma!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Amina:** Thanks!
+
+### Soru 9
+
+Mert birden durur.
+
+**Mert:** Wait! Where’s the car? I don’t remember!
+
+- Dur! Araba nerede? Bilmiyorum!
+- **Dur! Araba nerede? Hatırlamıyorum! ✓**
+- Dur! Araba nerede? Göremiyorum!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 10
+
+Durum: James, arabayı birlikte aramayı öneriyor.
+
+- Don’t worry. Let’s wait for it.
+- Don’t worry. Let’s leave it.
+- **Don’t worry. Let’s look for it. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 11
+
+Durum: Yağmurda arabayı bulmak zor.
+
+**Amina:** It’s difficult to _____ a car in the rain!
+
+- forget
+- **find ✓**
+- leave
+
+**Mekanik:** Boşluk doldurma
+
+**James:** Look! It’s on the right!
+
+**Mert:** Yes! Thanks, James!
+
+Üçü koşarak arabaya gider.
+
+### Bölüm Sonu
+
+**James:** Kanlıca is great. Thanks, Mert!
+
+**Mert:** You’re welcome!
+
+Ekranda:
+
+**KANLICA SQUARE COMPLETE**
+
+**Next: Polonezköy Amfi Tiyatrosu**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Polonezköy Amfi Tiyatrosu ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Kısa komutlar | Let’s go., Be careful!, Don’t drive fast., Don’t worry., Turn right., Don’t turn left., Let’s not stop., Look for… | Kanlıca 1 |
+| Hava durumu | foggy | Kanlıca 1 |
+| Hava durumu | sunny, cloudy, windy, cool, warm, hot, cold, raining, snowing | Kanlıca 2 |
+| Mevsimler | spring, summer, autumn, winter | Kanlıca 2 |
+| Fiiller | swim, play, paint, draw, sing, dance, see, hear, take, use, talk, meet, buy, try, give | Kanlıca 3 |
+| Fiiller | wait for, send, call, tell, help, forget, remember, run, leave, look for, find | Kanlıca 4 |
+
+Listedeki 48 öğenin hepsi eşleştirmede yer alır. play ve meet dışındaki tüm öğeler ayrıca bir boşluk doldurma, diyalog veya dinleme görevinde kullanılır.
+
+### Uygulama Notları
+
+- Hava her seviyenin içinde sabittir (Kanlıca 1 sisli, Kanlıca 2–3 bulutlu ve rüzgârlı, Kanlıca 4 yağmurlu). Bu sayede her seviye tek arka planla oynanır. Başka yerlerin ve günlerin havası (Boston’da kar, yarın güneşli, Mert’in evinde yağmur) konuşmayla aktarılır.
+- Kısa komutlar English File’daki gibi araba yolculuğu bağlamında öğretilir (“Don’t drive fast!”, “Don’t worry. I’m a good driver.”, “Let’s not stop.”, “Look for a car park.”).
+- **Look for…** (kısa komut, Kanlıca 1) ve **look for** (fiil, Kanlıca 4) listede ayrı öğelerdir; ayrı içerik kimliğiyle tutulur.
+- **call** ve **look for** Türkçede “aramak” ile karşılanır. Kartlarda “(telefonla) aramak” ve “aramak (bulmaya çalışmak)” olarak ayrılır; aynı soruda birbirine çeldirici yapılmaz.
+- **paint** ve **draw** sorularda Durum metniyle ayrılır (boyayla / kalemle); aynı soruda ikisi birlikte seçenek olmaz.
+- **talk** Kafe’de öğretilen **speak** ile, **tell** de **say** ile aynı soruda çeldirici yapılmaz.
+- **play** ve **take** Kampüs Kafe’de öğretilmiştir; aynı içerik kimliğiyle tekrar edilir. take burada “fotoğraf çekmek” kullanımıyla pekiştirilir.
+- **hot** ve **cold** Lost Property’de sıfat olarak öğretilmiştir; burada hava anlamında, aynı içerik kimliğiyle tekrar edilir.
+- **call** ve **see** Yurt Odası 3’te kelime desteğiyle geçmişti; bu ünitede öğretilir.
+- **raining** ve **snowing** listede -ing biçimindedir; yalnızca şu an olan hava için kullanılır (“It’s snowing in Boston!”, “It’s raining at home.”).
+- Hikâye sonbaharda geçer. Ünite, Yurt Odası 4’teki pazar günü Kanlıca planının devamıdır.
+- Mert’in ailesinin arabasıyla gelmesi bu ünitede eklenen bir bilgidir; önceki ünitelerdeki bilgilerle çelişmez.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (weather, today, road, driver, map, stop, car park, square, What’s the weather like?, tomorrow, season, message, mother, article, people, Bosphorus, music, ferry, famous, yoghurt, spoon, rain, sun, tonight, next time, car) yalnızca kelime desteğiyle verilir ve hiçbir görevde doğru cevap olarak sorulmaz.
+
+### Görsel İhtiyaçlar
+
+- Arka plan 1 (Kanlıca 1): araba içi, önden görünüm; boş ön koltuklar (Mert ve Amina sprite'ları yerleştirilecek), arka koltuk, sprite'ı kapatmayacak şekilde alt kenarda direksiyon; yan ve arka camlardan sisli sahil yolu.
+- Arka plan 2 (Kanlıca 2 ve 3): Kanlıca meydanı; Boğaz kıyısı, iskele, çay bahçesi masaları, karşıda Avrupa yakası; bulutlu gökyüzü, rüzgârda sallanan ağaçlar.
+- Arka plan 3 (Kanlıca 4): arka plan 2’nin yağmurlu hâli; çay bahçesinin tentesi ve altında karakterler.
+- Yeni NPC yoktur. Mert ve Amina kullanılır. Arka planda konuşan veya görevde kullanılan başka karakter yoktur.
+- Ses: Kanlıca 3 Soru 7 için uzaktan vapur düdüğü sesi.
+- Mesajlar (James’in annesi, Mert’in kız kardeşi) konuşma satırıyla aktarılır; ayrı telefon ekranı çizilmez.
+
+
+
+## 13.1.10 Polonezköy Amfi Tiyatrosu
+
+### Bölüm Giriş Ekranı
+
+**Polonezköy Amphitheatre**
+
+Amina, James’e bir sürpriz hazırladı: Polonezköy’de bir konser. Konserde müzik aletlerini ve müzisyenleri tanımasına, sonra da neleri sevdiğini anlatmasına yardım et.
+
+### Genel Akış
+
+Ünite dört seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Polonezköy 1 — Where Are We Going? | Where are we going?, Wow!, Have a great time., musician, singer | Amina’nın sürprizini öğrenmek |
+| Polonezköy 2 — Do You Want to Go In? | Do you want to go in?, Follow me., piano, keyboard, acoustic guitar, bass guitar, drums, violin, trumpet, saxophone, accordion | Sahnedeki müzik aletlerini tanımak |
+| Polonezköy 3 — Who Plays the Drums? | pianist, keyboard player, acoustic guitarist, bass guitarist, drummer, violinist, trumpeter, saxophonist, accordionist | Gruptaki müzisyenleri tanımak |
+| Polonezköy 4 — My Favourite Instrument | love, like, don’t mind, hate, favourite, least favourite, good mood, miserable, hard, quite hot, really nice, Where do you want to go?, Say hi to… | Konserden sonra neleri sevdiğini anlatmak |
+
+### Arka Planlar
+
+Her seviye baştan sona tek bir arka plan kullanır.
+
+- **Polonezköy 1:** Yurt resepsiyonu. Yurt Resepsiyonu ünitesinde kullanılan arka plan aynen kullanılır; yeni çizim gerekmez.
+- **Polonezköy 2, 3 ve 4:** Polonezköy’deki açık hava amfi tiyatrosu, üst basamaklardan görünüm. Taş basamaklı oturma yerleri aşağıdaki sahneye iner; sahnede müzik aletleri kuruludur ama müzisyen yoktur. Çevrede sonbahar renginde ağaçlar vardır; hava güneşlidir. Konser Polonezköy 3 ile Polonezköy 4 arasında, ekran dışında geçer.
+
+Bu ünitede tıklanacak nesne yoktur; sahnedeki her şey dekordur.
+
+### NPC’ler
+
+#### Amina El-Sayed
+
+- Önceki ünitelerde kullanılan karakter. Üniversite dergisinin gazetecisi olarak konser biletlerini dergiden alır ve konser hakkında yazı hazırlar.
+
+**Kullanıldığı seviyeler:** Polonezköy 1, 2, 3, 4
+
+#### Deniz Yılmaz
+
+- Önceki ünitelerde kullanılan karakter (yurt resepsiyonisti).
+
+**Kullanıldığı seviyeler:** Polonezköy 1
+
+Bu ünitede yeni NPC yoktur. Mert bu ünitede yer almaz; o gün kafede çalışmaktadır. Gruptaki müzisyenler ekrana gelmez; yalnızca konuşmalarda anlatılır.
+
+## POLONEZKÖY 1 — WHERE ARE WE GOING?
+
+### Hikâye
+
+Bir hafta sonu öğleden sonra Amina ve James yurt resepsiyonunda buluşur. Amina’nın dergiden aldığı iki konser bileti vardır ve bunu James’e sürpriz olarak söyler. Resepsiyonda Deniz vardır. Seviye baştan sona yurt resepsiyonu arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** Hi, James! Are you ready?
+
+**James:** Yes!
+
+**Amina:** First, some words for today.
+
+### Tur 1 — Sürpriz
+
+| İngilizce | Türkçe |
+| --- | --- |
+| Where are we going? | Nereye gidiyoruz? |
+| Wow! | Vay canına! |
+| Have a great time. | İyi eğlenceler. |
+| musician | müzisyen |
+| singer | şarkıcı |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: James nereye gittiklerini bilmiyor ve merak ediyor.
+
+- Have a great time.
+- **Where are we going? ✓**
+- Wow!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+**Amina:** Two tickets for a concert in Polonezköy!
+
+Kelime desteği: concert = konser
+
+- Polonezköy’de bir konser için üç bilet!
+- Polonezköy’de bir maç için iki bilet!
+- **Polonezköy’de bir konser için iki bilet! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: James çok şaşırdı ve sevindi.
+
+- **Wow! ✓**
+- Where are we going?
+- Have a great time.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Amina:** The tickets are from the magazine.
+
+### Soru 4
+
+**Amina:** The singer and the musicians are from Poland.
+
+- Şarkıcı ve dansçılar Polonya’dan.
+- **Şarkıcı ve müzisyenler Polonya’dan. ✓**
+- Şarkıcı ve müzisyenler Macaristan’dan.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Deniz:** Polonezköy is an old Polish village!
+
+Kelime desteği: village = köy
+
+### Soru 5
+
+Durum: Gruptaki şarkıları bir şarkıcı söylüyor.
+
+**Amina:** The _____ sings in Polish and in English.
+
+- dancer
+- pilot
+- **singer ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Deniz:** Have a great time!
+
+- İyi şanslar!
+- **İyi eğlenceler! ✓**
+- İyi akşamlar!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Thanks, Deniz!
+
+### Polonezköy 1 Sonu
+
+Polonezköy 1 tamamlanır. Polonezköy 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## POLONEZKÖY 2 — DO YOU WANT TO GO IN?
+
+### Hikâye
+
+Amina ve James, Polonezköy’deki açık hava amfi tiyatrosuna varır. Konser birazdan başlayacaktır. Sahnede müzik aletleri kuruludur ama müzisyenler henüz gelmemiştir. Amina, dergi yazısı için gruptaki müzik aletlerini not alır. Seviye baştan sona amfi tiyatro arka planında geçer.
+
+### Soru 1
+
+**Amina:** Do you want to go in?
+
+- Eve gitmek ister misin?
+- Bir kahve ister misin?
+- **İçeri girmek ister misin? ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Yes! Let’s go!
+
+### Soru 2
+
+**Amina:** Follow me.
+
+- **Beni takip et. ✓**
+- Beni bekle.
+- Beni ara.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+İkisi yerlerine oturur.
+
+**Amina:** Now, the instruments for my article.
+
+Kelime desteği: instruments = müzik aletleri
+
+### Tur 1 — Müzik aletleri (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| piano | piyano |
+| keyboard | klavye (elektronik org) |
+| acoustic guitar | akustik gitar |
+| bass guitar | bas gitar |
+| drums | davul |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 3
+
+**Amina:** The band has a piano and a keyboard.
+
+Kelime desteği: band = grup
+
+- Grupta bir piyano ve bir davul var.
+- **Grupta bir piyano ve bir klavye var. ✓**
+- Grupta bir gitar ve bir klavye var.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+Durum: James, Boston’da akustik gitar çalar.
+
+**James:** I play the _____.
+
+- drums
+- **acoustic guitar ✓**
+- piano
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**Amina:** And there’s a bass guitar too.
+
+- Bir de akustik gitar var.
+- Bir de davul var.
+- **Bir de bas gitar var. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Müzik aletleri (2)
+
+**Amina:** And there are more!
+
+| İngilizce | Türkçe |
+| --- | --- |
+| violin | keman |
+| trumpet | trompet |
+| saxophone | saksafon |
+| accordion | akordeon |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Amina:** There’s a violin and a trumpet too.
+
+- **Bir de keman ve trompet var. ✓**
+- Bir de keman ve saksafon var.
+- Bir de akordeon ve trompet var.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+**Amina:** The accordion is very popular in Poland.
+
+Kelime desteği: popular = sevilen / popüler
+
+- Keman Polonya’da çok sevilir.
+- Akordeon Macaristan’da çok sevilir.
+- **Akordeon Polonya’da çok sevilir. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Polonezköy 2 Sonu
+
+**Amina:** The concert starts soon!
+
+Kelime desteği: soon = birazdan
+
+Polonezköy 2 tamamlanır. Polonezköy 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## POLONEZKÖY 3 — WHO PLAYS THE DRUMS?
+
+### Hikâye
+
+Konser başlamadan önce Amina, dergi yazısı için konser programından grubun müzisyenlerini okur; James de ona yardım eder. Seviye baştan sona Polonezköy 2 ile aynı amfi tiyatro arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** Here’s the programme. Now, the musicians!
+
+Kelime desteği: programme = program
+
+### Tur 1 — Müzisyenler (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| pianist | piyanist |
+| keyboard player | klavyeci |
+| acoustic guitarist | akustik gitarist |
+| bass guitarist | bas gitarist |
+| drummer | davulcu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** A _____ plays the piano.
+
+- drummer
+- **pianist ✓**
+- bass guitarist
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 2
+
+**Amina:** And a _____ plays the drums.
+
+- **drummer ✓**
+- pianist
+- keyboard player
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Amina:** The bass guitarist is the singer too.
+
+- Akustik gitarist aynı zamanda şarkıcı.
+- **Bas gitarist aynı zamanda şarkıcı. ✓**
+- Bas gitarist aynı zamanda davulcu.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+**Amina:** Who plays the keyboard?
+
+Durum: Programda klavyeyi Tomasz’ın çaldığı yazıyor.
+
+- Tomasz is the drummer.
+- Tomasz is the pianist.
+- **Tomasz is the keyboard player. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 2 — Müzisyenler (2)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| violinist | kemancı |
+| trumpeter | trompetçi |
+| saxophonist | saksafoncu |
+| accordionist | akordeoncu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**Amina:** A _____ plays the violin.
+
+- trumpeter
+- **violinist ✓**
+- saxophonist
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Amina:** The trumpeter and the saxophonist are brothers.
+
+- **Trompetçi ve saksafoncu kardeş. ✓**
+- Trompetçi ve kemancı kardeş.
+- Akordeoncu ve saksafoncu kardeş.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+Durum: Programa göre grubun akordeoncusu 70 yaşında.
+
+**James:** The _____ is seventy!
+
+- violinist
+- pianist
+- **accordionist ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Polonezköy 3 Sonu
+
+**Amina:** Shh! The concert is starting!
+
+Kelime desteği: is starting = başlıyor
+
+**James:** Wow!
+
+Polonezköy 3 tamamlanır. Polonezköy 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## POLONEZKÖY 4 — MY FAVOURITE INSTRUMENT
+
+### Hikâye
+
+Konser biter. Amina ve James çok keyiflidir. Yerlerinden kalkmadan konseri, en sevdikleri müzik aletlerini ve mevsimleri konuşurlar. Sonra nereye gideceklerine karar verirler. Seviye baştan sona Polonezköy 2 ve 3 ile aynı amfi tiyatro arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** What a concert! Let’s talk about it. First, some words.
+
+### Tur 1 — Sevdiklerim
+
+| İngilizce | Türkçe |
+| --- | --- |
+| love | çok sevmek |
+| like | sevmek / hoşlanmak |
+| don’t mind | fark etmez / sorun değil |
+| hate | nefret etmek |
+| favourite | en sevilen / favori |
+| least favourite | en az sevilen |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** Do you like the band?
+
+Durum: James grubu çok sevdi.
+
+- I don’t mind.
+- **Yes! I love this band! ✓**
+- No, I hate it.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+Durum: Amina, James’e en sevdiği müzik aletini soruyor.
+
+**Amina:** What’s your _____ instrument?
+
+- least favourite
+- **favourite ✓**
+- hate
+
+**Mekanik:** Boşluk doldurma
+
+**James:** The saxophone!
+
+### Tur 2 — Ruh hâli ve yorumlar
+
+**Amina:** And some more words.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| good mood | keyifli olmak / iyi ruh hâli |
+| miserable | iç karartıcı / berbat |
+| hard | zor |
+| quite hot | oldukça sıcak |
+| really nice | gerçekten güzel |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 3
+
+**Amina:** Everyone is in a good mood today!
+
+Kelime desteği: everyone = herkes
+
+- Bugün herkes çok yorgun!
+- **Bugün herkes çok keyifli! ✓**
+- Bugün herkes çok mutsuz!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+Durum: Amina sıcak havayı sever; Mısır’da yazlar çok sıcaktır.
+
+**Amina:** I love summer because it’s _____.
+
+Kelime desteği: because = çünkü
+
+- miserable
+- hard
+- **quite hot ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**Amina:** My _____ season is winter. I hate cold weather!
+
+- **least favourite ✓**
+- favourite
+- good mood
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Amina:** And you, James? Do you like winter?
+
+Durum: Kış James için sorun değil; Boston’da da kışlar soğuktur.
+
+- I hate it!
+- **I don’t mind it. ✓**
+- I love it! It’s my favourite!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 7
+
+**Amina:** Autumn is miserable because it’s cold.
+
+- Sonbahar güzel çünkü soğuk.
+- Kış iç karartıcı çünkü soğuk.
+- **Sonbahar iç karartıcı çünkü soğuk. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+Durum: Bugün hava güneşli ve güzel.
+
+**James:** But today is _____!
+
+- miserable
+- **really nice ✓**
+- hard
+
+**Mekanik:** Boşluk doldurma
+
+**Amina:** You’re right!
+
+### Soru 9
+
+**Amina:** Where do you want to go now?
+
+- Şimdi nereye gidiyoruz?
+- **Şimdi nereye gitmek istersin? ✓**
+- Şimdi içeri girmek ister misin?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 10
+
+Durum: James bir yere oturup kahve içmek istiyor.
+
+- Follow me.
+- Have a great time.
+- **Can we go for a coffee? ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Amina:** Sure!
+
+**James:** And tonight I want to call my mother. She loves music.
+
+Kelime desteği: music = müzik
+
+### Soru 11
+
+**Amina:** Say hi to your mother!
+
+- Annene Polonezköy’ü anlat!
+- Anneni ara!
+- **Annene selam söyle! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Bölüm Sonu
+
+**James:** OK! Thanks for the tickets, Amina!
+
+**Amina:** You’re welcome!
+
+Ekranda:
+
+**POLONEZKÖY AMPHITHEATRE COMPLETE**
+
+**Next: Beykoz Üniversitesi Etkinlik Ofisi**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Beykoz Üniversitesi Etkinlik Ofisi ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Sosyal ifadeler | Where are we going?, Wow!, Have a great time. | Polonezköy 1 |
+| Müzisyenler | musician, singer | Polonezköy 1 |
+| Sosyal ifadeler | Do you want to go in?, Follow me. | Polonezköy 2 |
+| Müzik aletleri | piano, keyboard, acoustic guitar, bass guitar, drums, violin, trumpet, saxophone, accordion | Polonezköy 2 |
+| Müzisyenler | pianist, keyboard player, acoustic guitarist, bass guitarist, drummer, violinist, trumpeter, saxophonist, accordionist | Polonezköy 3 |
+| Tercih ifadeleri | love, like, don’t mind, hate, favourite, least favourite, good mood, miserable, hard, quite hot, really nice | Polonezköy 4 |
+| Sosyal ifadeler | Where do you want to go?, Say hi to… | Polonezköy 4 |
+
+Listedeki 38 öğenin 34’ü eşleştirmede yer alır. Do you want to go in?, Follow me., Where do you want to go? ve Say hi to… başka karakterlerin James’e söylediği ifadeler olduğu için, Kampüs Kafe’deki garson ifadeleri gibi dinleme görevleriyle öğretilir.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir; hiçbir soru bir karakterin veya sahnedeki bir nesnenin görünüşüne dayanmaz.
+- **musician** ve **singer** Kariyer Etkinliği’nde öğretilmiştir; aynı içerik kimliğiyle tekrar edilir.
+- **like** Kampüs Kafe’de öğretilmiştir; aynı içerik kimliğiyle tekrar edilir. **love** Yurt Odası ve Kıyafet Mağazası’nda kelime desteğiyle geçmişti; bu ünitede öğretilir.
+- **quite hot** ve **really nice** kalıp olarak öğretilir; Lost Property’deki **quite**, **really** ve **hot** kelimelerinden ayrı içerik kimliğiyle tutulur.
+- **hard** burada sıfattır (zor). 20. ünitedeki zarf anlamından (work hard) ayrı içerik kimliğiyle tutulur.
+- **keyboard** burada müzik aletidir; eşleştirme kartında “klavye (elektronik org)” olarak verilir.
+- English File kelime listesinde accordion ve accordionist “accordian / accordianist” olarak yanlış yazılmıştır. Oyunda doğru yazım (accordion, accordionist) kullanılır.
+- Polonezköy, 19. yüzyılda Polonyalılar tarafından kurulmuş bir köydür. Deniz’in “Polonezköy is an old Polish village!” satırı ve grubun Polonya’dan gelmesi bu bilgiye dayanır.
+- Mevsimlerle ilgili cümleler Kanlıca Meydanı’nda öğretilen mevsim ve hava kelimelerini tekrar eder.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (concert, village, instruments, band, popular, soon, programme, is starting, everyone, because, music) yalnızca kelime desteğiyle verilir ve hiçbir görevde doğru cevap olarak sorulmaz.
+
+### Görsel İhtiyaçlar
+
+- Polonezköy 1: Yurt Resepsiyonu ünitesinin arka planı ve Deniz sprite’ı kullanılır; yeni çizim gerekmez.
+- Polonezköy 2, 3 ve 4 için tek yeni arka plan: Polonezköy’deki açık hava amfi tiyatrosu, üst basamaklardan görünüm. Taş basamaklı oturma yerleri, aşağıda sahne; sahnede kurulu müzik aletleri (piyano, klavye, davul seti, standlarda gitarlar ve diğer aletler) ama müzisyen yok. Çevrede sonbahar renginde ağaçlar, güneşli hava.
+- Yeni NPC yoktur. Amina ve Deniz kullanılır.
+- Arka planlar ve NPC sprite’ları dışında çizim yoktur. Biletler ve konser programı yalnızca konuşmada geçer; ekranda gösterilmez.
+
+
+
+## 13.1.11 Beykoz Üniversitesi Etkinlik Ofisi
+
+### Bölüm Giriş Ekranı
+
+**Events Office**
+
+Priya, İngilizce Kulübü’nün yeni etkinliklerini planlıyor. James’in etkinliklerin tarihlerini ve saatlerini belirlemesine yardım et.
+
+### Genel Akış
+
+Ünite üç seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Events 1 — January, February, March | January, February, March, first–ninth | Etkinliklerin aylarını ve ilk tarihlerini belirlemek |
+| Events 2 — What’s the Date? | tenth, eleventh, twelfth, thirteenth, fourteenth, twentieth, twenty-first, twenty-second, twenty-third, twenty-fourth, thirtieth, thirty-first | Kalan etkinliklerin tarihlerini belirlemek |
+| Events 3 — What Time Is It? | 9 saat ifadesi | Etkinliklerin başlangıç saatlerini belirlemek |
+
+### Arka Plan
+
+Üç seviye de Beykoz Üniversitesi Etkinlik Ofisi’nde geçer ve her seviye baştan sona bu tek arka planı kullanır: masalar, dizüstü bilgisayar, duvarda etkinlik afişleri olan bir pano. Pencerenin storları kapalıdır; bu yüzden günün saati arka plandan anlaşılmaz. Bu ünitede tıklanacak nesne yoktur; ofisteki her şey dekordur.
+
+### NPC’ler
+
+#### Priya Shah
+
+- Önceki ünitelerde kullanılan karakter (İngilizce öğretmeni). İngilizce Kulübü’nün etkinliklerini Etkinlik Ofisi’yle birlikte planlar.
+
+**Kullanıldığı seviyeler:** Events 1, 2, 3
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter. Priya’nın öğrencisi olarak James’le birlikte gönüllü yardım eder (önlüksüz, günlük kıyafetiyle).
+
+**Kullanıldığı seviyeler:** Events 1, 2, 3
+
+Bu ünitede yeni NPC yoktur.
+
+### Etkinlik Takvimi
+
+Aşağıdaki tablo yazım için referanstır; oyunda gösterilmez. Görevlerde gereken tarih ve saatler konuşmalar ve Durum metinleriyle verilir.
+
+| Etkinlik | Tarih | Saat |
+| --- | --- | --- |
+| Quiz night (bilgi yarışması gecesi) | 7 Ocak | 18.30 |
+| Book club (kitap kulübü) | 12 Ocak | 18.10 |
+| Club meeting (kulüp toplantısı) | 31 Ocak | — |
+| Film night (film gecesi) | 5 Şubat | 18.15 |
+| Karaoke night (karaoke gecesi) | 14 Şubat | 18.20 |
+| Sports day (spor günü) | 20 Şubat | — |
+| Kanlıca trip (Kanlıca gezisi) | 8 Mart | — |
+| Cooking day (yemek günü) | 13 Mart | 18.00 |
+| Picnic in Polonezköy (Polonezköy pikniği) | 22 Mart | — |
+| Second film night (ikinci film gecesi) | 23 Mart | — |
+
+Doğum günleri: Mert 4 Mart, Mert’in kız kardeşi 9 Ocak, James 24 Şubat.
+
+## EVENTS 1 — JANUARY, FEBRUARY, MARCH
+
+### Hikâye
+
+Aralık ayının sonudur. Priya, Etkinlik Ofisi’nde İngilizce Kulübü’nün ocak, şubat ve mart etkinliklerini planlar. James ve Mert ona gönüllü olarak yardım eder; James tarihleri not alır. Seviye baştan sona ofis arka planında geçer.
+
+### Giriş Konuşması
+
+**Priya:** Hello, James! Hello, Mert! Thank you for your help.
+
+**Priya:** We need dates for the English Club events.
+
+Kelime desteği: dates = tarihler, English Club = İngilizce Kulübü, events = etkinlikler
+
+**Mert:** OK! First, the months.
+
+Kelime desteği: months = aylar
+
+### Tur 1 — Aylar ve sıra sayıları (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| January | Ocak |
+| February | Şubat |
+| March | Mart |
+| first | birinci |
+| second | ikinci |
+| third | üçüncü |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Priya:** January is the first month of the year.
+
+Kelime desteği: month = ay
+
+- **Ocak, yılın ilk ayıdır. ✓**
+- Şubat, yılın ilk ayıdır.
+- Ocak, yılın ikinci ayıdır.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+**Mert:** February is the _____ month.
+
+- first
+- **second ✓**
+- third
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Mert:** And March?
+
+Durum: Mart, yılın üçüncü ayıdır.
+
+- It’s the first month.
+- It’s the second month.
+- **It’s the third month. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 2 — Sıra sayıları (2)
+
+**Priya:** Now, the dates. In English, we say “the first of January”.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| fourth | dördüncü |
+| fifth | beşinci |
+| sixth | altıncı |
+| seventh | yedinci |
+| eighth | sekizinci |
+| ninth | dokuzuncu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+Durum: Bilgi yarışması gecesi 7 Ocak’ta.
+
+**Priya:** The quiz night is on the _____ of January.
+
+Kelime desteği: quiz night = bilgi yarışması gecesi
+
+- fifth
+- **seventh ✓**
+- ninth
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**Priya:** The film night is on the fifth of February.
+
+Kelime desteği: film night = film gecesi
+
+- Film gecesi 4 Şubat’ta.
+- **Film gecesi 5 Şubat’ta. ✓**
+- Film gecesi 5 Mart’ta.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+**Mert:** And the Kanlıca trip?
+
+Kelime desteği: trip = gezi
+
+Durum: Priya’nın planına göre Kanlıca gezisi 8 Mart’ta.
+
+- It’s on the eighth of February.
+- **It’s on the eighth of March. ✓**
+- It’s on the ninth of March.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 7
+
+**Mert:** March? My birthday is the fourth of March!
+
+Kelime desteği: birthday = doğum günü
+
+- **Doğum günüm 4 Mart. ✓**
+- Doğum günüm 4 Şubat.
+- Doğum günüm 6 Mart.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+Durum: Mert’in kız kardeşinin doğum günü 9 Ocak.
+
+**Mert:** And my sister’s birthday is the _____ of January.
+
+- sixth
+- **ninth ✓**
+- fourth
+
+**Mekanik:** Boşluk doldurma
+
+### Events 1 Sonu
+
+**Priya:** Great work! See you tomorrow.
+
+Events 1 tamamlanır. Events 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## EVENTS 2 — WHAT’S THE DATE?
+
+### Hikâye
+
+Ertesi gün James ve Mert ofise geri gelir. Priya’nın yeni etkinlikleri vardır; birlikte onların tarihlerini belirlerler. James tarihleri not almaya devam eder. Seviye baştan sona ofis arka planında geçer.
+
+### Giriş Konuşması
+
+**Priya:** More events, more dates!
+
+**Mert:** And more numbers!
+
+### Tur 1 — Sıra sayıları (3)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| tenth | onuncu |
+| eleventh | on birinci |
+| twelfth | on ikinci |
+| thirteenth | on üçüncü |
+| fourteenth | on dördüncü |
+| twentieth | yirminci |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Priya:** The karaoke night is on the fourteenth of February.
+
+Kelime desteği: karaoke night = karaoke gecesi
+
+- Karaoke gecesi 13 Şubat’ta.
+- Karaoke gecesi 14 Mart’ta.
+- **Karaoke gecesi 14 Şubat’ta. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Kitap kulübü 12 Ocak’ta.
+
+**Priya:** The book club is on the _____ of January.
+
+Kelime desteği: book club = kitap kulübü
+
+- tenth
+- **twelfth ✓**
+- twentieth
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Priya:** Is the cooking day on the eleventh of March?
+
+Kelime desteği: cooking day = yemek günü
+
+Durum: James’in notlarına göre yemek günü 13 Mart’ta.
+
+- Yes, it’s on the eleventh.
+- **No, it’s on the thirteenth. ✓**
+- No, it’s on the thirtieth.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 4
+
+Durum: Spor günü 20 Şubat’ta.
+
+**Mert:** The sports day is on the _____ of February.
+
+Kelime desteği: sports day = spor günü
+
+- tenth
+- twelfth
+- **twentieth ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 2 — Sıra sayıları (4)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| twenty-first | yirmi birinci |
+| twenty-second | yirmi ikinci |
+| twenty-third | yirmi üçüncü |
+| twenty-fourth | yirmi dördüncü |
+| thirtieth | otuzuncu |
+| thirty-first | otuz birinci |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**Priya:** The picnic in Polonezköy is on the twenty-second of March.
+
+Kelime desteği: picnic = piknik
+
+- **Polonezköy pikniği 22 Mart’ta. ✓**
+- Polonezköy pikniği 23 Mart’ta.
+- Polonezköy pikniği 22 Şubat’ta.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+Durum: Kulüp toplantısı ocak ayının son gününde, yani 31 Ocak’ta.
+
+**Priya:** The club meeting is on the _____ of January.
+
+Kelime desteği: club meeting = kulüp toplantısı
+
+- thirtieth
+- twenty-first
+- **thirty-first ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 7
+
+**Priya:** When is your birthday, James?
+
+Durum: James’in doğum günü 24 Şubat.
+
+- It’s the twenty-third of February.
+- **It’s the twenty-fourth of February. ✓**
+- It’s the twenty-fourth of March.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** A birthday party at the English Club!
+
+Kelime desteği: party = parti
+
+### Soru 8
+
+**Priya:** The second film night is on the twenty-third of March.
+
+- İkinci film gecesi 21 Mart’ta.
+- İkinci film gecesi 23 Şubat’ta.
+- **İkinci film gecesi 23 Mart’ta. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Events 2 Sonu
+
+**Priya:** All the dates are ready. Tomorrow, the times!
+
+Events 2 tamamlanır. Events 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+
+## EVENTS 3 — WHAT TIME IS IT?
+
+### Hikâye
+
+Akşam saat altıda James ve Mert yine ofistedir. Priya’yla birlikte akşam etkinliklerinin başlangıç saatlerini belirlerler. Bütün akşam etkinlikleri 18.00 ile 19.00 arasında başlar. Seviye baştan sona ofis arka planında geçer.
+
+### Giriş Konuşması
+
+**Priya:** Now, the times for the evening events.
+
+### Tur 1 — Saatler (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| It’s six o’clock. | Saat altı. |
+| It’s three minutes past six. | Saat altıyı üç geçiyor. |
+| It’s a quarter past six. | Saat altıyı çeyrek geçiyor. |
+| It’s twenty past six. | Saat altıyı yirmi geçiyor. |
+| It’s half past six. | Saat altı buçuk. |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Priya:** What time is it, James?
+
+Durum: Saat 18.03.
+
+- It’s a quarter past six.
+- **It’s three minutes past six. ✓**
+- It’s half past six.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+**Priya:** The cooking day starts at six o’clock.
+
+- Yemek günü saat 19.00’da başlıyor.
+- **Yemek günü saat 18.00’de başlıyor. ✓**
+- Yemek günü saat 18.30’da başlıyor.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+**Priya:** The quiz night starts at half past six.
+
+- Bilgi yarışması gecesi saat 17.30’da başlıyor.
+- Bilgi yarışması gecesi saat 19.30’da başlıyor.
+- **Bilgi yarışması gecesi saat 18.30’da başlıyor. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+**Mert:** What time is the film night?
+
+Durum: Film gecesi 18.15’te başlıyor.
+
+- **It’s at a quarter past six. ✓**
+- It’s at a quarter to seven.
+- It’s at half past six.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 5
+
+Durum: Karaoke gecesi 18.20’de başlıyor.
+
+**Priya:** The karaoke night starts at _____ past six.
+
+- ten
+- **twenty ✓**
+- a quarter
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 2 — Saatler (2)
+
+**Mert:** And some more times!
+
+| İngilizce | Türkçe |
+| --- | --- |
+| It’s ten past six. | Saat altıyı on geçiyor. |
+| It’s twenty-five to seven. | Saat yediye yirmi beş var. |
+| It’s a quarter to seven. | Saat yediye çeyrek var. |
+| It’s five to seven. | Saat yediye beş var. |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Mert:** The book club starts at ten past six.
+
+- Kitap kulübü saat 18.20’de başlıyor.
+- **Kitap kulübü saat 18.10’da başlıyor. ✓**
+- Kitap kulübü saat 18.50’de başlıyor.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+**Mert:** What time is it now?
+
+Durum: Saat 18.35.
+
+- It’s twenty-five past six.
+- **It’s twenty-five to seven. ✓**
+- It’s a quarter to seven.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 8
+
+Durum: Saat 18.45.
+
+**Priya:** It’s a quarter _____ seven. Let’s finish!
+
+- past
+- **to ✓**
+- at
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+Durum: Saat 18.55.
+
+**Mert:** Oh no! It’s five to seven. My bus is at seven!
+
+Kelime desteği: bus = otobüs
+
+- Eyvah! Saat yediyi beş geçiyor. Otobüsüm saat yedide!
+- **Eyvah! Saat yediye beş var. Otobüsüm saat yedide! ✓**
+- Eyvah! Saat altıya beş var. Otobüsüm saat yedide!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Bölüm Sonu
+
+**Priya:** Thank you, James and Mert! See you in class.
+
+**James:** Bye, Priya!
+
+Ekranda:
+
+**EVENTS OFFICE COMPLETE**
+
+**Next: Beykoz Mecidiye Kasrı**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Beykoz Mecidiye Kasrı ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Aylar | January, February, March | Events 1 |
+| Sıra sayıları | first, second, third, fourth, fifth, sixth, seventh, eighth, ninth | Events 1 |
+| Sıra sayıları | tenth, eleventh, twelfth, thirteenth, fourteenth, twentieth, twenty-first, twenty-second, twenty-third, twenty-fourth, thirtieth, thirty-first | Events 2 |
+| Saat ifadeleri | It’s six o’clock., It’s ten past six., It’s twenty past six., It’s half past six., It’s a quarter past six., It’s a quarter to seven., It’s five to seven., It’s twenty-five to seven., It’s three minutes past six. | Events 3 |
+
+Listedeki 33 öğenin hepsi eşleştirmede yer alır. sixth, tenth, eleventh, twenty-first ve thirtieth dışındaki tüm öğeler ayrıca bir boşluk doldurma, diyalog veya dinleme görevinde doğru cevap olarak kullanılır; bu beşi görevlerde soru cümlesinde veya çeldirici olarak geçer.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Arka plan ve NPC sprite’ları dışında çizim yoktur; takvim, saat veya not kağıdı ekranda gösterilmez. Görevlerde gereken tarih ve saatler konuşmalar ve Durum metinleriyle verilir.
+- Tarihler English File’daki gibi İngiliz kullanımıyla verilir (“the twenty-third of February”). Türkçe seçeneklerde tarih Türkçedeki gibi rakamla yazılır (“23 Şubat”).
+- Saatler Durum metinlerinde 24 saat biçiminde rakamla verilir (18.45); İngilizcede “past / to” ile söylenir.
+- Saat ifadeleri hem “What time is it?” sorusunun cevabı olarak (It’s…) hem de etkinlik saati olarak (starts at…) kullanılır; içerik kimliği listedeki ifadedir.
+- Events 2 Soru 3’te thirteenth ve thirtieth bilinçli olarak birlikte seçenek yapılmıştır; telaffuzu karıştırılan bu iki kelime aynı soruda ayırt edilir.
+- **first**, **second** ve **third** burada sıra sayısıdır. Airport’taki first name ve Yurt Resepsiyonu’ndaki first floor / second floor ifadelerinden ayrı içerik kimliğiyle tutulur.
+- İngilizce cümlelerde January, February ve March dışında ay adı kullanılmaz; aralık yalnızca Türkçe anlatımda geçer.
+- Bu ünitede eklenen bilgiler (Priya’nın İngilizce Kulübü’nü yönetmesi, Mert’in, kız kardeşinin ve James’in doğum günleri) önceki ünitelerdeki bilgilerle çelişmez.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (dates, English Club, events, months, month, quiz night, film night, trip, birthday, karaoke night, book club, cooking day, sports day, picnic, club meeting, party, bus) yalnızca kelime desteğiyle verilir ve hiçbir görevde doğru cevap olarak sorulmaz.
+
+### Görsel İhtiyaçlar
+
+- Arka plan: Beykoz Üniversitesi Etkinlik Ofisi (masalar, dizüstü bilgisayar, duvarda etkinlik afişleri olan bir pano; pencere storları kapalı). Üç seviyede aynı arka plan kullanılır.
+- Yeni NPC yoktur. Priya ve Mert (önlüksüz) kullanılır.
+- Arka plan ve NPC sprite’ları dışında çizim yoktur.
