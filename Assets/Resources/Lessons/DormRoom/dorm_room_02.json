@@ -1,0 +1,813 @@
+{
+  "lessonId": "dorm_room_02",
+  "lessonName": "Dorm Room 2 — My Day",
+  "completionMessage": "DORM ROOM 2 COMPLETE\n\nNext: How Often?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Birkaç gün sonra Mert, işten çıkınca James’e uğrar. James bu hafta her sabah derse geç kaldı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "James, you’re late for class every morning!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I know. Mornings are difficult for me.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Tell me about your day. But first, some words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "415",
+            "english": "wake up at 7 o’clock",
+            "turkish": "saat 7’de uyanmak"
+          },
+          {
+            "pairId": "398",
+            "english": "get up at 8 o’clock",
+            "turkish": "saat 8’de kalkmak"
+          },
+          {
+            "pairId": "406",
+            "english": "have a shower",
+            "turkish": "duş almak"
+          },
+          {
+            "pairId": "407",
+            "english": "have breakfast",
+            "turkish": "kahvaltı yapmak"
+          },
+          {
+            "pairId": "396",
+            "english": "get dressed",
+            "turkish": "giyinmek"
+          },
+          {
+            "pairId": "405",
+            "english": "have a coffee",
+            "turkish": "kahve içmek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_02",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "What time do you wake up?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James saat 7’de uyanır ama 8’de kalkar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q01",
+          "blankSentence": "Mert: What time do you wake up?",
+          "correctAnswerId": "dorm_room_02_q01_b",
+          "explanation": "James saat 7’de uyanır ama 8’de kalkar.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q01_a",
+              "text": "I go to bed at 7 o’clock."
+            },
+            {
+              "optionId": "dorm_room_02_q01_b",
+              "text": "I wake up at 7 o’clock."
+            },
+            {
+              "optionId": "dorm_room_02_q01_c",
+              "text": "I wake up at 8 o’clock."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I wake up at 7 o’clock.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_04",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I wake up at 7, I have a shower and I have breakfast.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q02",
+          "blankSentence": "Mert: I wake up at 7, I have a shower and I have breakfast.",
+          "correctAnswerId": "dorm_room_02_q02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q02_a",
+              "text": "7’de uyanırım, banyo yaparım ve kahve içerim."
+            },
+            {
+              "optionId": "dorm_room_02_q02_b",
+              "text": "7’de uyanırım, duş alırım ve kahvaltı yaparım."
+            },
+            {
+              "optionId": "dorm_room_02_q02_c",
+              "text": "7’de uyanırım, giyinirim ve kahvaltı yaparım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_05",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Do you have breakfast?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James kahvaltı yapmaz, sadece kahve içer.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q03",
+          "blankSentence": "Mert: Do you have breakfast?",
+          "correctAnswerId": "dorm_room_02_q03_c",
+          "explanation": "James kahvaltı yapmaz, sadece kahve içer.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q03_a",
+              "text": "Yes, I have a shower."
+            },
+            {
+              "optionId": "dorm_room_02_q03_b",
+              "text": "No, I get dressed."
+            },
+            {
+              "optionId": "dorm_room_02_q03_c",
+              "text": "No. I have a coffee."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No. I have a coffee.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "And your sister Emma? She works, right?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Yes. Her day is very different.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "dorm_room_02_go_to_classes",
+            "english": "go to classes",
+            "turkish": "derslere gitmek"
+          },
+          {
+            "pairId": "393",
+            "english": "do homework",
+            "turkish": "ödev yapmak"
+          },
+          {
+            "pairId": "403",
+            "english": "go to work by bus",
+            "turkish": "işe otobüsle gitmek"
+          },
+          {
+            "pairId": "413",
+            "english": "start work at 8.30",
+            "turkish": "işe 8.30’da başlamak"
+          },
+          {
+            "pairId": "395",
+            "english": "finish work at 6.30",
+            "turkish": "işten 6.30’da çıkmak"
+          },
+          {
+            "pairId": "408",
+            "english": "have lunch at work",
+            "turkish": "öğle yemeğini işte yemek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_07",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Emma _____ at 8.30.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Emma işe 8.30’da başlar ve 6.30’da işten çıkar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q04",
+          "blankSentence": "James: Emma ___ at 8.30.",
+          "correctAnswerId": "dorm_room_02_q04_c",
+          "explanation": "Emma işe 8.30’da başlar ve 6.30’da işten çıkar.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q04_a",
+              "text": "finishes work"
+            },
+            {
+              "optionId": "dorm_room_02_q04_b",
+              "text": "goes to classes"
+            },
+            {
+              "optionId": "dorm_room_02_q04_c",
+              "text": "starts work"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_08",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "She goes to work by bus and she has lunch at work.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q05",
+          "blankSentence": "James: She goes to work by bus and she has lunch at work.",
+          "correctAnswerId": "dorm_room_02_q05_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q05_a",
+              "text": "İşe otobüsle gider ve öğle yemeğini işte yer."
+            },
+            {
+              "optionId": "dorm_room_02_q05_b",
+              "text": "İşe otobüsle gider ve öğle yemeğini evde yer."
+            },
+            {
+              "optionId": "dorm_room_02_q05_c",
+              "text": "Derse otobüsle gider ve öğle yemeğini işte yer."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_09",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And she finishes work at _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q06",
+          "blankSentence": "James: And she finishes work at ___.",
+          "correctAnswerId": "dorm_room_02_q06_b",
+          "explanation": "Emma işten 6.30’da çıkar.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q06_a",
+              "text": "8.30"
+            },
+            {
+              "optionId": "dorm_room_02_q06_b",
+              "text": "6.30"
+            },
+            {
+              "optionId": "dorm_room_02_q06_c",
+              "text": "7 o’clock"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_10",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And you? What do you do in the day?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James sabah derse gider, akşam ödev yapar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q07",
+          "blankSentence": "Mert: And you? What do you do in the day?",
+          "correctAnswerId": "dorm_room_02_q07_a",
+          "explanation": "James sabah derse gider, akşam ödev yapar.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q07_a",
+              "text": "I go to classes in the morning and I do homework in the evening."
+            },
+            {
+              "optionId": "dorm_room_02_q07_b",
+              "text": "I do homework in the morning and I go to work by bus."
+            },
+            {
+              "optionId": "dorm_room_02_q07_c",
+              "text": "I go to work by bus and I have lunch at work."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_11",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I go to classes in the morning and I do homework in the evening.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "I live with my family, so my day is different too.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_02_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "394",
+            "english": "do the housework",
+            "turkish": "ev işlerini yapmak"
+          },
+          {
+            "pairId": "410",
+            "english": "make the dinner",
+            "turkish": "akşam yemeğini hazırlamak"
+          },
+          {
+            "pairId": "400",
+            "english": "go shopping",
+            "turkish": "alışverişe gitmek"
+          },
+          {
+            "pairId": "414",
+            "english": "take the dog for a walk",
+            "turkish": "köpeği yürüyüşe çıkarmak"
+          },
+          {
+            "pairId": "392",
+            "english": "do exercise",
+            "turkish": "egzersiz yapmak"
+          },
+          {
+            "pairId": "404",
+            "english": "have a bath",
+            "turkish": "banyo yapmak (küvette)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_12",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I take the dog for a walk every morning.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q08",
+          "blankSentence": "Mert: I take the dog for a walk every morning.",
+          "correctAnswerId": "dorm_room_02_q08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q08_a",
+              "text": "Her sabah köpekle alışverişe giderim."
+            },
+            {
+              "optionId": "dorm_room_02_q08_b",
+              "text": "Her sabah köpeği yürüyüşe çıkarırım."
+            },
+            {
+              "optionId": "dorm_room_02_q08_c",
+              "text": "Her akşam köpeği yürüyüşe çıkarırım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_13",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "On Sunday I _____ the dinner for my family.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q09",
+          "blankSentence": "Mert: On Sunday I ___ the dinner for my family.",
+          "correctAnswerId": "dorm_room_02_q09_b",
+          "explanation": "Yemek hazırlamak için “make the dinner” denir.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q09_a",
+              "text": "do"
+            },
+            {
+              "optionId": "dorm_room_02_q09_b",
+              "text": "make"
+            },
+            {
+              "optionId": "dorm_room_02_q09_c",
+              "text": "take"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_14",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "My sister never _____ the housework!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q10",
+          "blankSentence": "Mert: My sister never ___ the housework!",
+          "correctAnswerId": "dorm_room_02_q10_a",
+          "explanation": "Ev işleri için “do the housework” denir. She ile “does” olur.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q10_a",
+              "text": "does"
+            },
+            {
+              "optionId": "dorm_room_02_q10_b",
+              "text": "makes"
+            },
+            {
+              "optionId": "dorm_room_02_q10_c",
+              "text": "has"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_15",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I do exercise and then I have a bath.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q11",
+          "blankSentence": "Mert: I do exercise and then I have a bath.",
+          "correctAnswerId": "dorm_room_02_q11_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q11_a",
+              "text": "Egzersiz yaparım, sonra banyo yaparım."
+            },
+            {
+              "optionId": "dorm_room_02_q11_b",
+              "text": "Ev işi yaparım, sonra duş alırım."
+            },
+            {
+              "optionId": "dorm_room_02_q11_c",
+              "text": "Alışverişe giderim, sonra banyo yaparım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_16",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "So why are you always tired in the morning?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_02_round_4",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "397",
+            "english": "get home late",
+            "turkish": "eve geç gelmek"
+          },
+          {
+            "pairId": "399",
+            "english": "go home early",
+            "turkish": "eve erken gitmek"
+          },
+          {
+            "pairId": "409",
+            "english": "have pizza for dinner",
+            "turkish": "akşam yemeğinde pizza yemek"
+          },
+          {
+            "pairId": "411",
+            "english": "relax",
+            "turkish": "dinlenmek"
+          },
+          {
+            "pairId": "401",
+            "english": "go to bed late",
+            "turkish": "geç yatmak"
+          },
+          {
+            "pairId": "412",
+            "english": "sleep for eight hours",
+            "turkish": "sekiz saat uyumak"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I get home late, I have pizza for dinner and I relax.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q12",
+          "blankSentence": "James: I get home late, I have pizza for dinner and I relax.",
+          "correctAnswerId": "dorm_room_02_q12_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q12_a",
+              "text": "Eve erken giderim, akşam yemeğinde pizza yerim ve dinlenirim."
+            },
+            {
+              "optionId": "dorm_room_02_q12_b",
+              "text": "Eve geç gelirim, akşam yemeğinde pizza yerim ve dinlenirim."
+            },
+            {
+              "optionId": "dorm_room_02_q12_c",
+              "text": "Eve geç gelirim, öğle yemeğinde pizza yerim ve uyurum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_18",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And then?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James her gece geç yatar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q13",
+          "blankSentence": "Mert: And then?",
+          "correctAnswerId": "dorm_room_02_q13_c",
+          "explanation": "James her gece geç yatar.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q13_a",
+              "text": "I go home early."
+            },
+            {
+              "optionId": "dorm_room_02_q13_b",
+              "text": "I sleep for eight hours."
+            },
+            {
+              "optionId": "dorm_room_02_q13_c",
+              "text": "I go to bed late."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_19",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I go to bed late.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_20",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "That’s the problem! You need to _____ for eight hours.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q14",
+          "blankSentence": "Mert: That’s the problem! You need to ___ for eight hours.",
+          "correctAnswerId": "dorm_room_02_q14_b",
+          "explanation": "Sekiz saat uyumak: sleep for eight hours.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q14_a",
+              "text": "go shopping"
+            },
+            {
+              "optionId": "dorm_room_02_q14_b",
+              "text": "sleep"
+            },
+            {
+              "optionId": "dorm_room_02_q14_c",
+              "text": "get dressed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_21",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And after classes, _____ early!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom2_q15",
+          "blankSentence": "Mert: And after classes, ___ early!",
+          "correctAnswerId": "dorm_room_02_q15_c",
+          "explanation": "Derslerden sonra eve erken gitmek: go home early.",
+          "options": [
+            {
+              "optionId": "dorm_room_02_q15_a",
+              "text": "take the dog"
+            },
+            {
+              "optionId": "dorm_room_02_q15_b",
+              "text": "do the housework"
+            },
+            {
+              "optionId": "dorm_room_02_q15_c",
+              "text": "go home"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_02_22",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "OK, OK. Thanks, Mert.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "See you in class tomorrow. Don’t be late!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

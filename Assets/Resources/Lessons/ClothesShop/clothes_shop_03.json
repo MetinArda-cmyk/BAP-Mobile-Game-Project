@@ -1,0 +1,500 @@
+{
+  "lessonId": "clothes_shop_03",
+  "lessonName": "Shop 3 — Can I Try It On?",
+  "completionMessage": "CLOTHES SHOP COMPLETE\n\nNext: Kanlıca Meydanı",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James mavi ceketi denemek istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Do you like the blue jacket?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Yes! But I need the right size.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "249",
+            "english": "small",
+            "turkish": "küçük"
+          },
+          {
+            "pairId": "507",
+            "english": "medium",
+            "turkish": "orta"
+          },
+          {
+            "pairId": "506",
+            "english": "large",
+            "turkish": "büyük"
+          },
+          {
+            "pairId": "499",
+            "english": "extra large",
+            "turkish": "çok büyük"
+          },
+          {
+            "pairId": "498",
+            "english": "changing rooms",
+            "turkish": "deneme kabinleri"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Ceketin etiketinde beden yazmıyor. James bedenini öğrenmek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q01",
+          "blankSentence": "Ceketin etiketinde beden yazmıyor. James bedenini öğrenmek istiyor.",
+          "correctAnswerId": "clothes_shop_03_q01_c",
+          "explanation": "Ceketin etiketinde beden yazmıyor. James bedenini öğrenmek istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q01_a",
+              "text": "Can I try it on?"
+            },
+            {
+              "optionId": "clothes_shop_03_q01_b",
+              "text": "How much is it?"
+            },
+            {
+              "optionId": "clothes_shop_03_q01_c",
+              "text": "What size is it?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_03",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "What size is it?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_04",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "It’s a medium.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q02",
+          "blankSentence": "Selin: It’s a medium.",
+          "correctAnswerId": "clothes_shop_03_q02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q02_a",
+              "text": "Büyük beden."
+            },
+            {
+              "optionId": "clothes_shop_03_q02_b",
+              "text": "Orta beden."
+            },
+            {
+              "optionId": "clothes_shop_03_q02_c",
+              "text": "Küçük beden."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_05",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James ceketi denemek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q03",
+          "blankSentence": "James ceketi denemek istiyor.",
+          "correctAnswerId": "clothes_shop_03_q03_a",
+          "explanation": "James ceketi denemek istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q03_a",
+              "text": "Can I try it on?"
+            },
+            {
+              "optionId": "clothes_shop_03_q03_b",
+              "text": "What size is it?"
+            },
+            {
+              "optionId": "clothes_shop_03_q03_c",
+              "text": "How much is it?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_06",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Can I try it on?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_07",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Of course. The changing rooms are over there.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q04",
+          "blankSentence": "Selin: Of course. The changing rooms are over there.",
+          "correctAnswerId": "clothes_shop_03_q04_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q04_a",
+              "text": "Tabii. Kasa şurada."
+            },
+            {
+              "optionId": "clothes_shop_03_q04_b",
+              "text": "Tabii. Deneme kabinleri şurada."
+            },
+            {
+              "optionId": "clothes_shop_03_q04_c",
+              "text": "Tabii. Ayakkabılar şurada."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James deneme kabininden çıkar. Ceket ona küçük gelmiştir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James bir beden büyüğünü istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "It’s small. Do you have a _____?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q05",
+          "blankSentence": "James: It’s small. Do you have a ___?",
+          "correctAnswerId": "clothes_shop_03_q05_c",
+          "explanation": "James bir beden büyüğünü istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q05_a",
+              "text": "medium"
+            },
+            {
+              "optionId": "clothes_shop_03_q05_b",
+              "text": "small"
+            },
+            {
+              "optionId": "clothes_shop_03_q05_c",
+              "text": "large"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_09",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Just a moment.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q06",
+          "blankSentence": "Selin: Just a moment.",
+          "correctAnswerId": "clothes_shop_03_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q06_a",
+              "text": "Başka bir şey?"
+            },
+            {
+              "optionId": "clothes_shop_03_q06_b",
+              "text": "Bir dakika."
+            },
+            {
+              "optionId": "clothes_shop_03_q06_c",
+              "text": "Ne kadar?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_10",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Selin büyük beden ceketi getirir. Ceket James’e olur.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James fiyatı öğrenmek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q07",
+          "blankSentence": "James fiyatı öğrenmek istiyor.",
+          "correctAnswerId": "clothes_shop_03_q07_c",
+          "explanation": "James fiyatı öğrenmek istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q07_a",
+              "text": "What size is it?"
+            },
+            {
+              "optionId": "clothes_shop_03_q07_b",
+              "text": "Can I try it on?"
+            },
+            {
+              "optionId": "clothes_shop_03_q07_c",
+              "text": "How much is it?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_12",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "How much is it?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Selin kasadaki ekranı gösterir; fiyat ekranda rakamla yazar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "It’s not expensive. It’s cheap today.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q08",
+          "blankSentence": "Selin: It’s not expensive. It’s cheap today.",
+          "correctAnswerId": "clothes_shop_03_q08_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q08_a",
+              "text": "Pahalı değil. Bugün ucuz."
+            },
+            {
+              "optionId": "clothes_shop_03_q08_b",
+              "text": "Ucuz değil. Bugün pahalı."
+            },
+            {
+              "optionId": "clothes_shop_03_q08_c",
+              "text": "Pahalı değil. Bugün yeni."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_14",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Kasada James ödemeyi yaparken Mert bir şey hatırlar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Priya says in England the prices are in pounds and pence.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "500",
+            "english": "fifty pence",
+            "turkish": "elli peni"
+          },
+          {
+            "pairId": "501",
+            "english": "five pounds",
+            "turkish": "beş sterlin"
+          },
+          {
+            "pairId": "502",
+            "english": "five pounds fifty",
+            "turkish": "beş sterlin elli peni"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_15",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Here you are. Have a nice day!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James alışverişini bitirdi ve mağazadan çıkıyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop3_q09",
+          "blankSentence": "Selin: Here you are. Have a nice day!",
+          "correctAnswerId": "clothes_shop_03_q09_b",
+          "explanation": "James alışverişini bitirdi ve mağazadan çıkıyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_03_q09_a",
+              "text": "Just a moment."
+            },
+            {
+              "optionId": "clothes_shop_03_q09_b",
+              "text": "Thanks! Bye!"
+            },
+            {
+              "optionId": "clothes_shop_03_q09_c",
+              "text": "What colour is it?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_03_16",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Thanks! Bye!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "A new jacket for Kanlıca!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "And gifts for my family!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

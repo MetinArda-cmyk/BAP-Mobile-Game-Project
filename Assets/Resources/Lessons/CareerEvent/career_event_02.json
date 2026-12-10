@@ -9,12 +9,12 @@
         "exchangeId": "career_event_02_01",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "Hello! I’m Leyla. I’m a doctor.",
             "audioFile": ""
           },
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "These people help us every day.",
             "audioFile": ""
           }
@@ -67,7 +67,7 @@
         "exchangeId": "career_event_02_02",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "A vet helps animals.",
             "audioFile": ""
           }
@@ -100,7 +100,7 @@
         "exchangeId": "career_event_02_03",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "Our dentist isn’t here today. Look at the poster.",
             "audioFile": ""
           }
@@ -131,7 +131,7 @@
         "exchangeId": "career_event_02_04",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "My friend Can is a nurse.",
             "audioFile": ""
           }
@@ -164,7 +164,7 @@
         "exchangeId": "career_event_02_05",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "Do you have any questions? Here are some useful words.",
             "audioFile": ""
           }
@@ -207,12 +207,12 @@
         "exchangeId": "career_event_02_06",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "James, Leyla’nın neden doktor olduğunu merak ediyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "_____ are you a doctor?",
             "audioFile": ""
           }
@@ -245,7 +245,7 @@
         "exchangeId": "career_event_02_07",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "Because I like helping people.",
             "audioFile": ""
           }
@@ -258,12 +258,12 @@
         "exchangeId": "career_event_02_08",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "Amina, Leyla’nın ne tür bir doktor olduğunu soruyor.",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "_____ doctor are you?",
             "audioFile": ""
           }
@@ -296,7 +296,7 @@
         "exchangeId": "career_event_02_09",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "I’m a children’s doctor.",
             "audioFile": ""
           }
@@ -309,12 +309,12 @@
         "exchangeId": "career_event_02_10",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "James, Leyla’nın hangi hastanede çalıştığını soruyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "_____ hospital do you work in?",
             "audioFile": ""
           }
@@ -347,7 +347,7 @@
         "exchangeId": "career_event_02_11",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "Beykoz State Hospital.",
             "audioFile": ""
           }
@@ -360,12 +360,12 @@
         "exchangeId": "career_event_02_12",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "James, hastanede kaç doktor çalıştığını soruyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "_____ doctors work there?",
             "audioFile": ""
           }
@@ -398,22 +398,22 @@
         "exchangeId": "career_event_02_13",
         "turns": [
           {
-            "speaker": "Leyla",
+            "speaker": "Leyla<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\">",
             "text": "Eighty-eight!",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "Wow. That’s a big hospital.",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Leyla\" color=#999999>",
             "text": "Standın yanında büyük bir pano var. Üzerinde “Who am I?” yazan bilmece kartları asılı.",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Look! A job game. Let’s check the words first.",
             "audioFile": ""
           }
@@ -466,12 +466,12 @@
         "exchangeId": "career_event_02_14",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Amina ilk kartı okur.",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "I cut hair. Who am I?",
             "audioFile": ""
           }
@@ -504,7 +504,7 @@
         "exchangeId": "career_event_02_15",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "A hairdresser!",
             "audioFile": ""
           }
@@ -517,7 +517,7 @@
         "exchangeId": "career_event_02_16",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "I drive a car in the city. People pay me. Who am I?",
             "audioFile": ""
           }
@@ -550,7 +550,7 @@
         "exchangeId": "career_event_02_17",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "A taxi driver!",
             "audioFile": ""
           }
@@ -563,7 +563,7 @@
         "exchangeId": "career_event_02_18",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "I work in a shop. I help people. Who am I?",
             "audioFile": ""
           }
@@ -596,7 +596,7 @@
         "exchangeId": "career_event_02_19",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "A shop assistant!",
             "audioFile": ""
           }
@@ -609,7 +609,7 @@
         "exchangeId": "career_event_02_20",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "I clean the offices every evening. Who am I?",
             "audioFile": ""
           }
@@ -642,7 +642,7 @@
         "exchangeId": "career_event_02_21",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "A cleaner!",
             "audioFile": ""
           }
@@ -655,7 +655,7 @@
         "exchangeId": "career_event_02_22",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "I help people in the street. I stop bad drivers. Who am I?",
             "audioFile": ""
           }
@@ -688,7 +688,7 @@
         "exchangeId": "career_event_02_23",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "A police officer!",
             "audioFile": ""
           }
@@ -701,12 +701,12 @@
         "exchangeId": "career_event_02_24",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Son kart bir aşçı ve bir şef resmi gösterir.",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "A chef works in a big restaurant. A cook can work in a small café.",
             "audioFile": ""
           }
@@ -739,12 +739,12 @@
         "exchangeId": "career_event_02_25",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "There are so many jobs!",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Let’s go to the engineering stand.",
             "audioFile": ""
           }

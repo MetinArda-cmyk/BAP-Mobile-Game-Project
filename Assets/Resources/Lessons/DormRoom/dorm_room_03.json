@@ -1,0 +1,712 @@
+{
+  "lessonId": "dorm_room_03",
+  "lessonName": "Dorm Room 3 — How Often?",
+  "completionMessage": "DORM ROOM 3 COMPLETE\n\nNext: Getting Ready",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Priya yeni bir ödev verdi: “How often…?” sorularıyla küçük bir anket. Mert soruları James’e soruyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Hi, James! Priya’s new homework: a survey. Can I ask you some questions?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Sure!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "How often do you do things?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "416",
+            "english": "always",
+            "turkish": "her zaman"
+          },
+          {
+            "pairId": "427",
+            "english": "usually",
+            "turkish": "genellikle"
+          },
+          {
+            "pairId": "420",
+            "english": "normally",
+            "turkish": "normalde"
+          },
+          {
+            "pairId": "421",
+            "english": "often",
+            "turkish": "sık sık"
+          },
+          {
+            "pairId": "424",
+            "english": "sometimes",
+            "turkish": "bazen"
+          },
+          {
+            "pairId": "419",
+            "english": "never",
+            "turkish": "asla / hiçbir zaman"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_02",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "How often do you have a coffee?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James her gün kahve içer.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q01",
+          "blankSentence": "Mert: How often do you have a coffee?",
+          "correctAnswerId": "dorm_room_03_q01_b",
+          "explanation": "James her gün kahve içer.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q01_a",
+              "text": "I sometimes have a coffee."
+            },
+            {
+              "optionId": "dorm_room_03_q01_b",
+              "text": "I always have a coffee."
+            },
+            {
+              "optionId": "dorm_room_03_q01_c",
+              "text": "I never have a coffee."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I always have a coffee.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_04",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And breakfast?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James hiç kahvaltı yapmaz.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q02",
+          "blankSentence": "Mert: And breakfast?",
+          "correctAnswerId": "dorm_room_03_q02_a",
+          "explanation": "James hiç kahvaltı yapmaz.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q02_a",
+              "text": "I never have breakfast."
+            },
+            {
+              "optionId": "dorm_room_03_q02_b",
+              "text": "I usually have breakfast."
+            },
+            {
+              "optionId": "dorm_room_03_q02_c",
+              "text": "I often have breakfast."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_05",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I never have breakfast.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I _____ do homework.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James haftada beş gün ödev yapar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q03",
+          "blankSentence": "James: I ___ do homework.",
+          "correctAnswerId": "dorm_room_03_q03_b",
+          "explanation": "James haftada beş gün ödev yapar.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q03_a",
+              "text": "never"
+            },
+            {
+              "optionId": "dorm_room_03_q03_b",
+              "text": "usually"
+            },
+            {
+              "optionId": "dorm_room_03_q03_c",
+              "text": "always"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_07",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I normally go to bed at eleven.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q04",
+          "blankSentence": "Mert: I normally go to bed at eleven.",
+          "correctAnswerId": "dorm_room_03_q04_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q04_a",
+              "text": "Hiçbir zaman on birde yatmam."
+            },
+            {
+              "optionId": "dorm_room_03_q04_b",
+              "text": "Normalde on birde yatarım."
+            },
+            {
+              "optionId": "dorm_room_03_q04_c",
+              "text": "Bazen on birde yatarım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_08",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Now some numbers.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "418",
+            "english": "hardly ever",
+            "turkish": "neredeyse hiç"
+          },
+          {
+            "pairId": "422",
+            "english": "once",
+            "turkish": "bir kez"
+          },
+          {
+            "pairId": "426",
+            "english": "twice",
+            "turkish": "iki kez"
+          },
+          {
+            "pairId": "425",
+            "english": "three times",
+            "turkish": "üç kez"
+          },
+          {
+            "pairId": "423",
+            "english": "only",
+            "turkish": "sadece"
+          },
+          {
+            "pairId": "dorm_room_03_every_day",
+            "english": "every day",
+            "turkish": "her gün"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_09",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I do exercise _____ a week.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James haftada bir gün egzersiz yapar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q05",
+          "blankSentence": "James: I do exercise ___ a week.",
+          "correctAnswerId": "dorm_room_03_q05_b",
+          "explanation": "James haftada bir gün egzersiz yapar.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q05_a",
+              "text": "twice"
+            },
+            {
+              "optionId": "dorm_room_03_q05_b",
+              "text": "once"
+            },
+            {
+              "optionId": "dorm_room_03_q05_c",
+              "text": "three times"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And I go shopping _____ a week.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James haftada iki gün alışverişe gider.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q06",
+          "blankSentence": "James: And I go shopping ___ a week.",
+          "correctAnswerId": "dorm_room_03_q06_a",
+          "explanation": "James haftada iki gün alışverişe gider.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q06_a",
+              "text": "twice"
+            },
+            {
+              "optionId": "dorm_room_03_q06_b",
+              "text": "once"
+            },
+            {
+              "optionId": "dorm_room_03_q06_c",
+              "text": "three times"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_11",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I only work at the café three times a week.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q07",
+          "blankSentence": "Mert: I only work at the café three times a week.",
+          "correctAnswerId": "dorm_room_03_q07_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q07_a",
+              "text": "Kafede haftada sadece iki kez çalışırım."
+            },
+            {
+              "optionId": "dorm_room_03_q07_b",
+              "text": "Kafede her gün çalışırım."
+            },
+            {
+              "optionId": "dorm_room_03_q07_c",
+              "text": "Kafede haftada sadece üç kez çalışırım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_12",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And your family in the USA?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_03_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "dorm_room_03_every_week",
+            "english": "every week",
+            "turkish": "her hafta"
+          },
+          {
+            "pairId": "dorm_room_03_every_month",
+            "english": "every month",
+            "turkish": "her ay"
+          },
+          {
+            "pairId": "dorm_room_03_every_year",
+            "english": "every year",
+            "turkish": "her yıl"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I call my grandmother _____. On Sunday.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q08",
+          "blankSentence": "James: I call my grandmother ___. On Sunday.",
+          "correctAnswerId": "dorm_room_03_q08_b",
+          "explanation": "James büyükannesini her pazar, yani her hafta arar.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q08_a",
+              "text": "every year"
+            },
+            {
+              "optionId": "dorm_room_03_q08_b",
+              "text": "every week"
+            },
+            {
+              "optionId": "dorm_room_03_q08_c",
+              "text": "every month"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_14",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And I see my cousin Lily every year.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q09",
+          "blankSentence": "James: And I see my cousin Lily every year.",
+          "correctAnswerId": "dorm_room_03_q09_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q09_a",
+              "text": "Kuzenim Lily’yi her ay görürüm."
+            },
+            {
+              "optionId": "dorm_room_03_q09_b",
+              "text": "Kuzenim Lily’yi her yıl görürüm."
+            },
+            {
+              "optionId": "dorm_room_03_q09_c",
+              "text": "Kuzenim Lily’yi her hafta görürüm."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_15",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Last questions. These little words are important.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_03_round_4",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "429",
+            "english": "at",
+            "turkish": "(saatte) -de / -da"
+          },
+          {
+            "pairId": "710",
+            "english": "in",
+            "turkish": "(sabah, akşam, ay, yıl) -de / -da"
+          },
+          {
+            "pairId": "714",
+            "english": "on",
+            "turkish": "(günde) -de / -da"
+          },
+          {
+            "pairId": "432",
+            "english": "to",
+            "turkish": "-e / -a (yön)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_16",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "When do you call your grandmother?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "_____ Sunday.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q10",
+          "blankSentence": "James: ___ Sunday.",
+          "correctAnswerId": "dorm_room_03_q10_b",
+          "explanation": "Günlerle “on” kullanılır: on Sunday.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q10_a",
+              "text": "At"
+            },
+            {
+              "optionId": "dorm_room_03_q10_b",
+              "text": "On"
+            },
+            {
+              "optionId": "dorm_room_03_q10_c",
+              "text": "In"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I call her _____ 8 o’clock.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q11",
+          "blankSentence": "James: I call her ___ 8 o’clock.",
+          "correctAnswerId": "dorm_room_03_q11_a",
+          "explanation": "Saatlerle “at” kullanılır: at 8 o’clock.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q11_a",
+              "text": "at"
+            },
+            {
+              "optionId": "dorm_room_03_q11_b",
+              "text": "on"
+            },
+            {
+              "optionId": "dorm_room_03_q11_c",
+              "text": "in"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_18",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "I do homework _____ the evening.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q12",
+          "blankSentence": "Mert: I do homework ___ the evening.",
+          "correctAnswerId": "dorm_room_03_q12_c",
+          "explanation": "Günün bölümleriyle “in” kullanılır: in the evening.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q12_a",
+              "text": "on"
+            },
+            {
+              "optionId": "dorm_room_03_q12_b",
+              "text": "at"
+            },
+            {
+              "optionId": "dorm_room_03_q12_c",
+              "text": "in"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_19",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I go _____ classes every day.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom3_q13",
+          "blankSentence": "James: I go ___ classes every day.",
+          "correctAnswerId": "dorm_room_03_q13_b",
+          "explanation": "Bir yere gitmek için “go to” kullanılır: go to classes.",
+          "options": [
+            {
+              "optionId": "dorm_room_03_q13_a",
+              "text": "at"
+            },
+            {
+              "optionId": "dorm_room_03_q13_b",
+              "text": "to"
+            },
+            {
+              "optionId": "dorm_room_03_q13_c",
+              "text": "in"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_03_20",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Great answers! Thank you, James.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "You’re welcome. Good luck with the homework.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

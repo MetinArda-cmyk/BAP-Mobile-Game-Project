@@ -1,0 +1,464 @@
+{
+  "lessonId": "dorm_room_04",
+  "lessonName": "Dorm Room 4 — Getting Ready",
+  "completionMessage": "DORM ROOM COMPLETE\n\nNext: Kıyafet Mağazası",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Cumartesi sabahı. Yarın Mert ve Amina’yla Kanlıca’ya gidecekler ama James’in ceketi çok eski. Mert ve James kıyafet mağazasına gitmek için hazırlanır.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Good morning! Are you ready for the shop?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Almost. I need some words for my shopping list.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "433",
+            "english": "dress",
+            "turkish": "elbise"
+          },
+          {
+            "pairId": "434",
+            "english": "earring",
+            "turkish": "küpe"
+          },
+          {
+            "pairId": "188",
+            "english": "glasses",
+            "turkish": "gözlük"
+          },
+          {
+            "pairId": "436",
+            "english": "jacket",
+            "turkish": "ceket"
+          },
+          {
+            "pairId": "438",
+            "english": "ring",
+            "turkish": "yüzük"
+          },
+          {
+            "pairId": "437",
+            "english": "relaxed",
+            "turkish": "rahat / sakin"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_02",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I need a new _____.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James’in kendisi için yeni bir ceket alması gerekiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q01",
+          "blankSentence": "James: I need a new ___.",
+          "correctAnswerId": "dorm_room_04_q01_c",
+          "explanation": "James’in kendisi için yeni bir ceket alması gerekiyor.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q01_a",
+              "text": "dress"
+            },
+            {
+              "optionId": "dorm_room_04_q01_b",
+              "text": "ring"
+            },
+            {
+              "optionId": "dorm_room_04_q01_c",
+              "text": "jacket"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And a _____ for my niece Mia.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James, yeğeni Mia’ya bir elbise almak istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q02",
+          "blankSentence": "James: And a ___ for my niece Mia.",
+          "correctAnswerId": "dorm_room_04_q02_a",
+          "explanation": "James, yeğeni Mia’ya bir elbise almak istiyor.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q02_a",
+              "text": "dress"
+            },
+            {
+              "optionId": "dorm_room_04_q02_b",
+              "text": "jacket"
+            },
+            {
+              "optionId": "dorm_room_04_q02_c",
+              "text": "ring"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_04",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My mother loves earrings.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q03",
+          "blankSentence": "James: My mother loves earrings.",
+          "correctAnswerId": "dorm_room_04_q03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q03_a",
+              "text": "Annem yüzükleri çok sever."
+            },
+            {
+              "optionId": "dorm_room_04_q03_b",
+              "text": "Annem küpeleri çok sever."
+            },
+            {
+              "optionId": "dorm_room_04_q03_c",
+              "text": "Annem elbiseleri çok sever."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_05",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And a ring for Emma?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Yüzükler çok pahalıdır; James yüzük almak istemiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q04",
+          "blankSentence": "Mert: And a ring for Emma?",
+          "correctAnswerId": "dorm_room_04_q04_b",
+          "explanation": "Yüzükler çok pahalıdır; James yüzük almak istemiyor.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q04_a",
+              "text": "Yes, I’m relaxed."
+            },
+            {
+              "optionId": "dorm_room_04_q04_b",
+              "text": "No, rings are really expensive!"
+            },
+            {
+              "optionId": "dorm_room_04_q04_c",
+              "text": "Yes, it’s dirty."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, rings are really expensive!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_07",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Mert yatağın üzerinde bir gözlük görür.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Are these your glasses?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Gözlük James’indir; bilgisayarda çalışırken takar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q05",
+          "blankSentence": "Mert: Are these your glasses?",
+          "correctAnswerId": "dorm_room_04_q05_b",
+          "explanation": "Gözlük James’indir; bilgisayarda çalışırken takar.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q05_a",
+              "text": "No, they’re my jacket."
+            },
+            {
+              "optionId": "dorm_room_04_q05_b",
+              "text": "Yes! I wear them for the computer."
+            },
+            {
+              "optionId": "dorm_room_04_q05_c",
+              "text": "Yes, they’re my ring."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_08",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes! I wear them for the computer.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_09",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "James eski ceketini giyer.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "James, your jacket is very old!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q06",
+          "blankSentence": "Mert: James, your jacket is very old!",
+          "correctAnswerId": "dorm_room_04_q06_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q06_a",
+              "text": "Gözlüğün çok eski!"
+            },
+            {
+              "optionId": "dorm_room_04_q06_b",
+              "text": "Elbisen çok eski!"
+            },
+            {
+              "optionId": "dorm_room_04_q06_c",
+              "text": "Ceketin çok eski!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_10",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "How often do you go shopping for clothes?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James kıyafet alışverişine neredeyse hiç gitmez.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q07",
+          "blankSentence": "Mert: How often do you go shopping for clothes?",
+          "correctAnswerId": "dorm_room_04_q07_b",
+          "explanation": "James kıyafet alışverişine neredeyse hiç gitmez.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q07_a",
+              "text": "I go shopping for clothes every day."
+            },
+            {
+              "optionId": "dorm_room_04_q07_b",
+              "text": "I hardly ever go shopping for clothes."
+            },
+            {
+              "optionId": "dorm_room_04_q07_c",
+              "text": "I always go shopping for clothes."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_11",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I hardly ever go shopping for clothes.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_12",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Then get dressed! The shop closes at six.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q08",
+          "blankSentence": "Mert: Then get dressed! The shop closes at six.",
+          "correctAnswerId": "dorm_room_04_q08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q08_a",
+              "text": "Duş al! Mağaza altıda kapanıyor."
+            },
+            {
+              "optionId": "dorm_room_04_q08_b",
+              "text": "Giyin! Mağaza altıda kapanıyor."
+            },
+            {
+              "optionId": "dorm_room_04_q08_c",
+              "text": "Kahvaltı yap! Mağaza altıda kapanıyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_13",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "James bugün erken kalkmış ve geç kalmamıştır. Kendini sakin hissediyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I’m not late today. I feel _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom4_q09",
+          "blankSentence": "James: I’m not late today. I feel ___.",
+          "correctAnswerId": "dorm_room_04_q09_b",
+          "explanation": "James bugün erken kalkmış ve geç kalmamıştır. Kendini sakin hissediyor.",
+          "options": [
+            {
+              "optionId": "dorm_room_04_q09_a",
+              "text": "old"
+            },
+            {
+              "optionId": "dorm_room_04_q09_b",
+              "text": "relaxed"
+            },
+            {
+              "optionId": "dorm_room_04_q09_c",
+              "text": "expensive"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_04_14",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Let’s go! And tomorrow, Kanlıca with Amina!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Great!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

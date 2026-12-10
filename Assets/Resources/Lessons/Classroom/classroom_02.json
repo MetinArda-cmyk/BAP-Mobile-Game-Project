@@ -9,17 +9,17 @@
         "exchangeId": "classroom_02_start",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Let’s look at the days in your class schedule.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Priya\" color=#999999>",
             "text": "I sometimes mix up the days.",
             "audioFile": ""
           },
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Let’s start with Monday.",
             "audioFile": ""
           }
@@ -45,7 +45,7 @@
         "exchangeId": "classroom_02_weekend",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Now Friday and the weekend.",
             "audioFile": ""
           }
@@ -70,7 +70,7 @@
         "exchangeId": "classroom_02_help_intro",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Before we start, is there anything you need?",
             "audioFile": ""
           }
@@ -83,7 +83,7 @@
         "exchangeId": "classroom_02_question_1",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "James, you don’t have a worksheet.",
             "audioFile": ""
           }
@@ -116,7 +116,7 @@
         "exchangeId": "classroom_02_reply_1",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Of course. Here you are.",
             "audioFile": ""
           }
@@ -129,7 +129,7 @@
         "exchangeId": "classroom_02_question_2",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Is the exercise difficult?",
             "audioFile": ""
           }
@@ -162,7 +162,7 @@
         "exchangeId": "classroom_02_reply_2",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Of course. Let’s look at it together.",
             "audioFile": ""
           }
@@ -175,7 +175,7 @@
         "exchangeId": "classroom_02_question_3",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Is there a word you want to ask about?",
             "audioFile": ""
           }
@@ -208,7 +208,7 @@
         "exchangeId": "classroom_02_reply_3",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Pencil.",
             "audioFile": ""
           }
@@ -221,7 +221,7 @@
         "exchangeId": "classroom_02_question_4",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "The word is ‘pencil’.",
             "audioFile": ""
           }
@@ -254,7 +254,7 @@
         "exchangeId": "classroom_02_reply_4",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "P-E-N-C-I-L.",
             "audioFile": ""
           }
@@ -267,7 +267,7 @@
         "exchangeId": "classroom_02_question_5",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "James, what’s the answer to question three?",
             "audioFile": ""
           }
@@ -300,7 +300,7 @@
         "exchangeId": "classroom_02_question_6",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Is everything clear?",
             "audioFile": ""
           }
@@ -333,7 +333,7 @@
         "exchangeId": "classroom_02_reply_6",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "OK. I’ll explain it again.",
             "audioFile": ""
           }
@@ -346,7 +346,7 @@
         "exchangeId": "classroom_02_question_7",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Open your books, go to page 84, and look at exercise A.",
             "audioFile": ""
           }
@@ -379,7 +379,7 @@
         "exchangeId": "classroom_02_reply_7",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Of course.",
             "audioFile": ""
           }
@@ -392,7 +392,7 @@
         "exchangeId": "classroom_02_question_8",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "We need to open our books.",
             "audioFile": ""
           }
@@ -425,7 +425,7 @@
         "exchangeId": "classroom_02_reply_8",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Page 84.",
             "audioFile": ""
           }
@@ -438,7 +438,7 @@
         "exchangeId": "classroom_02_end",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Good. Now you know how to ask for help in class.",
             "audioFile": ""
           }

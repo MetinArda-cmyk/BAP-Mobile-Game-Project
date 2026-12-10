@@ -1,0 +1,512 @@
+{
+  "lessonId": "kanlica_01",
+  "lessonName": "Kanlıca 1 — On the Road",
+  "completionMessage": "KANLICA 1 COMPLETE\n\nNext: What’s the Weather Like?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Pazar sabahı. Mert, ailesinin arabasıyla James’i ve Amina’yı yurttan alır. Hava sisli.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Good morning! Are you ready?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Yes! But the weather is bad today.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "First, some words for the road!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "289",
+            "english": "Let’s go.",
+            "turkish": "Hadi gidelim."
+          },
+          {
+            "pairId": "285",
+            "english": "Be careful!",
+            "turkish": "Dikkat et!"
+          },
+          {
+            "pairId": "286",
+            "english": "Don’t drive fast.",
+            "turkish": "Hızlı sürme."
+          },
+          {
+            "pairId": "288",
+            "english": "Don’t worry.",
+            "turkish": "Merak etme."
+          },
+          {
+            "pairId": "469",
+            "english": "foggy",
+            "turkish": "sisli"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Herkes arabaya bindi. James yola çıkmak istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q01",
+          "blankSentence": "Herkes arabaya bindi. James yola çıkmak istiyor.",
+          "correctAnswerId": "kanlica_01_q01_b",
+          "explanation": "Herkes arabaya bindi. James yola çıkmak istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q01_a",
+              "text": "Don’t worry."
+            },
+            {
+              "optionId": "kanlica_01_q01_b",
+              "text": "Let’s go."
+            },
+            {
+              "optionId": "kanlica_01_q01_c",
+              "text": "Be careful!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_03",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Let’s go.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "OK!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_04",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "It’s foggy today.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q02",
+          "blankSentence": "Mert: It’s foggy today.",
+          "correctAnswerId": "kanlica_01_q02_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q02_a",
+              "text": "Bugün hava güzel."
+            },
+            {
+              "optionId": "kanlica_01_q02_b",
+              "text": "Bugün hava soğuk."
+            },
+            {
+              "optionId": "kanlica_01_q02_c",
+              "text": "Bugün hava sisli."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_05",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Sis yüzünden yolu görmek zor ama Mert biraz hızlı gidiyor. James, Mert’in yavaşlamasını istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q03",
+          "blankSentence": "Sis yüzünden yolu görmek zor ama Mert biraz hızlı gidiyor. James, Mert’in yavaşlamasını istiyor.",
+          "correctAnswerId": "kanlica_01_q03_b",
+          "explanation": "Sis yüzünden yolu görmek zor ama Mert biraz hızlı gidiyor. James, Mert’in yavaşlamasını istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q03_a",
+              "text": "Let’s go."
+            },
+            {
+              "optionId": "kanlica_01_q03_b",
+              "text": "Don’t drive fast."
+            },
+            {
+              "optionId": "kanlica_01_q03_c",
+              "text": "Don’t worry."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_06",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Don’t drive fast.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Don’t worry. I’m a good driver.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q04",
+          "blankSentence": "Mert: Don’t worry. I’m a good driver.",
+          "correctAnswerId": "kanlica_01_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q04_a",
+              "text": "Merak etme. İyi bir sürücüyüm."
+            },
+            {
+              "optionId": "kanlica_01_q04_b",
+              "text": "Dikkat et. İyi bir sürücüyüm."
+            },
+            {
+              "optionId": "kanlica_01_q04_c",
+              "text": "Merak etme. Hızlı bir sürücüyüm."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Sisin içinde önlerindeki araç birden yavaşlıyor. James, Mert’i uyarmak istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q05",
+          "blankSentence": "Sisin içinde önlerindeki araç birden yavaşlıyor. James, Mert’i uyarmak istiyor.",
+          "correctAnswerId": "kanlica_01_q05_c",
+          "explanation": "Sisin içinde önlerindeki araç birden yavaşlıyor. James, Mert’i uyarmak istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q05_a",
+              "text": "Let’s go."
+            },
+            {
+              "optionId": "kanlica_01_q05_b",
+              "text": "Don’t worry."
+            },
+            {
+              "optionId": "kanlica_01_q05_c",
+              "text": "Be careful!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Be careful!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Thanks, James!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I have the map on my phone.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "292",
+            "english": "Turn right.",
+            "turkish": "Sağa dön."
+          },
+          {
+            "pairId": "287",
+            "english": "Don’t turn left.",
+            "turkish": "Sola dönme."
+          },
+          {
+            "pairId": "290",
+            "english": "Let’s not stop.",
+            "turkish": "Durmayalım."
+          },
+          {
+            "pairId": "291",
+            "english": "Look for…",
+            "turkish": "…ara."
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_10",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Turn right here.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q06",
+          "blankSentence": "Amina: Turn right here.",
+          "correctAnswerId": "kanlica_01_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q06_a",
+              "text": "Burada sola dön."
+            },
+            {
+              "optionId": "kanlica_01_q06_b",
+              "text": "Burada sağa dön."
+            },
+            {
+              "optionId": "kanlica_01_q06_c",
+              "text": "Burada dur."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Bir sonraki kavşakta Mert sola dönmek üzere. Haritaya göre bu yol yanlış.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Don’t turn _____ here!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q07",
+          "blankSentence": "Amina: Don’t turn ___ here!",
+          "correctAnswerId": "kanlica_01_q07_c",
+          "explanation": "Bir sonraki kavşakta Mert sola dönmek üzere. Haritaya göre bu yol yanlış.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q07_a",
+              "text": "right"
+            },
+            {
+              "optionId": "kanlica_01_q07_b",
+              "text": "fast"
+            },
+            {
+              "optionId": "kanlica_01_q07_c",
+              "text": "left"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_12",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s stop for a coffee.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Kanlıca’ya az kaldı. James yolda mola vermek istemiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q08",
+          "blankSentence": "Mert: Let’s stop for a coffee.",
+          "correctAnswerId": "kanlica_01_q08_b",
+          "explanation": "Kanlıca’ya az kaldı. James yolda mola vermek istemiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q08_a",
+              "text": "Turn right."
+            },
+            {
+              "optionId": "kanlica_01_q08_b",
+              "text": "Let’s not stop."
+            },
+            {
+              "optionId": "kanlica_01_q08_c",
+              "text": "Don’t drive fast."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_13",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Let’s not stop.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "We can have a coffee in Kanlıca.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "OK, OK!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_14",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "We’re in Kanlıca! Now I need a car park.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina, Mert’e sağ taraftaki otoparkı aramasını söylüyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "_____ a car park on the right.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica1_q09",
+          "blankSentence": "Amina: ___ a car park on the right.",
+          "correctAnswerId": "kanlica_01_q09_b",
+          "explanation": "Amina, Mert’e sağ taraftaki otoparkı aramasını söylüyor.",
+          "options": [
+            {
+              "optionId": "kanlica_01_q09_a",
+              "text": "Turn right"
+            },
+            {
+              "optionId": "kanlica_01_q09_b",
+              "text": "Look for"
+            },
+            {
+              "optionId": "kanlica_01_q09_c",
+              "text": "Don’t worry"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_01_15",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert sağdaki otoparka park eder.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Let’s go to the square!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

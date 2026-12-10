@@ -1,0 +1,362 @@
+{
+  "lessonId": "polonezkoy_03",
+  "lessonName": "Polonezköy 3 — Who Plays the Drums?",
+  "completionMessage": "POLONEZKÖY 3 COMPLETE\n\nNext: My Favourite Instrument",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Konserden önce Amina, dergi yazısı için programdan grubun müzisyenlerini okur.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Here’s the programme. Now, the musicians!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "582",
+            "english": "pianist",
+            "turkish": "piyanist"
+          },
+          {
+            "pairId": "580",
+            "english": "keyboard player",
+            "turkish": "klavyeci"
+          },
+          {
+            "pairId": "574",
+            "english": "acoustic guitarist",
+            "turkish": "akustik gitarist"
+          },
+          {
+            "pairId": "576",
+            "english": "bass guitarist",
+            "turkish": "bas gitarist"
+          },
+          {
+            "pairId": "577",
+            "english": "drummer",
+            "turkish": "davulcu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_02",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "A _____ plays the piano.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q01",
+          "blankSentence": "Amina: A ___ plays the piano.",
+          "correctAnswerId": "polonezkoy_03_q01_b",
+          "explanation": "Piyano çalan kişi pianist’tir.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q01_a",
+              "text": "drummer"
+            },
+            {
+              "optionId": "polonezkoy_03_q01_b",
+              "text": "pianist"
+            },
+            {
+              "optionId": "polonezkoy_03_q01_c",
+              "text": "bass guitarist"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_03",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And a _____ plays the drums.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q02",
+          "blankSentence": "Amina: And a ___ plays the drums.",
+          "correctAnswerId": "polonezkoy_03_q02_a",
+          "explanation": "Davul çalan kişi drummer’dır.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q02_a",
+              "text": "drummer"
+            },
+            {
+              "optionId": "polonezkoy_03_q02_b",
+              "text": "pianist"
+            },
+            {
+              "optionId": "polonezkoy_03_q02_c",
+              "text": "keyboard player"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_04",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "The bass guitarist is the singer too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q03",
+          "blankSentence": "Amina: The bass guitarist is the singer too.",
+          "correctAnswerId": "polonezkoy_03_q03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q03_a",
+              "text": "Akustik gitarist aynı zamanda şarkıcı."
+            },
+            {
+              "optionId": "polonezkoy_03_q03_b",
+              "text": "Bas gitarist aynı zamanda şarkıcı."
+            },
+            {
+              "optionId": "polonezkoy_03_q03_c",
+              "text": "Bas gitarist aynı zamanda davulcu."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_05",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Who plays the keyboard?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Programda klavyeyi Tomasz’ın çaldığı yazıyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q04",
+          "blankSentence": "Amina: Who plays the keyboard?",
+          "correctAnswerId": "polonezkoy_03_q04_c",
+          "explanation": "Programda klavyeyi Tomasz’ın çaldığı yazıyor.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q04_a",
+              "text": "Tomasz is the drummer."
+            },
+            {
+              "optionId": "polonezkoy_03_q04_b",
+              "text": "Tomasz is the pianist."
+            },
+            {
+              "optionId": "polonezkoy_03_q04_c",
+              "text": "Tomasz is the keyboard player."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Tomasz is the keyboard player.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "588",
+            "english": "violinist",
+            "turkish": "kemancı"
+          },
+          {
+            "pairId": "586",
+            "english": "trumpeter",
+            "turkish": "trompetçi"
+          },
+          {
+            "pairId": "584",
+            "english": "saxophonist",
+            "turkish": "saksafoncu"
+          },
+          {
+            "pairId": "polonezkoy_03_accordionist",
+            "english": "accordionist",
+            "turkish": "akordeoncu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_07",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "A _____ plays the violin.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q05",
+          "blankSentence": "Amina: A ___ plays the violin.",
+          "correctAnswerId": "polonezkoy_03_q05_b",
+          "explanation": "Keman çalan kişi violinist’tir.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q05_a",
+              "text": "trumpeter"
+            },
+            {
+              "optionId": "polonezkoy_03_q05_b",
+              "text": "violinist"
+            },
+            {
+              "optionId": "polonezkoy_03_q05_c",
+              "text": "saxophonist"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_08",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "The trumpeter and the saxophonist are brothers.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q06",
+          "blankSentence": "Amina: The trumpeter and the saxophonist are brothers.",
+          "correctAnswerId": "polonezkoy_03_q06_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q06_a",
+              "text": "Trompetçi ve saksafoncu kardeş."
+            },
+            {
+              "optionId": "polonezkoy_03_q06_b",
+              "text": "Trompetçi ve kemancı kardeş."
+            },
+            {
+              "optionId": "polonezkoy_03_q06_c",
+              "text": "Akordeoncu ve saksafoncu kardeş."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_09",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Programa göre grubun akordeoncusu 70 yaşında.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "The _____ is seventy!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy3_q07",
+          "blankSentence": "James: The ___ is seventy!",
+          "correctAnswerId": "polonezkoy_03_q07_c",
+          "explanation": "Programa göre grubun akordeoncusu 70 yaşında.",
+          "options": [
+            {
+              "optionId": "polonezkoy_03_q07_a",
+              "text": "violinist"
+            },
+            {
+              "optionId": "polonezkoy_03_q07_b",
+              "text": "pianist"
+            },
+            {
+              "optionId": "polonezkoy_03_q07_c",
+              "text": "accordionist"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_03_10",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Shh! The concert is starting!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Wow!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "lessonId": "kanlica_04",
+  "lessonName": "Kanlıca 4 — Wait for Me!",
+  "completionMessage": "KANLICA SQUARE COMPLETE\n\nNext: Polonezköy Amfi Tiyatrosu",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yağmur Kanlıca’ya da geldi. Üçü çay bahçesinin tentesinin altında yağmurun dinmesini bekliyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Oh no, it’s raining!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "We can wait here. First, some words!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "464",
+            "english": "wait for",
+            "turkish": "beklemek"
+          },
+          {
+            "pairId": "456",
+            "english": "send",
+            "turkish": "göndermek"
+          },
+          {
+            "pairId": "440",
+            "english": "call",
+            "turkish": "(telefonla) aramak"
+          },
+          {
+            "pairId": "461",
+            "english": "tell",
+            "turkish": "söylemek / anlatmak"
+          },
+          {
+            "pairId": "447",
+            "english": "help",
+            "turkish": "yardım etmek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yağmur çok kuvvetli. Üçü tentenin altında güneşin çıkmasını bekliyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s _____ the sun.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q01",
+          "blankSentence": "Mert: Let’s ___ the sun.",
+          "correctAnswerId": "kanlica_04_q01_b",
+          "explanation": "Yağmur çok kuvvetli. Üçü tentenin altında güneşin çıkmasını bekliyor.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q01_a",
+              "text": "send"
+            },
+            {
+              "optionId": "kanlica_04_q01_b",
+              "text": "wait for"
+            },
+            {
+              "optionId": "kanlica_04_q01_c",
+              "text": "tell"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_03",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I want to send my photos to the magazine today.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q02",
+          "blankSentence": "Amina: I want to send my photos to the magazine today.",
+          "correctAnswerId": "kanlica_04_q02_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q02_a",
+              "text": "Fotoğraflarımı bugün James’e göndermek istiyorum."
+            },
+            {
+              "optionId": "kanlica_04_q02_b",
+              "text": "Fotoğraflarımı bugün dergide görmek istiyorum."
+            },
+            {
+              "optionId": "kanlica_04_q02_c",
+              "text": "Fotoğraflarımı bugün dergiye göndermek istiyorum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James, Boston’daki annesini bu akşam telefonla aramak istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "I want to _____ my mother tonight.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q03",
+          "blankSentence": "James: I want to ___ my mother tonight.",
+          "correctAnswerId": "kanlica_04_q03_a",
+          "explanation": "James, Boston’daki annesini bu akşam telefonla aramak istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q03_a",
+              "text": "call"
+            },
+            {
+              "optionId": "kanlica_04_q03_b",
+              "text": "send"
+            },
+            {
+              "optionId": "kanlica_04_q03_c",
+              "text": "find"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_05",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Tell your mother about Kanlıca!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q04",
+          "blankSentence": "Amina: Tell your mother about Kanlıca!",
+          "correctAnswerId": "kanlica_04_q04_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q04_a",
+              "text": "Annene Kanlıca’nın fotoğrafını gönder!"
+            },
+            {
+              "optionId": "kanlica_04_q04_b",
+              "text": "Annene Kanlıca’yı anlat!"
+            },
+            {
+              "optionId": "kanlica_04_q04_c",
+              "text": "Anneni Kanlıca’dan ara!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Amina, makalesi için Mert’ten bilgi almak istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Mert, you live here. Can you _____ me with my article?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q05",
+          "blankSentence": "Amina: Mert, you live here. Can you ___ me with my article?",
+          "correctAnswerId": "kanlica_04_q05_c",
+          "explanation": "Amina, makalesi için Mert’ten bilgi almak istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q05_a",
+              "text": "tell"
+            },
+            {
+              "optionId": "kanlica_04_q05_b",
+              "text": "call"
+            },
+            {
+              "optionId": "kanlica_04_q05_c",
+              "text": "help"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Sure!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yağmur dinmez.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And we don’t have umbrellas!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_04_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "444",
+            "english": "forget",
+            "turkish": "unutmak"
+          },
+          {
+            "pairId": "453",
+            "english": "remember",
+            "turkish": "hatırlamak"
+          },
+          {
+            "pairId": "454",
+            "english": "run",
+            "turkish": "koşmak"
+          },
+          {
+            "pairId": "562",
+            "english": "leave",
+            "turkish": "bırakmak / ayrılmak"
+          },
+          {
+            "pairId": "291",
+            "english": "look for",
+            "turkish": "aramak (bulmaya çalışmak)"
+          },
+          {
+            "pairId": "443",
+            "english": "find",
+            "turkish": "bulmak"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Üçünün de yanında şemsiye yok.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Next time, let’s not _____ our umbrellas!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q06",
+          "blankSentence": "Amina: Next time, let’s not ___ our umbrellas!",
+          "correctAnswerId": "kanlica_04_q06_b",
+          "explanation": "Üçünün de yanında şemsiye yok.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q06_a",
+              "text": "remember"
+            },
+            {
+              "optionId": "kanlica_04_q06_b",
+              "text": "forget"
+            },
+            {
+              "optionId": "kanlica_04_q06_c",
+              "text": "find"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_09",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Yağmur dinmiyor. Mert arabaya koşarak gitmek istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s _____ to the car!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q07",
+          "blankSentence": "Mert: Let’s ___ to the car!",
+          "correctAnswerId": "kanlica_04_q07_c",
+          "explanation": "Yağmur dinmiyor. Mert arabaya koşarak gitmek istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q07_a",
+              "text": "swim"
+            },
+            {
+              "optionId": "kanlica_04_q07_b",
+              "text": "sing"
+            },
+            {
+              "optionId": "kanlica_04_q07_c",
+              "text": "run"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_10",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina kalkar ama çantası sandalyenin üzerinde kalır.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Amina, don’t leave your bag!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q08",
+          "blankSentence": "Mert: Amina, don’t leave your bag!",
+          "correctAnswerId": "kanlica_04_q08_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q08_a",
+              "text": "Amina, çantanı bırakma!"
+            },
+            {
+              "optionId": "kanlica_04_q08_b",
+              "text": "Amina, şemsiyeni bırakma!"
+            },
+            {
+              "optionId": "kanlica_04_q08_c",
+              "text": "Amina, çantanı açma!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_11",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Thanks!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_12",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert birden durur.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Wait! Where’s the car? I don’t remember!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q09",
+          "blankSentence": "Mert: Wait! Where’s the car? I don’t remember!",
+          "correctAnswerId": "kanlica_04_q09_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q09_a",
+              "text": "Dur! Araba nerede? Bilmiyorum!"
+            },
+            {
+              "optionId": "kanlica_04_q09_b",
+              "text": "Dur! Araba nerede? Hatırlamıyorum!"
+            },
+            {
+              "optionId": "kanlica_04_q09_c",
+              "text": "Dur! Araba nerede? Göremiyorum!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James, arabayı birlikte aramayı öneriyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q10",
+          "blankSentence": "James, arabayı birlikte aramayı öneriyor.",
+          "correctAnswerId": "kanlica_04_q10_c",
+          "explanation": "James, arabayı birlikte aramayı öneriyor.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q10_a",
+              "text": "Don’t worry. Let’s wait for it."
+            },
+            {
+              "optionId": "kanlica_04_q10_b",
+              "text": "Don’t worry. Let’s leave it."
+            },
+            {
+              "optionId": "kanlica_04_q10_c",
+              "text": "Don’t worry. Let’s look for it."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_14",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Don’t worry. Let’s look for it.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_15",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yağmurda arabayı bulmak zor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "It’s difficult to _____ a car in the rain!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica4_q11",
+          "blankSentence": "Amina: It’s difficult to ___ a car in the rain!",
+          "correctAnswerId": "kanlica_04_q11_b",
+          "explanation": "Yağmurda arabayı bulmak zor.",
+          "options": [
+            {
+              "optionId": "kanlica_04_q11_a",
+              "text": "forget"
+            },
+            {
+              "optionId": "kanlica_04_q11_b",
+              "text": "find"
+            },
+            {
+              "optionId": "kanlica_04_q11_c",
+              "text": "leave"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_04_16",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Look! It’s on the right!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes! Thanks, James!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Üçü koşarak arabaya gider.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Kanlıca is great. Thanks, Mert!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "You’re welcome!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

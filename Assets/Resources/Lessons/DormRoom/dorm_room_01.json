@@ -1,0 +1,631 @@
+{
+  "lessonId": "dorm_room_01",
+  "lessonName": "Dorm Room 1 — My Family",
+  "completionMessage": "DORM ROOM 1 COMPLETE\n\nNext: My Day",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Akşam Mert, James’in yurt odasına gelir. İkisinin de Priya’ya İngilizce bir soy ağacı ödevi teslim etmesi gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Hi, James! Is your homework for Priya ready?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "No. I need help with my family tree.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Let’s do it together. First, the words for your close family.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "386",
+            "english": "parents",
+            "turkish": "anne ve baba"
+          },
+          {
+            "pairId": "380",
+            "english": "father",
+            "turkish": "baba"
+          },
+          {
+            "pairId": "389",
+            "english": "stepfather",
+            "turkish": "üvey baba"
+          },
+          {
+            "pairId": "375",
+            "english": "brother",
+            "turkish": "erkek kardeş"
+          },
+          {
+            "pairId": "387",
+            "english": "sister",
+            "turkish": "kız kardeş"
+          },
+          {
+            "pairId": "377",
+            "english": "children",
+            "turkish": "çocuklar"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_02",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Who is Mark?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Mark, James’in annesinin şimdiki eşidir. James’in babası David’dir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Mark is my _____. He’s my mother’s husband.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q01",
+          "blankSentence": "James: Mark is my ___. He’s my mother’s husband.",
+          "correctAnswerId": "dorm_room_01_q01_b",
+          "explanation": "Mark, James’in annesinin şimdiki eşidir. James’in babası David’dir.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q01_a",
+              "text": "father"
+            },
+            {
+              "optionId": "dorm_room_01_q01_b",
+              "text": "stepfather"
+            },
+            {
+              "optionId": "dorm_room_01_q01_c",
+              "text": "brother"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My father, David, lives in Chicago.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_04",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My mother and Mark live in Boston. My parents are divorced.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q02",
+          "blankSentence": "James: My mother and Mark live in Boston. My parents are divorced.",
+          "correctAnswerId": "dorm_room_01_q02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q02_a",
+              "text": "Kardeşlerim boşanmış."
+            },
+            {
+              "optionId": "dorm_room_01_q02_b",
+              "text": "Annemle babam boşanmış."
+            },
+            {
+              "optionId": "dorm_room_01_q02_c",
+              "text": "Çocuklarım boşanmış."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_05",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Do you have a brother or a sister?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James’in bir kız kardeşi (Emma) ve bir erkek kardeşi (Ben) vardır.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q03",
+          "blankSentence": "Mert: Do you have a brother or a sister?",
+          "correctAnswerId": "dorm_room_01_q03_b",
+          "explanation": "James’in bir kız kardeşi (Emma) ve bir erkek kardeşi (Ben) vardır.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q03_a",
+              "text": "I have two sisters."
+            },
+            {
+              "optionId": "dorm_room_01_q03_b",
+              "text": "I have a sister and a brother."
+            },
+            {
+              "optionId": "dorm_room_01_q03_c",
+              "text": "I don’t have a brother."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_06",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I have a sister and a brother.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "And my sister Emma has two children.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "Now the big family!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "381",
+            "english": "grandfather",
+            "turkish": "dede"
+          },
+          {
+            "pairId": "382",
+            "english": "grandmother",
+            "turkish": "büyükanne"
+          },
+          {
+            "pairId": "390",
+            "english": "uncle",
+            "turkish": "amca / dayı"
+          },
+          {
+            "pairId": "374",
+            "english": "aunt",
+            "turkish": "teyze / hala"
+          },
+          {
+            "pairId": "378",
+            "english": "cousin",
+            "turkish": "kuzen"
+          },
+          {
+            "pairId": "391",
+            "english": "wife",
+            "turkish": "eş (kadın)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_07",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Who is Rose?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Rose, James’in annesinin annesidir.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q04",
+          "blankSentence": "Mert: Who is Rose?",
+          "correctAnswerId": "dorm_room_01_q04_c",
+          "explanation": "Rose, James’in annesinin annesidir.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q04_a",
+              "text": "She’s my cousin."
+            },
+            {
+              "optionId": "dorm_room_01_q04_b",
+              "text": "She’s my aunt."
+            },
+            {
+              "optionId": "dorm_room_01_q04_c",
+              "text": "She’s my grandmother."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_08",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "She’s my grandmother.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "And George is my grandfather.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_09",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Peter is my mother’s brother. He’s my _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q05",
+          "blankSentence": "James: Peter is my mother’s brother. He’s my ___.",
+          "correctAnswerId": "dorm_room_01_q05_a",
+          "explanation": "Annesinin erkek kardeşi James’in dayısıdır: uncle.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q05_a",
+              "text": "uncle"
+            },
+            {
+              "optionId": "dorm_room_01_q05_b",
+              "text": "cousin"
+            },
+            {
+              "optionId": "dorm_room_01_q05_c",
+              "text": "grandfather"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Lily is my cousin.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q06",
+          "blankSentence": "James: Lily is my cousin.",
+          "correctAnswerId": "dorm_room_01_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q06_a",
+              "text": "Lily benim teyzem."
+            },
+            {
+              "optionId": "dorm_room_01_q06_b",
+              "text": "Lily benim kuzenim."
+            },
+            {
+              "optionId": "dorm_room_01_q06_c",
+              "text": "Lily benim büyükannem."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_11",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "And Emma’s family?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "dorm_room_01_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "388",
+            "english": "son",
+            "turkish": "oğul"
+          },
+          {
+            "pairId": "379",
+            "english": "daughter",
+            "turkish": "kız (evlat)"
+          },
+          {
+            "pairId": "384",
+            "english": "nephew",
+            "turkish": "erkek yeğen"
+          },
+          {
+            "pairId": "385",
+            "english": "niece",
+            "turkish": "kız yeğen"
+          },
+          {
+            "pairId": "376",
+            "english": "brother-in-law",
+            "turkish": "enişte"
+          },
+          {
+            "pairId": "383",
+            "english": "mother-in-law",
+            "turkish": "kayınvalide"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_12",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Leo is Emma’s _____.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Leo, Emma’nın oğludur.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q07",
+          "blankSentence": "James: Leo is Emma’s ___.",
+          "correctAnswerId": "dorm_room_01_q07_c",
+          "explanation": "Leo, Emma’nın oğludur.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q07_a",
+              "text": "daughter"
+            },
+            {
+              "optionId": "dorm_room_01_q07_b",
+              "text": "nephew"
+            },
+            {
+              "optionId": "dorm_room_01_q07_c",
+              "text": "son"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "He’s my nephew. And Lily is Peter’s daughter.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_14",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And Mia is my _____.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Mia, Emma’nın kızıdır.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q08",
+          "blankSentence": "James: And Mia is my ___.",
+          "correctAnswerId": "dorm_room_01_q08_a",
+          "explanation": "Mia, Emma’nın kızıdır.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q08_a",
+              "text": "niece"
+            },
+            {
+              "optionId": "dorm_room_01_q08_b",
+              "text": "nephew"
+            },
+            {
+              "optionId": "dorm_room_01_q08_c",
+              "text": "daughter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_15",
+        "turns": [
+          {
+            "speaker": "Mert",
+            "text": "Who is Tom?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Tom, Emma’nın eşidir.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q09",
+          "blankSentence": "Mert: Who is Tom?",
+          "correctAnswerId": "dorm_room_01_q09_b",
+          "explanation": "Tom, Emma’nın eşidir.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q09_a",
+              "text": "He’s my stepfather."
+            },
+            {
+              "optionId": "dorm_room_01_q09_b",
+              "text": "He’s my brother-in-law."
+            },
+            {
+              "optionId": "dorm_room_01_q09_c",
+              "text": "He’s my cousin."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_16",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "He’s my brother-in-law.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "And my mother is Tom’s mother-in-law!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "dormroom1_q10",
+          "blankSentence": "James: And my mother is Tom’s mother-in-law!",
+          "correctAnswerId": "dorm_room_01_q10_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "dorm_room_01_q10_a",
+              "text": "Ve annem Tom’un teyzesi!"
+            },
+            {
+              "optionId": "dorm_room_01_q10_b",
+              "text": "Ve annem Tom’un büyükannesi!"
+            },
+            {
+              "optionId": "dorm_room_01_q10_c",
+              "text": "Ve annem Tom’un kayınvalidesi!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "dorm_room_01_18",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "My homework is ready. Thanks, Mert!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert",
+            "text": "You’re welcome. See you in class.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -9,12 +9,12 @@
         "exchangeId": "lost_property_01_01",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999>",
             "text": "James ve Amina ofisin kapısından girer. James çantasını hâlâ bulamıyor.",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "James, where is your bag?",
             "audioFile": ""
           }
@@ -47,12 +47,12 @@
         "exchangeId": "lost_property_01_02",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "I don’t know.",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "OK. Let’s ask here.",
             "audioFile": ""
           }
@@ -65,7 +65,7 @@
         "exchangeId": "lost_property_01_03",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Saat 16.00. James ofise girer ve görevliyi selamlar.",
             "audioFile": ""
           }
@@ -98,12 +98,12 @@
         "exchangeId": "lost_property_01_04",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Good afternoon.",
             "audioFile": ""
           },
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "Good afternoon. I’m Hakan.",
             "audioFile": ""
           }
@@ -143,12 +143,12 @@
         "exchangeId": "lost_property_01_06",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "Can you help me, please?",
             "audioFile": ""
           },
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "Of course. What’s the problem?",
             "audioFile": ""
           }
@@ -161,7 +161,7 @@
         "exchangeId": "lost_property_01_07",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "I lost my _____.",
             "audioFile": ""
           }
@@ -194,17 +194,17 @@
         "exchangeId": "lost_property_01_08",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "OK. What’s in your bag?",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "I’m not sure how to say it in English.",
             "audioFile": ""
           },
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "That’s OK. People lose a lot of things. Let’s look at them.",
             "audioFile": ""
           }
@@ -217,7 +217,7 @@
         "exchangeId": "lost_property_01_09",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "First, things for money and cards.",
             "audioFile": ""
           }
@@ -270,7 +270,7 @@
         "exchangeId": "lost_property_01_10",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "People often lose these.",
             "audioFile": ""
           }
@@ -323,7 +323,7 @@
         "exchangeId": "lost_property_01_11",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "And these.",
             "audioFile": ""
           }
@@ -376,12 +376,12 @@
         "exchangeId": "lost_property_01_12",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "Now tell me. What’s in your bag?",
             "audioFile": ""
           },
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "Show me on the poster.",
             "audioFile": ""
           }
@@ -394,7 +394,7 @@
         "exchangeId": "lost_property_01_13",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "My wallet.",
             "audioFile": ""
           }
@@ -425,7 +425,7 @@
         "exchangeId": "lost_property_01_14",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "My earphones.",
             "audioFile": ""
           }
@@ -456,7 +456,7 @@
         "exchangeId": "lost_property_01_15",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "My charger.",
             "audioFile": ""
           }
@@ -487,7 +487,7 @@
         "exchangeId": "lost_property_01_16",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "And my key.",
             "audioFile": ""
           }
@@ -518,12 +518,12 @@
         "exchangeId": "lost_property_01_17",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "And your phone? Is it in the bag?",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "James ceplerine bakar. Telefonu yoktur.",
             "audioFile": ""
           }
@@ -556,12 +556,12 @@
         "exchangeId": "lost_property_01_18",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "No… I don’t know!",
             "audioFile": ""
           },
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "Don’t worry. Sometimes people bring phones here.",
             "audioFile": ""
           }
@@ -574,12 +574,12 @@
         "exchangeId": "lost_property_01_19",
         "turns": [
           {
-            "speaker": "Hakan",
+            "speaker": "Hakan<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Hakan\">",
             "text": "We have a lot of bags. Can you describe yours?",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Hakan\" color=#999999>",
             "text": "I’ll try.",
             "audioFile": ""
           }

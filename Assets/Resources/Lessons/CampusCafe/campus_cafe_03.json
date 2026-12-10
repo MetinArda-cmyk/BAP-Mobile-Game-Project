@@ -9,12 +9,12 @@
         "exchangeId": "campus_cafe_03_01",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999>",
             "text": "Birkaç hafta geçti. James ve Amina her zamanki masalarına oturur. Mert onları görünce masaya gelir.",
             "audioFile": ""
           },
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "Hi, James! Your usual?",
             "audioFile": ""
           }
@@ -47,7 +47,7 @@
         "exchangeId": "campus_cafe_03_02",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "James her zaman bir kahve ve bir sandviç alır.",
             "audioFile": ""
           }
@@ -80,7 +80,7 @@
         "exchangeId": "campus_cafe_03_03",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Yes. Can I have a coffee and a sandwich, please?",
             "audioFile": ""
           }
@@ -93,7 +93,7 @@
         "exchangeId": "campus_cafe_03_04",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "That’s seventy-two lira.",
             "audioFile": ""
           }
@@ -126,12 +126,12 @@
         "exchangeId": "campus_cafe_03_05",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "Do you need a receipt?",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "James’in fişe ihtiyacı yok.",
             "audioFile": ""
           }
@@ -164,22 +164,22 @@
         "exchangeId": "campus_cafe_03_06",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "No, thanks.",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Mert molasında James ve Amina’nın masasına gelir.",
             "audioFile": ""
           },
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "What do you do in your free time?",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Hmm… Let’s check some words first.",
             "audioFile": ""
           }
@@ -232,7 +232,7 @@
         "exchangeId": "campus_cafe_03_07",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "I play football on Saturday.",
             "audioFile": ""
           }
@@ -265,12 +265,12 @@
         "exchangeId": "campus_cafe_03_08",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "James her gün ucuz kulaklığıyla müzik dinler.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "I _____ to music every day.",
             "audioFile": ""
           }
@@ -303,12 +303,12 @@
         "exchangeId": "campus_cafe_03_09",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "With your cheap earphones?",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Yes!",
             "audioFile": ""
           }
@@ -321,7 +321,7 @@
         "exchangeId": "campus_cafe_03_10",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "I _____ books in English.",
             "audioFile": ""
           }
@@ -354,7 +354,7 @@
         "exchangeId": "campus_cafe_03_11",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "And I _____ films in English.",
             "audioFile": ""
           }
@@ -387,12 +387,12 @@
         "exchangeId": "campus_cafe_03_12",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "Do you cook, James?",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "James yalnızca makarna yapabiliyor.",
             "audioFile": ""
           }
@@ -425,7 +425,7 @@
         "exchangeId": "campus_cafe_03_13",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Yes, I cook pasta.",
             "audioFile": ""
           }
@@ -438,12 +438,12 @@
         "exchangeId": "campus_cafe_03_14",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Mert önlüğünü gösterir.",
             "audioFile": ""
           },
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "I wear this at work.",
             "audioFile": ""
           }
@@ -476,12 +476,12 @@
         "exchangeId": "campus_cafe_03_15",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "And I eat pizza every day!",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Every day? Let’s check these words.",
             "audioFile": ""
           }
@@ -519,17 +519,17 @@
         "exchangeId": "campus_cafe_03_16",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "And I drink a lot of coffee.",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "James de her gün kahve içiyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "I _____ coffee every day too.",
             "audioFile": ""
           }
@@ -562,12 +562,12 @@
         "exchangeId": "campus_cafe_03_17",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Mert, James’e ve Amina’ya döner.",
             "audioFile": ""
           },
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "Do you want to go out sometime? There’s a nice place in Kanlıca.",
             "audioFile": ""
           }
@@ -600,7 +600,7 @@
         "exchangeId": "campus_cafe_03_18",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "James daveti kabul etmek istiyor.",
             "audioFile": ""
           }
@@ -633,17 +633,17 @@
         "exchangeId": "campus_cafe_03_19",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Mert\" color=#999999>",
             "text": "Sure!",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Me too!",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "This café is great.",
             "audioFile": ""
           }

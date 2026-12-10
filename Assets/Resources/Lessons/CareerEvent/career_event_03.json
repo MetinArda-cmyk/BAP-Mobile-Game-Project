@@ -9,7 +9,7 @@
         "exchangeId": "career_event_03_01",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999>",
             "text": "Mert mühendislik standının önünde duruyor; üzerinde kafe önlüğü yok. James, Mert’e kafedeki işinin nasıl gittiğini sormak istiyor.",
             "audioFile": ""
           }
@@ -42,12 +42,12 @@
         "exchangeId": "career_event_03_02",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\">",
             "text": "How’s the job?",
             "audioFile": ""
           },
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "Good! But it’s my break. Today I’m here for engineering.",
             "audioFile": ""
           }
@@ -60,12 +60,12 @@
         "exchangeId": "career_event_03_03",
         "turns": [
           {
-            "speaker": "Mert",
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Mert\">",
             "text": "This is Zeynep. She studied here at Beykoz University.",
             "audioFile": ""
           },
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "Hi! I’m working as an engineer now.",
             "audioFile": ""
           }
@@ -98,7 +98,7 @@
         "exchangeId": "career_event_03_04",
         "turns": [
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "We make and build things. Let’s look at some jobs.",
             "audioFile": ""
           }
@@ -141,7 +141,7 @@
         "exchangeId": "career_event_03_05",
         "turns": [
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "Builders work on new buildings.",
             "audioFile": ""
           }
@@ -172,7 +172,7 @@
         "exchangeId": "career_event_03_06",
         "turns": [
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "And this is our factory.",
             "audioFile": ""
           }
@@ -203,7 +203,7 @@
         "exchangeId": "career_event_03_07",
         "turns": [
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "An _____ draws the buildings.",
             "audioFile": ""
           }
@@ -236,7 +236,7 @@
         "exchangeId": "career_event_03_08",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\" color=#999999>",
             "text": "James, Zeynep’in hangi şirkette çalıştığını soruyor.",
             "audioFile": ""
           }
@@ -269,17 +269,17 @@
         "exchangeId": "career_event_03_09",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Zeynep\" color=#999999>",
             "text": "Which company do you work for?",
             "audioFile": ""
           },
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "BeykozTech. It’s a small company.",
             "audioFile": ""
           },
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "We have an office team too.",
             "audioFile": ""
           }
@@ -327,7 +327,7 @@
         "exchangeId": "career_event_03_10",
         "turns": [
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "Our accountant works with numbers.",
             "audioFile": ""
           }
@@ -360,7 +360,7 @@
         "exchangeId": "career_event_03_11",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Hakan works in the Lost Property Office. He’s an administrator.",
             "audioFile": ""
           }
@@ -393,7 +393,7 @@
         "exchangeId": "career_event_03_12",
         "turns": [
           {
-            "speaker": "Zeynep",
+            "speaker": "Zeynep<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Zeynep\">",
             "text": "My friend Burak is the boss of a bank. He’s a _____.",
             "audioFile": ""
           }
@@ -426,12 +426,12 @@
         "exchangeId": "career_event_03_13",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "And me? I’m working as a journalist for the university magazine!",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "James, Amina’nın bir işi olduğunu bilmiyordu.",
             "audioFile": ""
           }
@@ -464,22 +464,22 @@
         "exchangeId": "career_event_03_14",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Really?",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Yes! Can I ask you some questions for the magazine?",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Sure!",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Great. But first, let’s go to the stage. There’s a game!",
             "audioFile": ""
           }

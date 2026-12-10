@@ -1,0 +1,443 @@
+{
+  "lessonId": "events_office_01",
+  "lessonName": "Events 1 — January, February, March",
+  "completionMessage": "EVENTS 1 COMPLETE\n\nNext: What’s the Date?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Aralık sonu. Priya, Etkinlik Ofisi’nde İngilizce Kulübü’nün ocak, şubat ve mart etkinliklerini planlıyor. James ve Mert ona yardım ediyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "Hello, James! Hello, Mert! Thank you for your help.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "We need dates for the English Club events.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "OK! First, the months.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "events_office_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "532",
+            "english": "January",
+            "turkish": "Ocak"
+          },
+          {
+            "pairId": "533",
+            "english": "February",
+            "turkish": "Şubat"
+          },
+          {
+            "pairId": "534",
+            "english": "March",
+            "turkish": "Mart"
+          },
+          {
+            "pairId": "535",
+            "english": "first",
+            "turkish": "birinci"
+          },
+          {
+            "pairId": "536",
+            "english": "second",
+            "turkish": "ikinci"
+          },
+          {
+            "pairId": "537",
+            "english": "third",
+            "turkish": "üçüncü"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_02",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "January is the first month of the year.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q01",
+          "blankSentence": "Priya: January is the first month of the year.",
+          "correctAnswerId": "events_office_01_q01_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_01_q01_a",
+              "text": "Ocak, yılın ilk ayıdır."
+            },
+            {
+              "optionId": "events_office_01_q01_b",
+              "text": "Şubat, yılın ilk ayıdır."
+            },
+            {
+              "optionId": "events_office_01_q01_c",
+              "text": "Ocak, yılın ikinci ayıdır."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_03",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "February is the _____ month.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q02",
+          "blankSentence": "Mert: February is the ___ month.",
+          "correctAnswerId": "events_office_01_q02_b",
+          "explanation": "Şubat yılın ikinci ayıdır: second.",
+          "options": [
+            {
+              "optionId": "events_office_01_q02_a",
+              "text": "first"
+            },
+            {
+              "optionId": "events_office_01_q02_b",
+              "text": "second"
+            },
+            {
+              "optionId": "events_office_01_q02_c",
+              "text": "third"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_04",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And March?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mart, yılın üçüncü ayıdır.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q03",
+          "blankSentence": "Mert: And March?",
+          "correctAnswerId": "events_office_01_q03_c",
+          "explanation": "Mart, yılın üçüncü ayıdır.",
+          "options": [
+            {
+              "optionId": "events_office_01_q03_a",
+              "text": "It’s the first month."
+            },
+            {
+              "optionId": "events_office_01_q03_b",
+              "text": "It’s the second month."
+            },
+            {
+              "optionId": "events_office_01_q03_c",
+              "text": "It’s the third month."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s the third month.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "Now, the dates. In English, we say “the first of January”.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "events_office_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "538",
+            "english": "fourth",
+            "turkish": "dördüncü"
+          },
+          {
+            "pairId": "539",
+            "english": "fifth",
+            "turkish": "beşinci"
+          },
+          {
+            "pairId": "540",
+            "english": "sixth",
+            "turkish": "altıncı"
+          },
+          {
+            "pairId": "541",
+            "english": "seventh",
+            "turkish": "yedinci"
+          },
+          {
+            "pairId": "542",
+            "english": "eighth",
+            "turkish": "sekizinci"
+          },
+          {
+            "pairId": "543",
+            "english": "ninth",
+            "turkish": "dokuzuncu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Bilgi yarışması gecesi 7 Ocak’ta.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The quiz night is on the _____ of January.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q04",
+          "blankSentence": "Priya: The quiz night is on the ___ of January.",
+          "correctAnswerId": "events_office_01_q04_b",
+          "explanation": "Bilgi yarışması gecesi 7 Ocak’ta.",
+          "options": [
+            {
+              "optionId": "events_office_01_q04_a",
+              "text": "fifth"
+            },
+            {
+              "optionId": "events_office_01_q04_b",
+              "text": "seventh"
+            },
+            {
+              "optionId": "events_office_01_q04_c",
+              "text": "ninth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_07",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The film night is on the fifth of February.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q05",
+          "blankSentence": "Priya: The film night is on the fifth of February.",
+          "correctAnswerId": "events_office_01_q05_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_01_q05_a",
+              "text": "Film gecesi 4 Şubat’ta."
+            },
+            {
+              "optionId": "events_office_01_q05_b",
+              "text": "Film gecesi 5 Şubat’ta."
+            },
+            {
+              "optionId": "events_office_01_q05_c",
+              "text": "Film gecesi 5 Mart’ta."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And the Kanlıca trip?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Priya’nın planına göre Kanlıca gezisi 8 Mart’ta.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q06",
+          "blankSentence": "Mert: And the Kanlıca trip?",
+          "correctAnswerId": "events_office_01_q06_b",
+          "explanation": "Priya’nın planına göre Kanlıca gezisi 8 Mart’ta.",
+          "options": [
+            {
+              "optionId": "events_office_01_q06_a",
+              "text": "It’s on the eighth of February."
+            },
+            {
+              "optionId": "events_office_01_q06_b",
+              "text": "It’s on the eighth of March."
+            },
+            {
+              "optionId": "events_office_01_q06_c",
+              "text": "It’s on the ninth of March."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s on the eighth of March.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "March? My birthday is the fourth of March!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q07",
+          "blankSentence": "Mert: March? My birthday is the fourth of March!",
+          "correctAnswerId": "events_office_01_q07_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_01_q07_a",
+              "text": "Doğum günüm 4 Mart."
+            },
+            {
+              "optionId": "events_office_01_q07_b",
+              "text": "Doğum günüm 4 Şubat."
+            },
+            {
+              "optionId": "events_office_01_q07_c",
+              "text": "Doğum günüm 6 Mart."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert’in kız kardeşinin doğum günü 9 Ocak.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And my sister’s birthday is the _____ of January.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events1_q08",
+          "blankSentence": "Mert: And my sister’s birthday is the ___ of January.",
+          "correctAnswerId": "events_office_01_q08_b",
+          "explanation": "Mert’in kız kardeşinin doğum günü 9 Ocak.",
+          "options": [
+            {
+              "optionId": "events_office_01_q08_a",
+              "text": "sixth"
+            },
+            {
+              "optionId": "events_office_01_q08_b",
+              "text": "ninth"
+            },
+            {
+              "optionId": "events_office_01_q08_c",
+              "text": "fourth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_01_12",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "Great work! See you tomorrow.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

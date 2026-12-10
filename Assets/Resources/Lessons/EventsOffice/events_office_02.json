@@ -1,0 +1,443 @@
+{
+  "lessonId": "events_office_02",
+  "lessonName": "Events 2 — What’s the Date?",
+  "completionMessage": "EVENTS 2 COMPLETE\n\nNext: What Time Is It?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Ertesi gün James ve Mert ofise geri gelir. Priya’nın yeni etkinlikleri var.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "More events, more dates!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And more numbers!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "events_office_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "544",
+            "english": "tenth",
+            "turkish": "onuncu"
+          },
+          {
+            "pairId": "545",
+            "english": "eleventh",
+            "turkish": "on birinci"
+          },
+          {
+            "pairId": "546",
+            "english": "twelfth",
+            "turkish": "on ikinci"
+          },
+          {
+            "pairId": "547",
+            "english": "thirteenth",
+            "turkish": "on üçüncü"
+          },
+          {
+            "pairId": "548",
+            "english": "fourteenth",
+            "turkish": "on dördüncü"
+          },
+          {
+            "pairId": "549",
+            "english": "twentieth",
+            "turkish": "yirminci"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_02",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The karaoke night is on the fourteenth of February.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q01",
+          "blankSentence": "Priya: The karaoke night is on the fourteenth of February.",
+          "correctAnswerId": "events_office_02_q01_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_02_q01_a",
+              "text": "Karaoke gecesi 13 Şubat’ta."
+            },
+            {
+              "optionId": "events_office_02_q01_b",
+              "text": "Karaoke gecesi 14 Mart’ta."
+            },
+            {
+              "optionId": "events_office_02_q01_c",
+              "text": "Karaoke gecesi 14 Şubat’ta."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Kitap kulübü 12 Ocak’ta.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The book club is on the _____ of January.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q02",
+          "blankSentence": "Priya: The book club is on the ___ of January.",
+          "correctAnswerId": "events_office_02_q02_b",
+          "explanation": "Kitap kulübü 12 Ocak’ta.",
+          "options": [
+            {
+              "optionId": "events_office_02_q02_a",
+              "text": "tenth"
+            },
+            {
+              "optionId": "events_office_02_q02_b",
+              "text": "twelfth"
+            },
+            {
+              "optionId": "events_office_02_q02_c",
+              "text": "twentieth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_04",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "Is the cooking day on the eleventh of March?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "James’in notlarına göre yemek günü 13 Mart’ta.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q03",
+          "blankSentence": "Priya: Is the cooking day on the eleventh of March?",
+          "correctAnswerId": "events_office_02_q03_b",
+          "explanation": "James’in notlarına göre yemek günü 13 Mart’ta.",
+          "options": [
+            {
+              "optionId": "events_office_02_q03_a",
+              "text": "Yes, it’s on the eleventh."
+            },
+            {
+              "optionId": "events_office_02_q03_b",
+              "text": "No, it’s on the thirteenth."
+            },
+            {
+              "optionId": "events_office_02_q03_c",
+              "text": "No, it’s on the thirtieth."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "No, it’s on the thirteenth.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Spor günü 20 Şubat’ta.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The sports day is on the _____ of February.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q04",
+          "blankSentence": "Mert: The sports day is on the ___ of February.",
+          "correctAnswerId": "events_office_02_q04_c",
+          "explanation": "Spor günü 20 Şubat’ta.",
+          "options": [
+            {
+              "optionId": "events_office_02_q04_a",
+              "text": "tenth"
+            },
+            {
+              "optionId": "events_office_02_q04_b",
+              "text": "twelfth"
+            },
+            {
+              "optionId": "events_office_02_q04_c",
+              "text": "twentieth"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "events_office_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "550",
+            "english": "twenty-first",
+            "turkish": "yirmi birinci"
+          },
+          {
+            "pairId": "551",
+            "english": "twenty-second",
+            "turkish": "yirmi ikinci"
+          },
+          {
+            "pairId": "552",
+            "english": "twenty-third",
+            "turkish": "yirmi üçüncü"
+          },
+          {
+            "pairId": "553",
+            "english": "twenty-fourth",
+            "turkish": "yirmi dördüncü"
+          },
+          {
+            "pairId": "554",
+            "english": "thirtieth",
+            "turkish": "otuzuncu"
+          },
+          {
+            "pairId": "555",
+            "english": "thirty-first",
+            "turkish": "otuz birinci"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_07",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The picnic in Polonezköy is on the twenty-second of March.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q05",
+          "blankSentence": "Priya: The picnic in Polonezköy is on the twenty-second of March.",
+          "correctAnswerId": "events_office_02_q05_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_02_q05_a",
+              "text": "Polonezköy pikniği 22 Mart’ta."
+            },
+            {
+              "optionId": "events_office_02_q05_b",
+              "text": "Polonezköy pikniği 23 Mart’ta."
+            },
+            {
+              "optionId": "events_office_02_q05_c",
+              "text": "Polonezköy pikniği 22 Şubat’ta."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Kulüp toplantısı ocak ayının son gününde, yani 31 Ocak’ta.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The club meeting is on the _____ of January.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q06",
+          "blankSentence": "Priya: The club meeting is on the ___ of January.",
+          "correctAnswerId": "events_office_02_q06_c",
+          "explanation": "Kulüp toplantısı ocak ayının son gününde, yani 31 Ocak’ta.",
+          "options": [
+            {
+              "optionId": "events_office_02_q06_a",
+              "text": "thirtieth"
+            },
+            {
+              "optionId": "events_office_02_q06_b",
+              "text": "twenty-first"
+            },
+            {
+              "optionId": "events_office_02_q06_c",
+              "text": "thirty-first"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_09",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "When is your birthday, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "James’in doğum günü 24 Şubat.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q07",
+          "blankSentence": "Priya: When is your birthday, James?",
+          "correctAnswerId": "events_office_02_q07_b",
+          "explanation": "James’in doğum günü 24 Şubat.",
+          "options": [
+            {
+              "optionId": "events_office_02_q07_a",
+              "text": "It’s the twenty-third of February."
+            },
+            {
+              "optionId": "events_office_02_q07_b",
+              "text": "It’s the twenty-fourth of February."
+            },
+            {
+              "optionId": "events_office_02_q07_c",
+              "text": "It’s the twenty-fourth of March."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_10",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "It’s the twenty-fourth of February.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "A birthday party at the English Club!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_11",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The second film night is on the twenty-third of March.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events2_q08",
+          "blankSentence": "Priya: The second film night is on the twenty-third of March.",
+          "correctAnswerId": "events_office_02_q08_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_02_q08_a",
+              "text": "İkinci film gecesi 21 Mart’ta."
+            },
+            {
+              "optionId": "events_office_02_q08_b",
+              "text": "İkinci film gecesi 23 Şubat’ta."
+            },
+            {
+              "optionId": "events_office_02_q08_c",
+              "text": "İkinci film gecesi 23 Mart’ta."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_02_12",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "All the dates are ready. Tomorrow, the times!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

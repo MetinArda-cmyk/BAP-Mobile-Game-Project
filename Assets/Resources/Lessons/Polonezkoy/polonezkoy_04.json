@@ -1,0 +1,586 @@
+{
+  "lessonId": "polonezkoy_04",
+  "lessonName": "Polonezköy 4 — My Favourite Instrument",
+  "completionMessage": "POLONEZKÖY AMPHITHEATRE COMPLETE\n\nNext: Beykoz Üniversitesi Etkinlik Ofisi",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Konser biter. Amina ve James çok keyifli.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "What a concert! Let’s talk about it. First, some words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "595",
+            "english": "love",
+            "turkish": "çok sevmek"
+          },
+          {
+            "pairId": "299",
+            "english": "like",
+            "turkish": "sevmek / hoşlanmak"
+          },
+          {
+            "pairId": "590",
+            "english": "don’t mind",
+            "turkish": "fark etmez / sorun değil"
+          },
+          {
+            "pairId": "593",
+            "english": "hate",
+            "turkish": "nefret etmek"
+          },
+          {
+            "pairId": "589",
+            "english": "favourite",
+            "turkish": "en sevilen / favori"
+          },
+          {
+            "pairId": "596",
+            "english": "least favourite",
+            "turkish": "en az sevilen"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_02",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Do you like the band?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James grubu çok sevdi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q01",
+          "blankSentence": "Amina: Do you like the band?",
+          "correctAnswerId": "polonezkoy_04_q01_b",
+          "explanation": "James grubu çok sevdi.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q01_a",
+              "text": "I don’t mind."
+            },
+            {
+              "optionId": "polonezkoy_04_q01_b",
+              "text": "Yes! I love this band!"
+            },
+            {
+              "optionId": "polonezkoy_04_q01_c",
+              "text": "No, I hate it."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes! I love this band!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_04",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina, James’e en sevdiği müzik aletini soruyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "What’s your _____ instrument?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q02",
+          "blankSentence": "Amina: What’s your ___ instrument?",
+          "correctAnswerId": "polonezkoy_04_q02_b",
+          "explanation": "Amina, James’e en sevdiği müzik aletini soruyor.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q02_a",
+              "text": "least favourite"
+            },
+            {
+              "optionId": "polonezkoy_04_q02_b",
+              "text": "favourite"
+            },
+            {
+              "optionId": "polonezkoy_04_q02_c",
+              "text": "hate"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_05",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "The saxophone!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "And some more words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_04_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "591",
+            "english": "good mood",
+            "turkish": "keyifli olmak / iyi ruh hâli"
+          },
+          {
+            "pairId": "597",
+            "english": "miserable",
+            "turkish": "iç karartıcı / berbat"
+          },
+          {
+            "pairId": "592",
+            "english": "hard",
+            "turkish": "zor"
+          },
+          {
+            "pairId": "598",
+            "english": "quite hot",
+            "turkish": "oldukça sıcak"
+          },
+          {
+            "pairId": "599",
+            "english": "really nice",
+            "turkish": "gerçekten güzel"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_06",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Everyone is in a good mood today!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q03",
+          "blankSentence": "Amina: Everyone is in a good mood today!",
+          "correctAnswerId": "polonezkoy_04_q03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q03_a",
+              "text": "Bugün herkes çok yorgun!"
+            },
+            {
+              "optionId": "polonezkoy_04_q03_b",
+              "text": "Bugün herkes çok keyifli!"
+            },
+            {
+              "optionId": "polonezkoy_04_q03_c",
+              "text": "Bugün herkes çok mutsuz!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_07",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina sıcak havayı sever; Mısır’da yazlar çok sıcaktır.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I love summer because it’s _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q04",
+          "blankSentence": "Amina: I love summer because it’s ___.",
+          "correctAnswerId": "polonezkoy_04_q04_c",
+          "explanation": "Amina sıcak havayı sever; Mısır’da yazlar çok sıcaktır.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q04_a",
+              "text": "miserable"
+            },
+            {
+              "optionId": "polonezkoy_04_q04_b",
+              "text": "hard"
+            },
+            {
+              "optionId": "polonezkoy_04_q04_c",
+              "text": "quite hot"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_08",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "My _____ season is winter. I hate cold weather!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q05",
+          "blankSentence": "Amina: My ___ season is winter. I hate cold weather!",
+          "correctAnswerId": "polonezkoy_04_q05_a",
+          "explanation": "Amina soğuk havadan nefret ediyor. Kış en sevmediği mevsim: least favourite.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q05_a",
+              "text": "least favourite"
+            },
+            {
+              "optionId": "polonezkoy_04_q05_b",
+              "text": "favourite"
+            },
+            {
+              "optionId": "polonezkoy_04_q05_c",
+              "text": "good mood"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_09",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And you, James? Do you like winter?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Kış James için sorun değil; Boston’da da kışlar soğuktur.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q06",
+          "blankSentence": "Amina: And you, James? Do you like winter?",
+          "correctAnswerId": "polonezkoy_04_q06_b",
+          "explanation": "Kış James için sorun değil; Boston’da da kışlar soğuktur.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q06_a",
+              "text": "I hate it!"
+            },
+            {
+              "optionId": "polonezkoy_04_q06_b",
+              "text": "I don’t mind it."
+            },
+            {
+              "optionId": "polonezkoy_04_q06_c",
+              "text": "I love it! It’s my favourite!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_10",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I don’t mind it.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_11",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Autumn is miserable because it’s cold.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q07",
+          "blankSentence": "Amina: Autumn is miserable because it’s cold.",
+          "correctAnswerId": "polonezkoy_04_q07_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q07_a",
+              "text": "Sonbahar güzel çünkü soğuk."
+            },
+            {
+              "optionId": "polonezkoy_04_q07_b",
+              "text": "Kış iç karartıcı çünkü soğuk."
+            },
+            {
+              "optionId": "polonezkoy_04_q07_c",
+              "text": "Sonbahar iç karartıcı çünkü soğuk."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_12",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Bugün hava güneşli ve güzel.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "But today is _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q08",
+          "blankSentence": "James: But today is ___!",
+          "correctAnswerId": "polonezkoy_04_q08_b",
+          "explanation": "Bugün hava güneşli ve güzel.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q08_a",
+              "text": "miserable"
+            },
+            {
+              "optionId": "polonezkoy_04_q08_b",
+              "text": "really nice"
+            },
+            {
+              "optionId": "polonezkoy_04_q08_c",
+              "text": "hard"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_13",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "You’re right!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_14",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Where do you want to go now?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q09",
+          "blankSentence": "Amina: Where do you want to go now?",
+          "correctAnswerId": "polonezkoy_04_q09_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q09_a",
+              "text": "Şimdi nereye gidiyoruz?"
+            },
+            {
+              "optionId": "polonezkoy_04_q09_b",
+              "text": "Şimdi nereye gitmek istersin?"
+            },
+            {
+              "optionId": "polonezkoy_04_q09_c",
+              "text": "Şimdi içeri girmek ister misin?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_15",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "James bir yere oturup kahve içmek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q10",
+          "blankSentence": "James bir yere oturup kahve içmek istiyor.",
+          "correctAnswerId": "polonezkoy_04_q10_c",
+          "explanation": "James bir yere oturup kahve içmek istiyor.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q10_a",
+              "text": "Follow me."
+            },
+            {
+              "optionId": "polonezkoy_04_q10_b",
+              "text": "Have a great time."
+            },
+            {
+              "optionId": "polonezkoy_04_q10_c",
+              "text": "Can we go for a coffee?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_16",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Can we go for a coffee?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Sure!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "And tonight I want to call my mother. She loves music.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_17",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Say hi to your mother!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy4_q11",
+          "blankSentence": "Amina: Say hi to your mother!",
+          "correctAnswerId": "polonezkoy_04_q11_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_04_q11_a",
+              "text": "Annene Polonezköy’ü anlat!"
+            },
+            {
+              "optionId": "polonezkoy_04_q11_b",
+              "text": "Anneni ara!"
+            },
+            {
+              "optionId": "polonezkoy_04_q11_c",
+              "text": "Annene selam söyle!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_04_18",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "OK! Thanks for the tickets, Amina!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "You’re welcome!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "lessonId": "polonezkoy_02",
+  "lessonName": "Polonezköy 2 — Do You Want to Go In?",
+  "completionMessage": "POLONEZKÖY 2 COMPLETE\n\nNext: Who Plays the Drums?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_00",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina ve James, Polonezköy’deki açık hava amfi tiyatrosuna varır. Sahnede müzik aletleri kurulu ama müzisyenler henüz gelmedi.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_01",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Do you want to go in?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q01",
+          "blankSentence": "Amina: Do you want to go in?",
+          "correctAnswerId": "polonezkoy_02_q01_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q01_a",
+              "text": "Eve gitmek ister misin?"
+            },
+            {
+              "optionId": "polonezkoy_02_q01_b",
+              "text": "Bir kahve ister misin?"
+            },
+            {
+              "optionId": "polonezkoy_02_q01_c",
+              "text": "İçeri girmek ister misin?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_02",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Yes! Let’s go!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_03",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Follow me.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q02",
+          "blankSentence": "Amina: Follow me.",
+          "correctAnswerId": "polonezkoy_02_q02_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q02_a",
+              "text": "Beni takip et."
+            },
+            {
+              "optionId": "polonezkoy_02_q02_b",
+              "text": "Beni bekle."
+            },
+            {
+              "optionId": "polonezkoy_02_q02_c",
+              "text": "Beni ara."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_04",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "İkisi yerlerine oturur.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Now, the instruments for my article.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "581",
+            "english": "piano",
+            "turkish": "piyano"
+          },
+          {
+            "pairId": "579",
+            "english": "keyboard",
+            "turkish": "klavye (elektronik org)"
+          },
+          {
+            "pairId": "573",
+            "english": "acoustic guitar",
+            "turkish": "akustik gitar"
+          },
+          {
+            "pairId": "575",
+            "english": "bass guitar",
+            "turkish": "bas gitar"
+          },
+          {
+            "pairId": "578",
+            "english": "drums",
+            "turkish": "davul"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_05",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "The band has a piano and a keyboard.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q03",
+          "blankSentence": "Amina: The band has a piano and a keyboard.",
+          "correctAnswerId": "polonezkoy_02_q03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q03_a",
+              "text": "Grupta bir piyano ve bir davul var."
+            },
+            {
+              "optionId": "polonezkoy_02_q03_b",
+              "text": "Grupta bir piyano ve bir klavye var."
+            },
+            {
+              "optionId": "polonezkoy_02_q03_c",
+              "text": "Grupta bir gitar ve bir klavye var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_06",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "James, Boston’da akustik gitar çalar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "I play the _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q04",
+          "blankSentence": "James: I play the ___.",
+          "correctAnswerId": "polonezkoy_02_q04_b",
+          "explanation": "James, Boston’da akustik gitar çalar.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q04_a",
+              "text": "drums"
+            },
+            {
+              "optionId": "polonezkoy_02_q04_b",
+              "text": "acoustic guitar"
+            },
+            {
+              "optionId": "polonezkoy_02_q04_c",
+              "text": "piano"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_07",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And there’s a bass guitar too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q05",
+          "blankSentence": "Amina: And there’s a bass guitar too.",
+          "correctAnswerId": "polonezkoy_02_q05_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q05_a",
+              "text": "Bir de akustik gitar var."
+            },
+            {
+              "optionId": "polonezkoy_02_q05_b",
+              "text": "Bir de davul var."
+            },
+            {
+              "optionId": "polonezkoy_02_q05_c",
+              "text": "Bir de bas gitar var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_08",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And there are more!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "587",
+            "english": "violin",
+            "turkish": "keman"
+          },
+          {
+            "pairId": "585",
+            "english": "trumpet",
+            "turkish": "trompet"
+          },
+          {
+            "pairId": "583",
+            "english": "saxophone",
+            "turkish": "saksafon"
+          },
+          {
+            "pairId": "polonezkoy_02_accordion",
+            "english": "accordion",
+            "turkish": "akordeon"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_09",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "There’s a violin and a trumpet too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q06",
+          "blankSentence": "Amina: There’s a violin and a trumpet too.",
+          "correctAnswerId": "polonezkoy_02_q06_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q06_a",
+              "text": "Bir de keman ve trompet var."
+            },
+            {
+              "optionId": "polonezkoy_02_q06_b",
+              "text": "Bir de keman ve saksafon var."
+            },
+            {
+              "optionId": "polonezkoy_02_q06_c",
+              "text": "Bir de akordeon ve trompet var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_10",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "The accordion is very popular in Poland.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy2_q07",
+          "blankSentence": "Amina: The accordion is very popular in Poland.",
+          "correctAnswerId": "polonezkoy_02_q07_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_02_q07_a",
+              "text": "Keman Polonya’da çok sevilir."
+            },
+            {
+              "optionId": "polonezkoy_02_q07_b",
+              "text": "Akordeon Macaristan’da çok sevilir."
+            },
+            {
+              "optionId": "polonezkoy_02_q07_c",
+              "text": "Akordeon Polonya’da çok sevilir."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_02_11",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "The concert starts soon!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

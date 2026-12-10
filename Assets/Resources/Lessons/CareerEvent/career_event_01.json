@@ -9,17 +9,17 @@
         "exchangeId": "career_event_01_01",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Hello, James! Hello, Amina! Welcome to the Career Event.",
             "audioFile": ""
           },
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "Talk to people. Ask questions about their jobs.",
             "audioFile": ""
           },
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "First, some question words.",
             "audioFile": ""
           }
@@ -62,7 +62,7 @@
         "exchangeId": "career_event_01_02",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "And you know some people here. Let’s check their jobs.",
             "audioFile": ""
           }
@@ -115,7 +115,7 @@
         "exchangeId": "career_event_01_03",
         "turns": [
           {
-            "speaker": "Priya",
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
             "text": "And me? What’s my job? I’m a _____.",
             "audioFile": ""
           }
@@ -148,7 +148,7 @@
         "exchangeId": "career_event_01_04",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Look! Mert is here. He’s a waiter at the café.",
             "audioFile": ""
           }
@@ -179,7 +179,7 @@
         "exchangeId": "career_event_01_05",
         "turns": [
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "And Deniz! He’s a receptionist at the dormitory.",
             "audioFile": ""
           }
@@ -210,22 +210,22 @@
         "exchangeId": "career_event_01_06",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
             "text": "Deniz! Thank you for my phone!",
             "audioFile": ""
           },
           {
-            "speaker": "Deniz",
+            "speaker": "Deniz<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Deniz\">",
             "text": "You’re welcome, James.",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Deniz\" color=#999999>",
             "text": "James ve Amina salondaki havaalanı ve turizm standına yürür.",
             "audioFile": ""
           },
           {
-            "speaker": "Ece",
+            "speaker": "Ece<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\">",
             "text": "James! Welcome to my stand.",
             "audioFile": ""
           }
@@ -238,12 +238,12 @@
         "exchangeId": "career_event_01_07",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "James, Ece’nin ne iş yaptığını sormak istiyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "_____ do you do, Ece?",
             "audioFile": ""
           }
@@ -276,7 +276,7 @@
         "exchangeId": "career_event_01_08",
         "turns": [
           {
-            "speaker": "Ece",
+            "speaker": "Ece<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\">",
             "text": "I meet new students at the airport. I’m like a guide!",
             "audioFile": ""
           }
@@ -289,12 +289,12 @@
         "exchangeId": "career_event_01_09",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "James, Ece’nin nerede çalıştığını öğrenmek istiyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "_____ do you work? At the international arrivals?",
             "audioFile": ""
           }
@@ -327,7 +327,7 @@
         "exchangeId": "career_event_01_10",
         "turns": [
           {
-            "speaker": "Ece",
+            "speaker": "Ece<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\">",
             "text": "Yes. At international arrivals.",
             "audioFile": ""
           }
@@ -340,12 +340,12 @@
         "exchangeId": "career_event_01_11",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "James, Ece’nin işe saat kaçta başladığını merak ediyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "_____ do you start work?",
             "audioFile": ""
           }
@@ -378,12 +378,12 @@
         "exchangeId": "career_event_01_12",
         "turns": [
           {
-            "speaker": "Ece",
+            "speaker": "Ece<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\">",
             "text": "At six in the morning!",
             "audioFile": ""
           },
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "James şaşırır.",
             "audioFile": ""
           }
@@ -416,7 +416,7 @@
         "exchangeId": "career_event_01_13",
         "turns": [
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "Really?",
             "audioFile": ""
           }
@@ -429,12 +429,12 @@
         "exchangeId": "career_event_01_14",
         "turns": [
           {
-            "speaker": "",
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "Standın arkasında bir pilot ve bir kabin memurunun olduğu büyük bir poster var. James posterdeki kadının kim olduğunu soruyor.",
             "audioFile": ""
           },
           {
-            "speaker": "James",
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Ece\" color=#999999>",
             "text": "_____ is she?",
             "audioFile": ""
           }
@@ -467,7 +467,7 @@
         "exchangeId": "career_event_01_15",
         "turns": [
           {
-            "speaker": "Ece",
+            "speaker": "Ece<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\">",
             "text": "She’s a pilot. And he’s a flight attendant.",
             "audioFile": ""
           }
@@ -500,12 +500,12 @@
         "exchangeId": "career_event_01_16",
         "turns": [
           {
-            "speaker": "Ece",
+            "speaker": "Ece<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Ece\">",
             "text": "Have a good day at the event!",
             "audioFile": ""
           },
           {
-            "speaker": "Amina",
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
             "text": "Let’s go to the next stand.",
             "audioFile": ""
           }

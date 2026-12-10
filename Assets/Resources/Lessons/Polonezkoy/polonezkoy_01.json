@@ -1,0 +1,330 @@
+{
+  "lessonId": "polonezkoy_01",
+  "lessonName": "Polonezköy 1 — Where Are We Going?",
+  "completionMessage": "POLONEZKÖY 1 COMPLETE\n\nNext: Do You Want to Go In?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Hafta sonu öğleden sonra Amina ve James yurt resepsiyonunda buluşur. Resepsiyonda Deniz var.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Hi, James! Are you ready?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Yes!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "First, some words for today.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "polonezkoy_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "529",
+            "english": "Where are we going?",
+            "turkish": "Nereye gidiyoruz?"
+          },
+          {
+            "pairId": "531",
+            "english": "Wow!",
+            "turkish": "Vay canına!"
+          },
+          {
+            "pairId": "527",
+            "english": "Have a great time.",
+            "turkish": "İyi eğlenceler."
+          },
+          {
+            "pairId": "333",
+            "english": "musician",
+            "turkish": "müzisyen"
+          },
+          {
+            "pairId": "635",
+            "english": "singer",
+            "turkish": "şarkıcı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James nereye gittiklerini bilmiyor ve merak ediyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy1_q01",
+          "blankSentence": "James nereye gittiklerini bilmiyor ve merak ediyor.",
+          "correctAnswerId": "polonezkoy_01_q01_b",
+          "explanation": "James nereye gittiklerini bilmiyor ve merak ediyor.",
+          "options": [
+            {
+              "optionId": "polonezkoy_01_q01_a",
+              "text": "Have a great time."
+            },
+            {
+              "optionId": "polonezkoy_01_q01_b",
+              "text": "Where are we going?"
+            },
+            {
+              "optionId": "polonezkoy_01_q01_c",
+              "text": "Wow!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_03",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Where are we going?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_04",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Two tickets for a concert in Polonezköy!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy1_q02",
+          "blankSentence": "Amina: Two tickets for a concert in Polonezköy!",
+          "correctAnswerId": "polonezkoy_01_q02_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_01_q02_a",
+              "text": "Polonezköy’de bir konser için üç bilet!"
+            },
+            {
+              "optionId": "polonezkoy_01_q02_b",
+              "text": "Polonezköy’de bir maç için iki bilet!"
+            },
+            {
+              "optionId": "polonezkoy_01_q02_c",
+              "text": "Polonezköy’de bir konser için iki bilet!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_05",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James çok şaşırdı ve sevindi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy1_q03",
+          "blankSentence": "James çok şaşırdı ve sevindi.",
+          "correctAnswerId": "polonezkoy_01_q03_a",
+          "explanation": "James çok şaşırdı ve sevindi.",
+          "options": [
+            {
+              "optionId": "polonezkoy_01_q03_a",
+              "text": "Wow!"
+            },
+            {
+              "optionId": "polonezkoy_01_q03_b",
+              "text": "Where are we going?"
+            },
+            {
+              "optionId": "polonezkoy_01_q03_c",
+              "text": "Have a great time."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_06",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Wow!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The tickets are from the magazine.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_07",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The singer and the musicians are from Poland.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy1_q04",
+          "blankSentence": "Amina: The singer and the musicians are from Poland.",
+          "correctAnswerId": "polonezkoy_01_q04_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_01_q04_a",
+              "text": "Şarkıcı ve dansçılar Polonya’dan."
+            },
+            {
+              "optionId": "polonezkoy_01_q04_b",
+              "text": "Şarkıcı ve müzisyenler Polonya’dan."
+            },
+            {
+              "optionId": "polonezkoy_01_q04_c",
+              "text": "Şarkıcı ve müzisyenler Macaristan’dan."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_08",
+        "turns": [
+          {
+            "speaker": "Deniz<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Deniz\">",
+            "text": "Polonezköy is an old Polish village!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_09",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Deniz\" color=#999999>",
+            "text": "Gruptaki şarkıları bir şarkıcı söylüyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The _____ sings in Polish and in English.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy1_q05",
+          "blankSentence": "Amina: The ___ sings in Polish and in English.",
+          "correctAnswerId": "polonezkoy_01_q05_c",
+          "explanation": "Gruptaki şarkıları bir şarkıcı söylüyor.",
+          "options": [
+            {
+              "optionId": "polonezkoy_01_q05_a",
+              "text": "dancer"
+            },
+            {
+              "optionId": "polonezkoy_01_q05_b",
+              "text": "pilot"
+            },
+            {
+              "optionId": "polonezkoy_01_q05_c",
+              "text": "singer"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_10",
+        "turns": [
+          {
+            "speaker": "Deniz<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Deniz\">",
+            "text": "Have a great time!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "polonezkoy1_q06",
+          "blankSentence": "Deniz: Have a great time!",
+          "correctAnswerId": "polonezkoy_01_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "polonezkoy_01_q06_a",
+              "text": "İyi şanslar!"
+            },
+            {
+              "optionId": "polonezkoy_01_q06_b",
+              "text": "İyi eğlenceler!"
+            },
+            {
+              "optionId": "polonezkoy_01_q06_c",
+              "text": "İyi akşamlar!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "polonezkoy_01_11",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Deniz\" color=#999999>",
+            "text": "Thanks, Deniz!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

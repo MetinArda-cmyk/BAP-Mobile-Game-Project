@@ -1,0 +1,676 @@
+{
+  "lessonId": "kanlica_03",
+  "lessonName": "Kanlıca 3 — Amina’s Article",
+  "completionMessage": "KANLICA 3 COMPLETE\n\nNext: Wait for Me!",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\" color=#999999>",
+            "text": "Amina üniversite dergisi için Kanlıca hakkında bir yazı hazırlıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "My next article for the magazine is about Kanlıca.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "Mert, what do people do here?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Here are some words!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "458",
+            "english": "swim",
+            "turkish": "yüzmek"
+          },
+          {
+            "pairId": "303",
+            "english": "play",
+            "turkish": "oynamak / çalmak"
+          },
+          {
+            "pairId": "451",
+            "english": "paint",
+            "turkish": "boyayla resim yapmak"
+          },
+          {
+            "pairId": "442",
+            "english": "draw",
+            "turkish": "çizmek"
+          },
+          {
+            "pairId": "457",
+            "english": "sing",
+            "turkish": "şarkı söylemek"
+          },
+          {
+            "pairId": "441",
+            "english": "dance",
+            "turkish": "dans etmek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "In summer people swim in the Bosphorus.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q01",
+          "blankSentence": "Mert: In summer people swim in the Bosphorus.",
+          "correctAnswerId": "kanlica_03_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q01_a",
+              "text": "Kışın insanlar Boğaz’da yüzer."
+            },
+            {
+              "optionId": "kanlica_03_q01_b",
+              "text": "Yazın insanlar Boğaz’da yüzer."
+            },
+            {
+              "optionId": "kanlica_03_q01_c",
+              "text": "Yazın insanlar Boğaz’da dans eder."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Ressamlar burada Boğaz’ın resmini boyayla yapar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Artists _____ the Bosphorus here.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q02",
+          "blankSentence": "Mert: Artists ___ the Bosphorus here.",
+          "correctAnswerId": "kanlica_03_q02_c",
+          "explanation": "Ressamlar burada Boğaz’ın resmini boyayla yapar.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q02_a",
+              "text": "dance"
+            },
+            {
+              "optionId": "kanlica_03_q02_b",
+              "text": "swim"
+            },
+            {
+              "optionId": "kanlica_03_q02_c",
+              "text": "paint"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James boya kullanmaz; defterine kalemle resim çizer.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I _____ pictures with a pencil.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q03",
+          "blankSentence": "James: I ___ pictures with a pencil.",
+          "correctAnswerId": "kanlica_03_q03_a",
+          "explanation": "James boya kullanmaz; defterine kalemle resim çizer.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q03_a",
+              "text": "draw"
+            },
+            {
+              "optionId": "kanlica_03_q03_b",
+              "text": "sing"
+            },
+            {
+              "optionId": "kanlica_03_q03_c",
+              "text": "swim"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "On summer evenings there’s music here. People sing and dance.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q04",
+          "blankSentence": "Mert: On summer evenings there’s music here. People sing and dance.",
+          "correctAnswerId": "kanlica_03_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q04_a",
+              "text": "Yaz akşamları burada müzik olur. İnsanlar şarkı söyler ve dans eder."
+            },
+            {
+              "optionId": "kanlica_03_q04_b",
+              "text": "Yaz akşamları burada müzik olur. İnsanlar şarkı söyler ve yüzer."
+            },
+            {
+              "optionId": "kanlica_03_q04_c",
+              "text": "Kış akşamları burada müzik olur. İnsanlar şarkı söyler ve dans eder."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_06",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "And now, words for my work.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "455",
+            "english": "see",
+            "turkish": "görmek"
+          },
+          {
+            "pairId": "446",
+            "english": "hear",
+            "turkish": "duymak"
+          },
+          {
+            "pairId": "459",
+            "english": "take",
+            "turkish": "almak / (fotoğraf) çekmek"
+          },
+          {
+            "pairId": "463",
+            "english": "use",
+            "turkish": "kullanmak"
+          },
+          {
+            "pairId": "460",
+            "english": "talk",
+            "turkish": "konuşmak"
+          },
+          {
+            "pairId": "450",
+            "english": "meet",
+            "turkish": "tanışmak / buluşmak"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_07",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "I _____ a lot of photos for the magazine.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q05",
+          "blankSentence": "Amina: I ___ a lot of photos for the magazine.",
+          "correctAnswerId": "kanlica_03_q05_b",
+          "explanation": "Fotoğraf çekmek: take photos.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q05_a",
+              "text": "meet"
+            },
+            {
+              "optionId": "kanlica_03_q05_b",
+              "text": "take"
+            },
+            {
+              "optionId": "kanlica_03_q05_c",
+              "text": "hear"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_08",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "I use my phone for photos.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q06",
+          "blankSentence": "Amina: I use my phone for photos.",
+          "correctAnswerId": "kanlica_03_q06_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q06_a",
+              "text": "Fotoğraflar için telefonumu kullanırım."
+            },
+            {
+              "optionId": "kanlica_03_q06_b",
+              "text": "Fotoğraflar için telefonumu ararım."
+            },
+            {
+              "optionId": "kanlica_03_q06_c",
+              "text": "Fotoğraflar için kameramı kullanırım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_09",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\" color=#999999>",
+            "text": "Uzaktan bir vapur düdüğü duyulur.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Listen! Can you _____ the ferry?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q07",
+          "blankSentence": "Mert: Listen! Can you ___ the ferry?",
+          "correctAnswerId": "kanlica_03_q07_b",
+          "explanation": "Uzaktan bir vapur düdüğü duyulur.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q07_a",
+              "text": "draw"
+            },
+            {
+              "optionId": "kanlica_03_q07_b",
+              "text": "hear"
+            },
+            {
+              "optionId": "kanlica_03_q07_c",
+              "text": "swim"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_10",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Kanlıca, İstanbul’un Asya yakasındadır. Boğaz’ın karşısında Avrupa yakası görünür.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I can _____ Europe from here!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q08",
+          "blankSentence": "James: I can ___ Europe from here!",
+          "correctAnswerId": "kanlica_03_q08_c",
+          "explanation": "Kanlıca, İstanbul’un Asya yakasındadır. Boğaz’ın karşısında Avrupa yakası görünür.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q08_a",
+              "text": "hear"
+            },
+            {
+              "optionId": "kanlica_03_q08_b",
+              "text": "use"
+            },
+            {
+              "optionId": "kanlica_03_q08_c",
+              "text": "see"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_11",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "I want to talk to people about Kanlıca.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q09",
+          "blankSentence": "Amina: I want to talk to people about Kanlıca.",
+          "correctAnswerId": "kanlica_03_q09_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q09_a",
+              "text": "Kanlıca hakkında insanlarla tanışmak istiyorum."
+            },
+            {
+              "optionId": "kanlica_03_q09_b",
+              "text": "Kanlıca hakkında insanlarla konuşmak istiyorum."
+            },
+            {
+              "optionId": "kanlica_03_q09_c",
+              "text": "Kanlıca hakkında fotoğraf çekmek istiyorum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_12",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Then talk to me! I live in Beykoz.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Kanlıca is famous for its yoghurt!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_03_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "439",
+            "english": "buy",
+            "turkish": "satın almak"
+          },
+          {
+            "pairId": "462",
+            "english": "try",
+            "turkish": "denemek"
+          },
+          {
+            "pairId": "445",
+            "english": "give",
+            "turkish": "vermek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James, Kanlıca yoğurdunu hiç tatmadı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "You need to _____ it, James!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q10",
+          "blankSentence": "Mert: You need to ___ it, James!",
+          "correctAnswerId": "kanlica_03_q10_b",
+          "explanation": "James, Kanlıca yoğurdunu hiç tatmadı.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q10_a",
+              "text": "give"
+            },
+            {
+              "optionId": "kanlica_03_q10_b",
+              "text": "try"
+            },
+            {
+              "optionId": "kanlica_03_q10_c",
+              "text": "hear"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_14",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James herkes için birer yoğurt satın almak istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "OK! Let’s _____ three yoghurts.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q11",
+          "blankSentence": "James: OK! Let’s ___ three yoghurts.",
+          "correctAnswerId": "kanlica_03_q11_a",
+          "explanation": "James herkes için birer yoğurt satın almak istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q11_a",
+              "text": "buy"
+            },
+            {
+              "optionId": "kanlica_03_q11_b",
+              "text": "give"
+            },
+            {
+              "optionId": "kanlica_03_q11_c",
+              "text": "hear"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_15",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James üç yoğurt alır.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_16",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Kaşıklar James’te. Mert de bir kaşık istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "James, _____ me a spoon, please.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q12",
+          "blankSentence": "Mert: James, ___ me a spoon, please.",
+          "correctAnswerId": "kanlica_03_q12_c",
+          "explanation": "Kaşıklar James’te. Mert de bir kaşık istiyor.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q12_a",
+              "text": "buy"
+            },
+            {
+              "optionId": "kanlica_03_q12_b",
+              "text": "try"
+            },
+            {
+              "optionId": "kanlica_03_q12_c",
+              "text": "give"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_17",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Do you like it?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James yoğurdu çok beğendi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica3_q13",
+          "blankSentence": "Mert: Do you like it?",
+          "correctAnswerId": "kanlica_03_q13_b",
+          "explanation": "James yoğurdu çok beğendi.",
+          "options": [
+            {
+              "optionId": "kanlica_03_q13_a",
+              "text": "No, it’s awful."
+            },
+            {
+              "optionId": "kanlica_03_q13_b",
+              "text": "Yes! It’s fantastic!"
+            },
+            {
+              "optionId": "kanlica_03_q13_c",
+              "text": "Yes, it’s dirty."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_03_18",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yes! It’s fantastic!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"AminaV2\">",
+            "text": "Great photos, great yoghurt!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "But rain is coming…",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "lessonId": "clothes_shop_01",
+  "lessonName": "Shop 1 — What Do You Need?",
+  "completionMessage": "SHOP 1 COMPLETE\n\nNext: What Colour Is It?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_00",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Cumartesi öğleden sonra James ve Mert, Beykoz’daki kıyafet mağazasına gelir. Mağaza çalışanı Selin onları karşılar.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_01",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Hello! Can I help you?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James yeni bir ceket arıyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop1_q01",
+          "blankSentence": "Selin: Hello! Can I help you?",
+          "correctAnswerId": "clothes_shop_01_q01_b",
+          "explanation": "James yeni bir ceket arıyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_01_q01_a",
+              "text": "Your usual?"
+            },
+            {
+              "optionId": "clothes_shop_01_q01_b",
+              "text": "Yes. I need a new jacket."
+            },
+            {
+              "optionId": "clothes_shop_01_q01_c",
+              "text": "I don’t know."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_02",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Yes. I need a new jacket.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Of course. Jackets are over there.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Look, so many clothes! Let’s check the words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "491",
+            "english": "jeans",
+            "turkish": "kot pantolon"
+          },
+          {
+            "pairId": "492",
+            "english": "shirt",
+            "turkish": "gömlek"
+          },
+          {
+            "pairId": "497",
+            "english": "T-shirt",
+            "turkish": "tişört"
+          },
+          {
+            "pairId": "496",
+            "english": "trousers",
+            "turkish": "pantolon"
+          },
+          {
+            "pairId": "495",
+            "english": "sweater",
+            "turkish": "kazak"
+          },
+          {
+            "pairId": "494",
+            "english": "skirt",
+            "turkish": "etek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Hava soğuk. James ceketin yanında kalın bir kazak da istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s cold. I need a _____ too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop1_q02",
+          "blankSentence": "James: It’s cold. I need a ___ too.",
+          "correctAnswerId": "clothes_shop_01_q02_b",
+          "explanation": "Hava soğuk. James ceketin yanında kalın bir kazak da istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_01_q02_a",
+              "text": "skirt"
+            },
+            {
+              "optionId": "clothes_shop_01_q02_b",
+              "text": "sweater"
+            },
+            {
+              "optionId": "clothes_shop_01_q02_c",
+              "text": "T-shirt"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_04",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Do you need trousers too?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James’in pantolona ihtiyacı yok; yalnızca ceket ve kazak istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop1_q03",
+          "blankSentence": "Selin: Do you need trousers too?",
+          "correctAnswerId": "clothes_shop_01_q03_c",
+          "explanation": "James’in pantolona ihtiyacı yok; yalnızca ceket ve kazak istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_01_q03_a",
+              "text": "Yes, a skirt, please."
+            },
+            {
+              "optionId": "clothes_shop_01_q03_b",
+              "text": "Can I have a coffee, please?"
+            },
+            {
+              "optionId": "clothes_shop_01_q03_c",
+              "text": "No, thanks. Just a jacket and a sweater."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "No, thanks. Just a jacket and a sweater.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And some more words. This jacket, these shoes…",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "493",
+            "english": "shoes",
+            "turkish": "ayakkabılar"
+          },
+          {
+            "pairId": "433",
+            "english": "dress",
+            "turkish": "elbise"
+          },
+          {
+            "pairId": "436",
+            "english": "jacket",
+            "turkish": "ceket"
+          },
+          {
+            "pairId": "510",
+            "english": "this",
+            "turkish": "bu (tekil)"
+          },
+          {
+            "pairId": "509",
+            "english": "these",
+            "turkish": "bunlar (çoğul)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James yeğeni Mia’ya bir elbise almak istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "And I need a _____ for my niece.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop1_q04",
+          "blankSentence": "James: And I need a ___ for my niece.",
+          "correctAnswerId": "clothes_shop_01_q04_c",
+          "explanation": "James yeğeni Mia’ya bir elbise almak istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_01_q04_a",
+              "text": "shirt"
+            },
+            {
+              "optionId": "clothes_shop_01_q04_b",
+              "text": "trousers"
+            },
+            {
+              "optionId": "clothes_shop_01_q04_c",
+              "text": "dress"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_07",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James tek bir ceketi gösteriyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I like _____ jacket.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop1_q05",
+          "blankSentence": "James: I like ___ jacket.",
+          "correctAnswerId": "clothes_shop_01_q05_a",
+          "explanation": "James tek bir ceketi gösteriyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_01_q05_a",
+              "text": "this"
+            },
+            {
+              "optionId": "clothes_shop_01_q05_b",
+              "text": "these"
+            },
+            {
+              "optionId": "clothes_shop_01_q05_c",
+              "text": "it"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert bir çift ayakkabıyı gösteriyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And I like _____ shoes!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop1_q06",
+          "blankSentence": "Mert: And I like ___ shoes!",
+          "correctAnswerId": "clothes_shop_01_q06_b",
+          "explanation": "Mert bir çift ayakkabıyı gösteriyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_01_q06_a",
+              "text": "this"
+            },
+            {
+              "optionId": "clothes_shop_01_q06_b",
+              "text": "these"
+            },
+            {
+              "optionId": "clothes_shop_01_q06_c",
+              "text": "it"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_01_09",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Take your time. I’m here if you need help.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Thanks!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

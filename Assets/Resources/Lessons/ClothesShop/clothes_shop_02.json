@@ -1,0 +1,501 @@
+{
+  "lessonId": "clothes_shop_02",
+  "lessonName": "Shop 2 — What Colour Is It?",
+  "completionMessage": "SHOP 2 COMPLETE\n\nNext: Can I Try It On?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James ceketini, Mia için elbiseyi ve annesi için küpeleri seçiyor. Her birinin rengine karar vermesi gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "First, the jacket. But what colour?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "259",
+            "english": "black",
+            "turkish": "siyah"
+          },
+          {
+            "pairId": "270",
+            "english": "white",
+            "turkish": "beyaz"
+          },
+          {
+            "pairId": "264",
+            "english": "grey",
+            "turkish": "gri"
+          },
+          {
+            "pairId": "261",
+            "english": "brown",
+            "turkish": "kahverengi"
+          },
+          {
+            "pairId": "260",
+            "english": "blue",
+            "turkish": "mavi"
+          },
+          {
+            "pairId": "263",
+            "english": "green",
+            "turkish": "yeşil"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_02",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "We have this jacket in black, grey and blue.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James mavi ceketi istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q01",
+          "blankSentence": "Selin: We have this jacket in black, grey and blue.",
+          "correctAnswerId": "clothes_shop_02_q01_b",
+          "explanation": "James mavi ceketi istiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q01_a",
+              "text": "Can I have the green jacket, please?"
+            },
+            {
+              "optionId": "clothes_shop_02_q01_b",
+              "text": "Can I have the blue jacket, please?"
+            },
+            {
+              "optionId": "clothes_shop_02_q01_c",
+              "text": "Can I have the white jacket, please?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_03",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Can I have the blue jacket, please?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James kazak için yeşili seçiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "And this _____ sweater.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q02",
+          "blankSentence": "James: And this ___ sweater.",
+          "correctAnswerId": "clothes_shop_02_q02_c",
+          "explanation": "James kazak için yeşili seçiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q02_a",
+              "text": "grey"
+            },
+            {
+              "optionId": "clothes_shop_02_q02_b",
+              "text": "white"
+            },
+            {
+              "optionId": "clothes_shop_02_q02_c",
+              "text": "green"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Now the dress for Mia. Kids love colours!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "267",
+            "english": "red",
+            "turkish": "kırmızı"
+          },
+          {
+            "pairId": "266",
+            "english": "pink",
+            "turkish": "pembe"
+          },
+          {
+            "pairId": "268",
+            "english": "purple",
+            "turkish": "mor"
+          },
+          {
+            "pairId": "265",
+            "english": "orange",
+            "turkish": "turuncu"
+          },
+          {
+            "pairId": "271",
+            "english": "yellow",
+            "turkish": "sarı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mia en çok moru sever.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mia loves _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q03",
+          "blankSentence": "James: Mia loves ___.",
+          "correctAnswerId": "clothes_shop_02_q03_b",
+          "explanation": "Mia en çok moru sever.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q03_a",
+              "text": "orange"
+            },
+            {
+              "optionId": "clothes_shop_02_q03_b",
+              "text": "purple"
+            },
+            {
+              "optionId": "clothes_shop_02_q03_c",
+              "text": "yellow"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_07",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "We have this dress in purple and in red.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q04",
+          "blankSentence": "Selin: We have this dress in purple and in red.",
+          "correctAnswerId": "clothes_shop_02_q04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q04_a",
+              "text": "Bu elbisenin pembesi ve kırmızısı var."
+            },
+            {
+              "optionId": "clothes_shop_02_q04_b",
+              "text": "Bu elbisenin moru ve turuncusu var."
+            },
+            {
+              "optionId": "clothes_shop_02_q04_c",
+              "text": "Bu elbisenin moru ve kırmızısı var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Mert üzerinde turuncu ve sarı çizgiler olan bir tişörtü gösterir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And this orange and yellow T-shirt for you, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James tişörtü hiç beğenmiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q05",
+          "blankSentence": "Mert: And this orange and yellow T-shirt for you, James?",
+          "correctAnswerId": "clothes_shop_02_q05_b",
+          "explanation": "James tişörtü hiç beğenmiyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q05_a",
+              "text": "Sure!"
+            },
+            {
+              "optionId": "clothes_shop_02_q05_b",
+              "text": "No! It’s ugly!"
+            },
+            {
+              "optionId": "clothes_shop_02_q05_c",
+              "text": "Yes, I’m relaxed."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "No! It’s ugly!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "OK, OK!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James ve Mert aksesuar tezgâhına gelir. Tezgâhta küpeler vardır.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "And earrings for my mother.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "clothes_shop_02_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "262",
+            "english": "gold",
+            "turkish": "altın rengi"
+          },
+          {
+            "pairId": "269",
+            "english": "silver",
+            "turkish": "gümüş rengi"
+          },
+          {
+            "pairId": "272",
+            "english": "What colour is…?",
+            "turkish": "… ne renk?"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_10",
+        "turns": [
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "What colour is your mother’s ring?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q06",
+          "blankSentence": "Selin: What colour is your mother’s ring?",
+          "correctAnswerId": "clothes_shop_02_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q06_a",
+              "text": "Annenin yüzüğü nerede?"
+            },
+            {
+              "optionId": "clothes_shop_02_q06_b",
+              "text": "Annenin yüzüğü ne renk?"
+            },
+            {
+              "optionId": "clothes_shop_02_q06_c",
+              "text": "Annenin yüzüğü ne kadar?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James’in annesinin yüzüğü altın rengidir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "It’s _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q07",
+          "blankSentence": "James: It’s ___.",
+          "correctAnswerId": "clothes_shop_02_q07_c",
+          "explanation": "James’in annesinin yüzüğü altın rengidir.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q07_a",
+              "text": "silver"
+            },
+            {
+              "optionId": "clothes_shop_02_q07_b",
+              "text": "grey"
+            },
+            {
+              "optionId": "clothes_shop_02_q07_c",
+              "text": "gold"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_12",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Selin tezgâhtaki bir çift altın rengi küpeyi gösterir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Selin<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\">",
+            "text": "Then these gold earrings are good.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "James küpeleri beğeniyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "shop2_q08",
+          "blankSentence": "Selin: Then these gold earrings are good.",
+          "correctAnswerId": "clothes_shop_02_q08_b",
+          "explanation": "James küpeleri beğeniyor.",
+          "options": [
+            {
+              "optionId": "clothes_shop_02_q08_a",
+              "text": "I like this."
+            },
+            {
+              "optionId": "clothes_shop_02_q08_b",
+              "text": "Great! I like these."
+            },
+            {
+              "optionId": "clothes_shop_02_q08_c",
+              "text": "No, they’re dirty."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "clothes_shop_02_13",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Selin\" color=#999999>",
+            "text": "Great! I like these.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Now try the jacket on!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

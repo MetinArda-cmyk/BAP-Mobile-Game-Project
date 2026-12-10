@@ -1,0 +1,559 @@
+{
+  "lessonId": "kanlica_02",
+  "lessonName": "Kanlıca 2 — What’s the Weather Like?",
+  "completionMessage": "KANLICA 2 COMPLETE\n\nNext: Amina’s Article",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Üçü Kanlıca meydanındaki çay bahçesinde bir masaya oturur. Hava bulutlu, serin ve rüzgârlı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Good! It isn’t foggy now.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "What’s the weather like in Istanbul?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "It’s different every day! Let’s check some weather words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "475",
+            "english": "sunny",
+            "turkish": "güneşli"
+          },
+          {
+            "pairId": "466",
+            "english": "cloudy",
+            "turkish": "bulutlu"
+          },
+          {
+            "pairId": "477",
+            "english": "windy",
+            "turkish": "rüzgârlı"
+          },
+          {
+            "pairId": "468",
+            "english": "cool",
+            "turkish": "serin"
+          },
+          {
+            "pairId": "476",
+            "english": "warm",
+            "turkish": "ılık"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Sis dağıldı. Gökyüzü bulutlu, güneş görünmüyor. Hava serin.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "It isn’t sunny today. It’s _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q01",
+          "blankSentence": "Amina: It isn’t sunny today. It’s ___.",
+          "correctAnswerId": "kanlica_02_q01_b",
+          "explanation": "Sis dağıldı. Gökyüzü bulutlu, güneş görünmüyor. Hava serin.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q01_a",
+              "text": "foggy"
+            },
+            {
+              "optionId": "kanlica_02_q01_b",
+              "text": "cloudy"
+            },
+            {
+              "optionId": "kanlica_02_q01_c",
+              "text": "warm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_03",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And it’s windy and cool.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q02",
+          "blankSentence": "Mert: And it’s windy and cool.",
+          "correctAnswerId": "kanlica_02_q02_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q02_a",
+              "text": "Ve hava rüzgârlı ve serin."
+            },
+            {
+              "optionId": "kanlica_02_q02_b",
+              "text": "Ve hava güneşli ve serin."
+            },
+            {
+              "optionId": "kanlica_02_q02_c",
+              "text": "Ve hava rüzgârlı ve ılık."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Hava serin. James dün yeni bir ceket aldığı için memnun.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s _____ today. Good, I have my new jacket!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q03",
+          "blankSentence": "James: It’s ___ today. Good, I have my new jacket!",
+          "correctAnswerId": "kanlica_02_q03_b",
+          "explanation": "Hava serin. James dün yeni bir ceket aldığı için memnun.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q03_a",
+              "text": "hot"
+            },
+            {
+              "optionId": "kanlica_02_q03_b",
+              "text": "cool"
+            },
+            {
+              "optionId": "kanlica_02_q03_c",
+              "text": "snowing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_05",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James telefonundan yarının havasına bakar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Tomorrow it’s sunny!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q04",
+          "blankSentence": "James: Tomorrow it’s sunny!",
+          "correctAnswerId": "kanlica_02_q04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q04_a",
+              "text": "Yarın hava bulutlu!"
+            },
+            {
+              "optionId": "kanlica_02_q04_b",
+              "text": "Yarın hava sisli!"
+            },
+            {
+              "optionId": "kanlica_02_q04_c",
+              "text": "Yarın hava güneşli!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Istanbul is different in every season.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "473",
+            "english": "spring",
+            "turkish": "ilkbahar"
+          },
+          {
+            "pairId": "474",
+            "english": "summer",
+            "turkish": "yaz"
+          },
+          {
+            "pairId": "465",
+            "english": "autumn",
+            "turkish": "sonbahar"
+          },
+          {
+            "pairId": "478",
+            "english": "winter",
+            "turkish": "kış"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "James, a question for you! What season is it now?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Şu an sonbahar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q05",
+          "blankSentence": "Mert: James, a question for you! What season is it now?",
+          "correctAnswerId": "kanlica_02_q05_b",
+          "explanation": "Şu an sonbahar.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q05_a",
+              "text": "It’s winter."
+            },
+            {
+              "optionId": "kanlica_02_q05_b",
+              "text": "It’s autumn."
+            },
+            {
+              "optionId": "kanlica_02_q05_c",
+              "text": "It’s summer."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_08",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s autumn.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Right!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And summer in Istanbul?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "kanlica_02_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "232",
+            "english": "hot",
+            "turkish": "sıcak"
+          },
+          {
+            "pairId": "216",
+            "english": "cold",
+            "turkish": "soğuk"
+          },
+          {
+            "pairId": "471",
+            "english": "raining",
+            "turkish": "yağmur yağıyor"
+          },
+          {
+            "pairId": "472",
+            "english": "snowing",
+            "turkish": "kar yağıyor"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_09",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "In summer it’s very hot here.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q06",
+          "blankSentence": "Mert: In summer it’s very hot here.",
+          "correctAnswerId": "kanlica_02_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q06_a",
+              "text": "Kışın burada hava çok sıcak."
+            },
+            {
+              "optionId": "kanlica_02_q06_b",
+              "text": "Yazın burada hava çok sıcak."
+            },
+            {
+              "optionId": "kanlica_02_q06_c",
+              "text": "Yazın burada hava çok soğuk."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_10",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Boston’da kışlar çok soğuk geçer.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "In Boston, winter is very _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q07",
+          "blankSentence": "James: In Boston, winter is very ___.",
+          "correctAnswerId": "kanlica_02_q07_c",
+          "explanation": "Boston’da kışlar çok soğuk geçer.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q07_a",
+              "text": "hot"
+            },
+            {
+              "optionId": "kanlica_02_q07_b",
+              "text": "warm"
+            },
+            {
+              "optionId": "kanlica_02_q07_c",
+              "text": "cold"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James’in telefonuna annesinden bir mesaj gelir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Look! A message from my mother. It’s snowing in Boston!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q08",
+          "blankSentence": "James: Look! A message from my mother. It’s snowing in Boston!",
+          "correctAnswerId": "kanlica_02_q08_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q08_a",
+              "text": "Bak! Annemden bir mesaj var. Boston’da kar yağıyor!"
+            },
+            {
+              "optionId": "kanlica_02_q08_b",
+              "text": "Bak! Annemden bir mesaj var. Boston’da yağmur yağıyor!"
+            },
+            {
+              "optionId": "kanlica_02_q08_c",
+              "text": "Bak! Annemden bir mesaj var. Boston’da hava güneşli!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_12",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "İstanbul’da ilkbaharda hava ılıktır.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And in spring it’s _____ here.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q09",
+          "blankSentence": "Mert: And in spring it’s ___ here.",
+          "correctAnswerId": "kanlica_02_q09_a",
+          "explanation": "İstanbul’da ilkbaharda hava ılıktır.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q09_a",
+              "text": "warm"
+            },
+            {
+              "optionId": "kanlica_02_q09_b",
+              "text": "cold"
+            },
+            {
+              "optionId": "kanlica_02_q09_c",
+              "text": "snowing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert’in telefonuna kız kardeşinden bir mesaj gelir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert’in kız kardeşi, Beykoz’daki evlerinin orada şu an yağmur yağdığını yazıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My sister says it’s _____ at home.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "kanlica2_q10",
+          "blankSentence": "Mert: My sister says it’s ___ at home.",
+          "correctAnswerId": "kanlica_02_q10_b",
+          "explanation": "Mert’in kız kardeşi, Beykoz’daki evlerinin orada şu an yağmur yağdığını yazıyor.",
+          "options": [
+            {
+              "optionId": "kanlica_02_q10_a",
+              "text": "snowing"
+            },
+            {
+              "optionId": "kanlica_02_q10_b",
+              "text": "raining"
+            },
+            {
+              "optionId": "kanlica_02_q10_c",
+              "text": "sunny"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "kanlica_02_14",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Oh no! Let’s go now. I need photos for the magazine!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "OK!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

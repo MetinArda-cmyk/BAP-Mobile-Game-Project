@@ -1,0 +1,487 @@
+{
+  "lessonId": "events_office_03",
+  "lessonName": "Events 3 — What Time Is It?",
+  "completionMessage": "EVENTS OFFICE COMPLETE\n\nNext: Beykoz Mecidiye Kasrı",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Akşam saat altı. James ve Mert yine ofiste. Akşam etkinliklerinin başlangıç saatlerini belirliyorlar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "Now, the times for the evening events.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "events_office_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "348",
+            "english": "It’s six o’clock.",
+            "turkish": "Saat altı."
+          },
+          {
+            "pairId": "350",
+            "english": "It’s three minutes past six.",
+            "turkish": "Saat altıyı üç geçiyor."
+          },
+          {
+            "pairId": "344",
+            "english": "It’s a quarter past six.",
+            "turkish": "Saat altıyı çeyrek geçiyor."
+          },
+          {
+            "pairId": "351",
+            "english": "It’s twenty past six.",
+            "turkish": "Saat altıyı yirmi geçiyor."
+          },
+          {
+            "pairId": "347",
+            "english": "It’s half past six.",
+            "turkish": "Saat altı buçuk."
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_02",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "What time is it, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Saat 18.03.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q01",
+          "blankSentence": "Priya: What time is it, James?",
+          "correctAnswerId": "events_office_03_q01_b",
+          "explanation": "Saat 18.03.",
+          "options": [
+            {
+              "optionId": "events_office_03_q01_a",
+              "text": "It’s a quarter past six."
+            },
+            {
+              "optionId": "events_office_03_q01_b",
+              "text": "It’s three minutes past six."
+            },
+            {
+              "optionId": "events_office_03_q01_c",
+              "text": "It’s half past six."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_03",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "It’s three minutes past six.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_04",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The cooking day starts at six o’clock.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q02",
+          "blankSentence": "Priya: The cooking day starts at six o’clock.",
+          "correctAnswerId": "events_office_03_q02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_03_q02_a",
+              "text": "Yemek günü saat 19.00’da başlıyor."
+            },
+            {
+              "optionId": "events_office_03_q02_b",
+              "text": "Yemek günü saat 18.00’de başlıyor."
+            },
+            {
+              "optionId": "events_office_03_q02_c",
+              "text": "Yemek günü saat 18.30’da başlıyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_05",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The quiz night starts at half past six.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q03",
+          "blankSentence": "Priya: The quiz night starts at half past six.",
+          "correctAnswerId": "events_office_03_q03_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_03_q03_a",
+              "text": "Bilgi yarışması gecesi saat 17.30’da başlıyor."
+            },
+            {
+              "optionId": "events_office_03_q03_b",
+              "text": "Bilgi yarışması gecesi saat 19.30’da başlıyor."
+            },
+            {
+              "optionId": "events_office_03_q03_c",
+              "text": "Bilgi yarışması gecesi saat 18.30’da başlıyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "What time is the film night?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Film gecesi 18.15’te başlıyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q04",
+          "blankSentence": "Mert: What time is the film night?",
+          "correctAnswerId": "events_office_03_q04_a",
+          "explanation": "Film gecesi 18.15’te başlıyor.",
+          "options": [
+            {
+              "optionId": "events_office_03_q04_a",
+              "text": "It’s at a quarter past six."
+            },
+            {
+              "optionId": "events_office_03_q04_b",
+              "text": "It’s at a quarter to seven."
+            },
+            {
+              "optionId": "events_office_03_q04_c",
+              "text": "It’s at half past six."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s at a quarter past six.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Karaoke gecesi 18.20’de başlıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "The karaoke night starts at _____ past six.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q05",
+          "blankSentence": "Priya: The karaoke night starts at ___ past six.",
+          "correctAnswerId": "events_office_03_q05_b",
+          "explanation": "Karaoke gecesi 18.20’de başlıyor.",
+          "options": [
+            {
+              "optionId": "events_office_03_q05_a",
+              "text": "ten"
+            },
+            {
+              "optionId": "events_office_03_q05_b",
+              "text": "twenty"
+            },
+            {
+              "optionId": "events_office_03_q05_c",
+              "text": "a quarter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_09",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And some more times!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "events_office_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "349",
+            "english": "It’s ten past six.",
+            "turkish": "Saat altıyı on geçiyor."
+          },
+          {
+            "pairId": "352",
+            "english": "It’s twenty-five to seven.",
+            "turkish": "Saat yediye yirmi beş var."
+          },
+          {
+            "pairId": "345",
+            "english": "It’s a quarter to seven.",
+            "turkish": "Saat yediye çeyrek var."
+          },
+          {
+            "pairId": "346",
+            "english": "It’s five to seven.",
+            "turkish": "Saat yediye beş var."
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The book club starts at ten past six.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q06",
+          "blankSentence": "Mert: The book club starts at ten past six.",
+          "correctAnswerId": "events_office_03_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_03_q06_a",
+              "text": "Kitap kulübü saat 18.20’de başlıyor."
+            },
+            {
+              "optionId": "events_office_03_q06_b",
+              "text": "Kitap kulübü saat 18.10’da başlıyor."
+            },
+            {
+              "optionId": "events_office_03_q06_c",
+              "text": "Kitap kulübü saat 18.50’de başlıyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_11",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "What time is it now?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Saat 18.35.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q07",
+          "blankSentence": "Mert: What time is it now?",
+          "correctAnswerId": "events_office_03_q07_b",
+          "explanation": "Saat 18.35.",
+          "options": [
+            {
+              "optionId": "events_office_03_q07_a",
+              "text": "It’s twenty-five past six."
+            },
+            {
+              "optionId": "events_office_03_q07_b",
+              "text": "It’s twenty-five to seven."
+            },
+            {
+              "optionId": "events_office_03_q07_c",
+              "text": "It’s a quarter to seven."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_12",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s twenty-five to seven.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Saat 18.45.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "It’s a quarter _____ seven. Let’s finish!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q08",
+          "blankSentence": "Priya: It’s a quarter ___ seven. Let’s finish!",
+          "correctAnswerId": "events_office_03_q08_b",
+          "explanation": "Saat 18.45.",
+          "options": [
+            {
+              "optionId": "events_office_03_q08_a",
+              "text": "past"
+            },
+            {
+              "optionId": "events_office_03_q08_b",
+              "text": "to"
+            },
+            {
+              "optionId": "events_office_03_q08_c",
+              "text": "at"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_14",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Saat 18.55.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Oh no! It’s five to seven. My bus is at seven!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "events3_q09",
+          "blankSentence": "Mert: Oh no! It’s five to seven. My bus is at seven!",
+          "correctAnswerId": "events_office_03_q09_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "events_office_03_q09_a",
+              "text": "Eyvah! Saat yediyi beş geçiyor. Otobüsüm saat yedide!"
+            },
+            {
+              "optionId": "events_office_03_q09_b",
+              "text": "Eyvah! Saat yediye beş var. Otobüsüm saat yedide!"
+            },
+            {
+              "optionId": "events_office_03_q09_c",
+              "text": "Eyvah! Saat altıya beş var. Otobüsüm saat yedide!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "events_office_03_15",
+        "turns": [
+          {
+            "speaker": "Priya<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Priya\">",
+            "text": "Thank you, James and Mert! See you in class.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Priya\" color=#999999>",
+            "text": "Bye, Priya!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}
