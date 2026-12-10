@@ -7987,20 +7987,24 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 500000058}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7a0bc0a5eba7bed4b92e2830f3988a90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BackdropMoodEffect
   backdrop: {fileID: 500000007}
   focusWhileActive:
-  - {fileID: 500000092}
+  - {fileID: 500000080}
+  clearWhileActive:
+  - {fileID: 500000063}
   blurSteps: 3
   fadeDuration: 0.35
+  fogSprite: {fileID: 0}
+  fogSpriteResourcePath: Bg Images/Text Backgrounds/degradearayuz_overlay
   tintColor: {r: 0.31764707, g: 0.42745098, b: 0.37254903, a: 1}
   fogStart: 0.4
-  fogMaxAlpha: 0.75
-  idleTintStrength: 0.5
+  fogMaxAlpha: 1
+  idleTintStrength: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

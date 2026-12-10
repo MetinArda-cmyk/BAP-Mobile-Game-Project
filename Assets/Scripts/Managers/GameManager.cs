@@ -8,8 +8,11 @@ public class GameManager : MonoBehaviour
     static void Bootstrap()
     {
         if (initialized) return;
-        initialized = false; // Sahne yeniden yüklenince tekrar çalışsın
- 
+        initialized = true;
+
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = 60;
+
         GameObject managers = new GameObject("Managers");
         DontDestroyOnLoad(managers);
  

@@ -617,7 +617,7 @@ MonoBehaviour:
   dialogueBubble: {fileID: 1011445075}
   dialogueText: {fileID: 1686116525}
   continueHint: {fileID: 1552516490}
-  continueButton: {fileID: 415162574}
+  legacyContinueButton: {fileID: 415162574}
   wordPopup: {fileID: 748720851}
   wordPopupText: {fileID: 1397843970}
   linkClickHandler: {fileID: 1686116527}
@@ -1429,7 +1429,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -64, y: -1360}
+  m_AnchoredPosition: {x: 77, y: -1360}
   m_SizeDelta: {x: 300, y: 500}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &709505231
@@ -1892,7 +1892,7 @@ MonoBehaviour:
   - {fileID: 1599900115}
   feedbackPanel: {fileID: 635510267}
   feedbackText: {fileID: 1780558244}
-  continueButton: {fileID: 191298013}
+  legacyContinueButton: {fileID: 191298013}
   completionPanel: {fileID: 1490340623}
   completionText: {fileID: 1962461163}
   completionBackButton: {fileID: 596706326}
@@ -3328,7 +3328,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: -37.640602, y: 104.38081}
-  m_SizeDelta: {x: -317.9164, y: -2075.7984}
+  m_SizeDelta: {x: -317.9164, y: -2075.7983}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1404986192
 MonoBehaviour:
@@ -4588,7 +4588,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -390, y: -1360}
+  m_AnchoredPosition: {x: -218, y: -1360}
   m_SizeDelta: {x: 300, y: 500}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1853166263
@@ -5190,7 +5190,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 37.640602, y: -104.38081}
-  m_SizeDelta: {x: 317.9164, y: 2075.7984}
+  m_SizeDelta: {x: 317.9164, y: 2075.7983}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4100654002
 CanvasRenderer:
@@ -5210,7 +5210,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5285,7 +5285,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5360,7 +5360,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5436,7 +5436,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 0}
@@ -5531,7 +5531,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 0}

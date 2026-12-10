@@ -28,7 +28,7 @@ public static class StoryProgress
 
     public static bool IsUnlocked(int levelIndex)
     {
-        return levelIndex >= 0 && levelIndex <= HighestUnlockedIndex;
+        return levelIndex >= 0; // Test için tüm leveller açık
     }
 
     public static void StartLevel(int levelIndex)

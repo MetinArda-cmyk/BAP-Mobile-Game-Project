@@ -200,6 +200,12 @@ public class WordMatchingGame : MonoBehaviour
     void SelectEnglish(string wordId)
     {
         if (resolvingPair || roundComplete) return;
+        if (selectedEnglishId == wordId)
+        {
+            selectedEnglishId = null;
+            RefreshSelectionColors();
+            return;
+        }
         selectedEnglishId = wordId;
         RefreshSelectionColors();
         TryResolvePair();
@@ -208,6 +214,12 @@ public class WordMatchingGame : MonoBehaviour
     void SelectTurkish(string wordId)
     {
         if (resolvingPair || roundComplete) return;
+        if (selectedTurkishId == wordId)
+        {
+            selectedTurkishId = null;
+            RefreshSelectionColors();
+            return;
+        }
         selectedTurkishId = wordId;
         RefreshSelectionColors();
         TryResolvePair();

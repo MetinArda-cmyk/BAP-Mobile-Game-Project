@@ -21,13 +21,19 @@ public class BackdropMoodEffect : MonoBehaviour
     [SerializeField] Image backdrop;
     [Tooltip("Bunlardan herhangi biri aktifken blur açılır (örn. DialogueBubble).")]
     [SerializeField] GameObject[] focusWhileActive;
+    [Tooltip("Bunlardan herhangi biri aktifken blur ve degrade kapanır (örn. TaskPanel / PointClick).")]
+    [SerializeField] GameObject[] clearWhileActive;
 
     [Header("Blur")]
     [Tooltip("1 = çok hafif, 3 = orta, 5 = güçlü.")]
     [SerializeField, Range(1, 5)] int blurSteps = 3;
     [SerializeField] float fadeDuration = 0.35f;
 
-    [Header("Ton (referans görselden ölçülen sisli yeşil)")]
+    [Header("Ton (özel degrade görseli veya otomatik sis)")]
+    [Tooltip("Atanırsa otomatik yeşil sis yerine bu sprite kullanılır (örn. degradearayuz).")]
+    [SerializeField] Sprite fogSprite;
+    [Tooltip("Sprite Inspector'dan atanmazsa Resources altından yüklenir.")]
+    [SerializeField] string fogSpriteResourcePath;
     [SerializeField] Color tintColor = new Color32(0x51, 0x6D, 0x5F, 255);
     [Tooltip("Sisin başladığı yükseklik, ekranın üstünden itibaren (0 = en üst, 1 = en alt).")]
     [SerializeField, Range(0f, 1f)] float fogStart = 0.40f;
@@ -36,7 +42,7 @@ public class BackdropMoodEffect : MonoBehaviour
     [SerializeField, Range(0f, 1f)] float idleTintStrength = 0.5f;
 
     RawImage blurImage;
-    RawImage fogImage;
+    Graphic fogImage;
     RenderTexture[] blurChain;
     Texture2D fogTexture;
     float focus; // 0 = net, 1 = blur + tam ton
@@ -66,6 +72,10 @@ public class BackdropMoodEffect : MonoBehaviour
 
     bool IsFocusActive()
     {
+        if (clearWhileActive != null)
+            foreach (GameObject go in clearWhileActive)
+                if (go != null && go.activeInHierarchy) return false;
+
         if (focusWhileActive == null) return false;
         foreach (GameObject go in focusWhileActive)
             if (go != null && go.activeInHierarchy) return true;
@@ -83,6 +93,33 @@ public class BackdropMoodEffect : MonoBehaviour
 
     void BuildFog()
     {
+        Sprite customSprite = fogSprite;
+        if (customSprite == null && !string.IsNullOrWhiteSpace(fogSpriteResourcePath))
+            customSprite = Resources.Load<Sprite>(fogSpriteResourcePath);
+
+        // Sıra: [0] blur, [1] sis/degrade, sonra arka planın diğer çocukları (tıklanabilir objeler vb.).
+        // Böylece oyun objeleri ton ve blur'un üstünde net kalır.
+        if (customSprite != null)
+        {
+            Image spriteFog = CreateStretchedChild<Image>("BackdropFog", 1);
+            spriteFog.sprite = customSprite;
+            spriteFog.preserveAspect = false;
+            fogImage = spriteFog;
+            return;
+        }
+
+        if (!string.IsNullOrWhiteSpace(fogSpriteResourcePath))
+        {
+            Texture2D customTexture = Resources.Load<Texture2D>(fogSpriteResourcePath);
+            if (customTexture != null)
+            {
+                RawImage texFog = CreateStretchedChild<RawImage>("BackdropFog", 1);
+                texFog.texture = customTexture;
+                fogImage = texFog;
+                return;
+            }
+        }
+
         const int height = 128;
         fogTexture = new Texture2D(1, height, TextureFormat.RGBA32, false)
         {
@@ -100,10 +137,9 @@ public class BackdropMoodEffect : MonoBehaviour
         }
         fogTexture.Apply();
 
-        // Sıra: [0] blur, [1] sis, sonra arka planın diğer çocukları (tıklanabilir objeler vb.).
-        // Böylece oyun objeleri ton ve blur'un üstünde net kalır.
-        fogImage = CreateStretchedChild("BackdropFog", 1);
-        fogImage.texture = fogTexture;
+        RawImage rawFog = CreateStretchedChild<RawImage>("BackdropFog", 1);
+        rawFog.texture = fogTexture;
+        fogImage = rawFog;
     }
 
     // ─── Blur (küçült → bilinear büyüt) ──────────────────────────────────
@@ -143,11 +179,11 @@ public class BackdropMoodEffect : MonoBehaviour
             else Graphics.Blit(blurChain[i - 1], rt);
         }
 
-        blurImage = CreateStretchedChild("BackdropBlur", 0);
+        blurImage = CreateStretchedChild<RawImage>("BackdropBlur", 0);
         blurImage.texture = blurChain[blurChain.Length - 1];
     }
 
-    RawImage CreateStretchedChild(string childName, int siblingIndex)
+    T CreateStretchedChild<T>(string childName, int siblingIndex) where T : Graphic
     {
         GameObject go = new GameObject(childName, typeof(RectTransform));
         RectTransform rt = (RectTransform)go.transform;
@@ -158,9 +194,9 @@ public class BackdropMoodEffect : MonoBehaviour
         rt.offsetMax = Vector2.zero;
         rt.SetSiblingIndex(siblingIndex);
 
-        RawImage image = go.AddComponent<RawImage>();
-        image.raycastTarget = false; // Tıklamaları engellemesin
-        return image;
+        T graphic = go.AddComponent<T>();
+        graphic.raycastTarget = false; // Tıklamaları engellemesin
+        return graphic;
     }
 
     void OnDestroy()

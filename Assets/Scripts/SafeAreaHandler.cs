@@ -48,6 +48,9 @@ public class SafeAreaHandler : MonoBehaviour
         int screenWidth = Screen.width;
         int screenHeight = Screen.height;
 
+        if (screenWidth <= 0 || screenHeight <= 0)
+            return;
+
         if (!force && safeArea == lastSafeArea &&
             screenWidth == lastScreenWidth && screenHeight == lastScreenHeight)
             return;
@@ -60,10 +63,10 @@ public class SafeAreaHandler : MonoBehaviour
         Vector2 anchorMin = safeArea.position;
         Vector2 anchorMax = safeArea.position + safeArea.size;
 
-        anchorMin.x /= screenWidth;
-        anchorMin.y /= screenHeight;
-        anchorMax.x /= screenWidth;
-        anchorMax.y /= screenHeight;
+        anchorMin.x = Mathf.Clamp01(anchorMin.x / screenWidth);
+        anchorMin.y = Mathf.Clamp01(anchorMin.y / screenHeight);
+        anchorMax.x = Mathf.Clamp01(anchorMax.x / screenWidth);
+        anchorMax.y = Mathf.Clamp01(anchorMax.y / screenHeight);
 
         isApplying = true;
         rectTransform.anchorMin = anchorMin;
