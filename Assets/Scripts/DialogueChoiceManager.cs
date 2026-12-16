@@ -55,6 +55,13 @@ public class DialogueChoiceManager : MonoBehaviour
     [SerializeField] float typewriterSpeed = 0.04f;
     [SerializeField] float slideInDuration = 0.4f;
 
+    [Header("VFX (Opsiyonel)")]
+    [SerializeField] CorrectAnswerVFX correctAnswerVFX;
+
+    [Header("SFX (Opsiyonel)")]
+    [SerializeField] AudioClip correctAnswerSfx;
+    [SerializeField] AudioClip wrongAnswerSfx;
+
     [Header("Karakter Davranışı")]
     [Tooltip("Kapalıysa karakterler ekran dışından kayarak girmez; Inspector'daki konumlarında kalır.")]
     [SerializeField] bool animateCharacterEntrance = true;
@@ -278,10 +285,19 @@ public class DialogueChoiceManager : MonoBehaviour
             if (i < question.options.Count &&
                 question.options[i].optionId.Trim() == lastChoiceId.Trim())
             {
-                if (isCorrect) choiceButtons[i].SetCorrect();
+                if (isCorrect)
+                {
+                    choiceButtons[i].SetCorrect(correctAnswerVFX == null);
+                    if (correctAnswerVFX != null)
+                        correctAnswerVFX.PlayCorrectAnswerVFX(choiceButtons[i].GetComponent<RectTransform>());
+                }
                 else choiceButtons[i].SetWrong();
             }
         }
+
+        AudioClip sfx = isCorrect ? correctAnswerSfx : wrongAnswerSfx;
+        if (sfx != null && audioSource != null)
+            audioSource.PlayOneShot(sfx);
 
         yield return new WaitForSeconds(0.8f);
 

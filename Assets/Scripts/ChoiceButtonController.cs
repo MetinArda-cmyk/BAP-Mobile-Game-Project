@@ -51,11 +51,12 @@ public class ChoiceButtonController : MonoBehaviour
         transform.localScale = Vector3.one;
     }
 
-    public void SetCorrect()
+    public void SetCorrect(bool playScaleAnimation = true)
     {
         StopAllCoroutines();
         if (buttonImage) buttonImage.color = correctColor;
-        StartCoroutine(CorrectAnimation());
+        if (playScaleAnimation)
+            StartCoroutine(CorrectAnimation());
     }
 
     public void SetWrong()
