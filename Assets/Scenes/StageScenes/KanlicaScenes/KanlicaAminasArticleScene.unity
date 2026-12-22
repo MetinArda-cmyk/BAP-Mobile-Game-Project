@@ -1753,7 +1753,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Devam etmek iÃƒÂ§in ekrana dokun Ã‚Â»"
+  m_text: "Devam etmek için ekrana dokun »"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3298,7 +3298,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Devam etmek iÃƒÂ§in ekrana dokun Ã‚Â»"
+  m_text: "Devam etmek için ekrana dokun »"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3799,7 +3799,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TÃƒÂ¼rkÃƒÂ§e"
+  m_text: "Türkçe"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7110,7 +7110,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "TEBRÃ„Â°KLER!"
+  m_text: "TEBRİKLER!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -7523,7 +7523,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Ana MenÃƒÂ¼ye DÃƒÂ¶n"
+  m_text: "Ana Menüye Dön"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -8032,32 +8032,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &995500101
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 500000216}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a0bc0a5eba7bed4b92e2830f3988a90, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BackdropMoodEffect
-  backdrop: {fileID: 500000003}
-  focusWhileActive:
-  - {fileID: 500000238}
-  clearWhileActive:
-  - {fileID: 500000221}
-  blurSteps: 1
-  blurMaxAlpha: 0.4
-  fadeDuration: 0.35
-  fogSprite: {fileID: 0}
-  fogSpriteResourcePath: Bg Images/Text Backgrounds/degradearayuz_overlay
-  tintColor: {r: 0.31764707, g: 0.42745098, b: 0.37254903, a: 1}
-  fogStart: 0.4
-  fogMaxAlpha: 1
-  idleTintStrength: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -9461,6 +9435,32 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7300000072}
   m_CullTransparentMesh: 1
+--- !u!114 &995500101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 500000216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a0bc0a5eba7bed4b92e2830f3988a90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackdropMoodEffect
+  backdrop: {fileID: 500000003}
+  focusWhileActive:
+  - {fileID: 500000238}
+  clearWhileActive:
+  - {fileID: 500000221}
+  blurSteps: 1
+  blurMaxAlpha: 0.4
+  fadeDuration: 0.35
+  fogSprite: {fileID: 0}
+  fogSpriteResourcePath: Bg Images/Text Backgrounds/degradearayuz_overlay
+  tintColor: {r: 0.31764707, g: 0.42745098, b: 0.37254903, a: 1}
+  fogStart: 0.4
+  fogMaxAlpha: 1
+  idleTintStrength: 0
 --- !u!114 &7300000075
 MonoBehaviour:
   m_ObjectHideFlags: 0
