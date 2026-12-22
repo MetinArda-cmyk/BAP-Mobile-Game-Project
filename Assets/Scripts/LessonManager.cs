@@ -146,6 +146,6 @@ public class LessonManager : MonoBehaviour
     {
         PlayerWordProgress.Instance?.SaveProgress();
         StoryProgress.CancelActiveLevel();
-        SceneNavigation.TryLoadMainMenu();
+        SceneNavigation.TryLoadStoryLevelSelect();
     }
 }

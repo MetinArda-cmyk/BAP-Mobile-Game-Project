@@ -26,14 +26,16 @@ public class BackdropMoodEffect : MonoBehaviour
 
     [Header("Blur")]
     [Tooltip("1 = çok hafif, 3 = orta, 5 = güçlü.")]
-    [SerializeField, Range(1, 5)] int blurSteps = 3;
+    [SerializeField, Range(1, 5)] int blurSteps = 1;
+    [Tooltip("Blur katmanının maksimum opaklığı (düşük değer = daha hafif blur).")]
+    [SerializeField, Range(0f, 1f)] float blurMaxAlpha = 0.4f;
     [SerializeField] float fadeDuration = 0.35f;
 
     [Header("Ton (özel degrade görseli veya otomatik sis)")]
-    [Tooltip("Atanırsa otomatik yeşil sis yerine bu sprite kullanılır (örn. degradearayuz).")]
+    [Tooltip("Atanırsa otomatik yeşil sis yerine bu sprite kullanılır (örn. degradearayuz_overlay).")]
     [SerializeField] Sprite fogSprite;
     [Tooltip("Sprite Inspector'dan atanmazsa Resources altından yüklenir.")]
-    [SerializeField] string fogSpriteResourcePath;
+    [SerializeField] string fogSpriteResourcePath = "Bg Images/Text Backgrounds/degradearayuz_overlay";
     [SerializeField] Color tintColor = new Color32(0x51, 0x6D, 0x5F, 255);
     [Tooltip("Sisin başladığı yükseklik, ekranın üstünden itibaren (0 = en üst, 1 = en alt).")]
     [SerializeField, Range(0f, 1f)] float fogStart = 0.40f;
@@ -84,7 +86,7 @@ public class BackdropMoodEffect : MonoBehaviour
 
     void Apply()
     {
-        if (blurImage != null) blurImage.color = new Color(1f, 1f, 1f, focus);
+        if (blurImage != null) blurImage.color = new Color(1f, 1f, 1f, blurMaxAlpha * focus);
         if (fogImage != null)
             fogImage.color = new Color(1f, 1f, 1f, fogMaxAlpha * Mathf.Lerp(idleTintStrength, 1f, focus));
     }

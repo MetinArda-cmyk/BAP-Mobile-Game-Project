@@ -133,6 +133,6 @@ public class SequencedLessonManager : MonoBehaviour
     {
         PlayerWordProgress.Instance?.SaveProgress();
         StoryProgress.CancelActiveLevel();
-        SceneNavigation.TryLoadMainMenu();
+        SceneNavigation.TryLoadStoryLevelSelect();
     }
 }

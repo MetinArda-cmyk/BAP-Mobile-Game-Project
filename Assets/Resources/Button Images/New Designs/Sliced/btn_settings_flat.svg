@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="421.5 161.5 39 41">
+  <defs xmlns="http://www.w3.org/2000/svg"><style>
+      .cls-1 {
+        fill: #ad8564;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-3, .cls-12, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        fill: none;
+      }
+
+      .cls-2, .cls-4, .cls-7, .cls-10, .cls-11 {
+        stroke: #9f595f;
+      }
+
+      .cls-13 {
+        font-size: 29.8px;
+      }
+
+      .cls-13, .cls-14 {
+        fill: #faf7f7;
+      }
+
+      .cls-13, .cls-14, .cls-15 {
+        font-family: Muffin-Regular, Muffin;
+      }
+
+      .cls-16 {
+        fill: #7c7c7c;
+      }
+
+      .cls-14 {
+        font-size: 19.16px;
+      }
+
+      .cls-17 {
+        fill: #eee1c8;
+      }
+
+      .cls-3, .cls-5 {
+        stroke: #d6c9b5;
+        stroke-width: .37px;
+      }
+
+      .cls-18, .cls-4, .cls-19 {
+        fill: #9f595f;
+      }
+
+      .cls-4 {
+        stroke-width: 1.11px;
+      }
+
+      .cls-4, .cls-5 {
+        opacity: .41;
+      }
+
+      .cls-20, .cls-21 {
+        fill: #e2d5c3;
+      }
+
+      .cls-20, .cls-19, .cls-22 {
+        opacity: .32;
+      }
+
+      .cls-15 {
+        fill: #50504f;
+        font-size: 15.94px;
+      }
+
+      .cls-12 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-12, .cls-6 {
+        stroke: #e0d2bf;
+      }
+
+      .cls-6 {
+        stroke-width: 1.41px;
+      }
+
+      .cls-7 {
+        stroke-width: .98px;
+      }
+
+      .cls-23 {
+        fill: #82674e;
+      }
+
+      .cls-22 {
+        fill: rgba(226, 225, 225, .32);
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        stroke: #e2e1e1;
+        stroke-width: 1.02px;
+      }
+
+      .cls-9 {
+        stroke: #e2d5c3;
+      }
+
+      .cls-25 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-10 {
+        stroke-width: 3.92px;
+      }
+
+      .cls-26 {
+        fill: #7f7b72;
+      }
+
+      .cls-11 {
+        opacity: .68;
+      }
+
+      .cls-27 {
+        fill: #3b2e27;
+      }
+
+      .cls-28 {
+        fill: #e2e1e1;
+      }
+    </style></defs>
+  <rect class="cls-18" x="422.38" y="162.06" width="37.47" height="39.56" rx="8.46" ry="8.46" xmlns="http://www.w3.org/2000/svg" />
+  <g xmlns="http://www.w3.org/2000/svg"><circle class="cls-6" cx="441.48" cy="181.71" r="5.39" /><circle class="cls-6" cx="441.48" cy="181.84" r="8.67" /><polygon class="cls-21" points="438.53 173.35 438.53 169.68 443.66 169.68 443.66 173.49 438.53 173.35" /><polygon class="cls-21" points="445.07 174.12 447.67 171.52 451.29 175.15 448.6 177.84 445.07 174.12" /><polygon class="cls-21" points="449.76 179.05 453.43 179.05 453.43 184.18 449.62 184.18 449.76 179.05" /><polygon class="cls-21" points="448.76 186.02 451.36 188.61 447.73 192.24 445.04 189.54 448.76 186.02" /><polygon class="cls-21" points="443.7 190.32 443.7 193.99 438.58 193.99 438.58 190.18 443.7 190.32" /><polygon class="cls-21" points="437.16 189.56 434.56 192.15 430.94 188.53 433.63 185.83 437.16 189.56" /><polygon class="cls-21" points="432.47 184.62 428.8 184.62 428.8 179.5 432.62 179.5 432.47 184.62" /><polygon class="cls-21" points="433.47 177.66 430.87 175.06 434.5 171.44 437.2 174.13 433.47 177.66" /></g>
+</svg>

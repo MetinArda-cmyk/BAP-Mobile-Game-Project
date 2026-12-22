@@ -28,7 +28,12 @@ public static class StoryProgress
 
     public static bool IsUnlocked(int levelIndex)
     {
-        return levelIndex >= 0; // Test için tüm leveller açık
+        return levelIndex >= 0 && levelIndex <= HighestUnlockedIndex;
+    }
+
+    public static bool IsCompleted(int levelIndex)
+    {
+        return levelIndex >= 0 && levelIndex < HighestUnlockedIndex;
     }
 
     public static void StartLevel(int levelIndex)
@@ -54,6 +59,14 @@ public static class StoryProgress
 
     public static void CancelActiveLevel()
     {
+        PlayerPrefs.DeleteKey(ActiveLevelKey);
+        PlayerPrefs.Save();
+    }
+
+    // Unity Editor'da test etmek için çağrılabilir.
+    public static void UnlockUpTo(int maxLevelIndex)
+    {
+        PlayerPrefs.SetInt(HighestUnlockedKey, Mathf.Max(0, maxLevelIndex));
         PlayerPrefs.DeleteKey(ActiveLevelKey);
         PlayerPrefs.Save();
     }

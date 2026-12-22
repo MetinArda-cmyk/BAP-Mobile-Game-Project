@@ -10,6 +10,30 @@ public static class SceneNavigation
 {
     public const string MainMenuSceneName = "MainMenuScene";
 
+    static bool openStoryLevelSelectOnLoad;
+
+    /// <summary>
+    /// Bölüm sahnelerinden geri çıkıldığında doğrudan Ana Menü yerine
+    /// Bölüm Seçme (Story Level Select) panelini açmak için kullanılır.
+    /// </summary>
+    public static bool TryLoadStoryLevelSelect()
+    {
+        openStoryLevelSelectOnLoad = true;
+        if (!TryLoadMainMenu())
+        {
+            openStoryLevelSelectOnLoad = false;
+            return false;
+        }
+        return true;
+    }
+
+    public static bool ConsumeOpenStoryLevelSelectOnLoad()
+    {
+        bool shouldOpen = openStoryLevelSelectOnLoad;
+        openStoryLevelSelectOnLoad = false;
+        return shouldOpen;
+    }
+
     public static bool TryLoadMainMenu()
     {
         if (!Application.CanStreamedLevelBeLoaded(MainMenuSceneName))

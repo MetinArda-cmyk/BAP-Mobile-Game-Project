@@ -21,6 +21,7 @@ public class StoryLevelSelectManager : MonoBehaviour
 
     [Header("Seviye Düğmesi Görselleri (tüm düğmeler için ortak)")]
     [SerializeField] Sprite unlockedSprite;
+    [SerializeField] Sprite completedSprite;
     [SerializeField] Sprite lockedSprite;
 
     Coroutine focusRoutine;
@@ -100,7 +101,8 @@ public class StoryLevelSelectManager : MonoBehaviour
             int levelIndex = levelButton.LevelIndex;
             bool hasLevelData = levelIndex >= 0 && levelIndex < levels.Count;
             bool unlocked = hasLevelData && StoryProgress.IsUnlocked(levelIndex);
-            levelButton.SetState(this, unlocked, hasLevelData, unlockedSprite, lockedSprite);
+            bool completed = hasLevelData && StoryProgress.IsCompleted(levelIndex);
+            levelButton.SetState(this, unlocked, hasLevelData, unlockedSprite, lockedSprite, completed, completedSprite);
         }
     }
 

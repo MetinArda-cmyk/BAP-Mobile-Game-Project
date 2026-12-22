@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="337 69.5 115 31">
+  <defs xmlns="http://www.w3.org/2000/svg"><style>
+      .cls-1 {
+        fill: #ad8564;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-3, .cls-12, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        fill: none;
+      }
+
+      .cls-2, .cls-4, .cls-7, .cls-10, .cls-11 {
+        stroke: #9f595f;
+      }
+
+      .cls-13 {
+        font-size: 29.8px;
+      }
+
+      .cls-13, .cls-14 {
+        fill: #faf7f7;
+      }
+
+      .cls-13, .cls-14, .cls-15 {
+        font-family: Muffin-Regular, Muffin;
+      }
+
+      .cls-16 {
+        fill: #7c7c7c;
+      }
+
+      .cls-14 {
+        font-size: 19.16px;
+      }
+
+      .cls-17 {
+        fill: #eee1c8;
+      }
+
+      .cls-3, .cls-5 {
+        stroke: #d6c9b5;
+        stroke-width: .37px;
+      }
+
+      .cls-18, .cls-4, .cls-19 {
+        fill: #9f595f;
+      }
+
+      .cls-4 {
+        stroke-width: 1.11px;
+      }
+
+      .cls-4, .cls-5 {
+        opacity: .41;
+      }
+
+      .cls-20, .cls-21 {
+        fill: #e2d5c3;
+      }
+
+      .cls-20, .cls-19, .cls-22 {
+        opacity: .32;
+      }
+
+      .cls-15 {
+        fill: #50504f;
+        font-size: 15.94px;
+      }
+
+      .cls-12 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-12, .cls-6 {
+        stroke: #e0d2bf;
+      }
+
+      .cls-6 {
+        stroke-width: 1.41px;
+      }
+
+      .cls-7 {
+        stroke-width: .98px;
+      }
+
+      .cls-23 {
+        fill: #82674e;
+      }
+
+      .cls-22 {
+        fill: rgba(226, 225, 225, .32);
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        stroke: #e2e1e1;
+        stroke-width: 1.02px;
+      }
+
+      .cls-9 {
+        stroke: #e2d5c3;
+      }
+
+      .cls-25 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-10 {
+        stroke-width: 3.92px;
+      }
+
+      .cls-26 {
+        fill: #7f7b72;
+      }
+
+      .cls-11 {
+        opacity: .68;
+      }
+
+      .cls-27 {
+        fill: #3b2e27;
+      }
+
+      .cls-28 {
+        fill: #e2e1e1;
+      }
+    </style></defs>
+  <g xmlns="http://www.w3.org/2000/svg"><rect class="cls-21" x="337.56" y="70.05" width="113.8" height="29.63" rx="7.81" ry="7.81" /></g>
+</svg>

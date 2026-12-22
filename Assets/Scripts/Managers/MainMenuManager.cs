@@ -55,6 +55,13 @@ public class MainMenuManager : MonoBehaviour
         RefreshUI();
         
         // Uygulama açılış animasyonu
+        if (SceneNavigation.ConsumeOpenStoryLevelSelectOnLoad() && storyLevelSelect != null)
+        {
+            CanvasGroup mainCG = mainMenuPanel != null ? mainMenuPanel.GetComponent<CanvasGroup>() : null;
+            if (mainCG != null) mainCG.alpha = 1f;
+            storyLevelSelect.OpenStoryMode();
+            return;
+        }
         StartCoroutine(PlayOpeningAnimation());
     }
 

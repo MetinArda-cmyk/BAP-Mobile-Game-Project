@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 841.9 595.3">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        font-size: 16.8px;
+      }
+
+      .st0, .st1 {
+        fill: #231f20;
+        font-family: Muffin-Regular, Muffin;
+      }
+
+      .st1 {
+        font-size: 17px;
+      }
+
+      .st2 {
+        stroke-dasharray: 10.4 10.4;
+      }
+
+      .st2, .st3, .st4, .st5, .st6, .st7, .st8 {
+        fill: none;
+      }
+
+      .st2, .st3, .st4, .st6, .st8 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .st2, .st3, .st4, .st8 {
+        stroke: #7d7d7d;
+        stroke-width: 2px;
+      }
+
+      .st9 {
+        fill: #d49da4;
+      }
+
+      .st10 {
+        fill: #7d7d7d;
+      }
+
+      .st3 {
+        stroke-dasharray: 14.3 14.3;
+      }
+
+      .st11, .st12 {
+        fill: #a05960;
+      }
+
+      .st4 {
+        stroke-dasharray: 11.7 11.7;
+      }
+
+      .st5 {
+        stroke-width: 1.5px;
+      }
+
+      .st5, .st7 {
+        stroke: #e2e1e1;
+        stroke-miterlimit: 10;
+      }
+
+      .st12, .st13 {
+        opacity: .3;
+      }
+
+      .st6 {
+        stroke: #b4656c;
+        stroke-width: 2px;
+      }
+
+      .st13 {
+        fill: #e5b1b7;
+      }
+
+      .st7 {
+        stroke-width: 2.4px;
+      }
+
+      .st14 {
+        fill: #e2e1e1;
+      }
+    </style>
+  </defs>
+  <g>
+    <g>
+      <line class="st8" x1="467.4" y1="213.1" x2="463.2" y2="217.5"/>
+      <line class="st2" x1="456" y1="225" x2="416.4" y2="266.2"/>
+      <line class="st8" x1="412.8" y1="269.9" x2="408.6" y2="274.3"/>
+    </g>
+    <g>
+      <line class="st8" x1="413.7" y1="299.2" x2="419.2" y2="301.9"/>
+      <line class="st4" x1="429.7" y1="307" x2="466.6" y2="324.8"/>
+      <line class="st8" x1="471.9" y1="327.3" x2="477.4" y2="330"/>
+    </g>
+    <g>
+      <line class="st8" x1="487.2" y1="382" x2="482.2" y2="385.5"/>
+      <line class="st3" x1="470.5" y1="393.7" x2="429.6" y2="422.3"/>
+      <line class="st8" x1="423.8" y1="426.3" x2="418.8" y2="429.8"/>
+    </g>
+  </g>
+  <line class="st6" x1="374.6" y1="115.9" x2="437.5" y2="169.6"/>
+  <g>
+    <circle class="st12" cx="90.3" cy="67.3" r="47.1"/>
+    <circle class="st11" cx="90.3" cy="67.3" r="40.5"/>
+  </g>
+  <g>
+    <circle class="st13" cx="90.3" cy="254.3" r="47.1"/>
+    <circle class="st9" cx="90.3" cy="254.3" r="40.5"/>
+  </g>
+  <g>
+    <circle class="st13" cx="347.8" cy="100" r="30.8"/>
+    <circle class="st9" cx="347.8" cy="100" r="26.5"/>
+  </g>
+  <g>
+    <g>
+      <circle class="st14" cx="90.3" cy="457.6" r="47.1"/>
+      <circle class="st10" cx="90.3" cy="457.6" r="40.5"/>
+    </g>
+    <g>
+      <circle class="st7" cx="90.3" cy="464.8" r="1.8"/>
+      <rect class="st7" x="74.2" y="454.1" width="32.1" height="21.4" rx="3.6" ry="3.6"/>
+      <path class="st7" d="M81.4,454.1v-5.4c0-4.9,3.9-8.9,8.9-8.9s8.9,4,8.9,8.9v5.4"/>
+    </g>
+  </g>
+  <g>
+    <g>
+      <circle class="st14" cx="383.7" cy="292.3" r="30.8"/>
+      <circle class="st10" cx="383.7" cy="292.3" r="26.5"/>
+    </g>
+    <g>
+      <circle class="st5" cx="383.7" cy="296.9" r="1.2"/>
+      <rect class="st5" x="373.1" y="289.9" width="21" height="14" rx="2.3" ry="2.3"/>
+      <path class="st5" d="M377.8,289.9v-3.5c0-3.2,2.6-5.8,5.9-5.8s5.8,2.6,5.8,5.8v3.5"/>
+    </g>
+  </g>
+  <g>
+    <g>
+      <circle class="st14" cx="497.3" cy="353.8" r="30.8"/>
+      <circle class="st10" cx="497.3" cy="353.8" r="26.5"/>
+    </g>
+    <g>
+      <circle class="st5" cx="497.3" cy="358.5" r="1.2"/>
+      <rect class="st5" x="486.8" y="351.5" width="21" height="14" rx="2.3" ry="2.3"/>
+      <path class="st5" d="M491.5,351.5v-3.5c0-3.2,2.6-5.8,5.8-5.8s5.9,2.6,5.9,5.8v3.5"/>
+    </g>
+  </g>
+  <g>
+    <g>
+      <circle class="st14" cx="393.3" cy="447.2" r="30.8"/>
+      <circle class="st10" cx="393.3" cy="447.2" r="26.5"/>
+    </g>
+    <g>
+      <circle class="st5" cx="393.3" cy="451.9" r="1.2"/>
+      <rect class="st5" x="382.8" y="444.9" width="21" height="14" rx="2.3" ry="2.3"/>
+      <path class="st5" d="M387.4,444.9v-3.6c0-3.2,2.7-5.8,5.9-5.8s5.8,2.6,5.8,5.8v3.6"/>
+    </g>
+  </g>
+  <text/>
+  <text class="st0" transform="translate(64.6 548.6)"><tspan x="0" y="0">KİLİTLİ</tspan></text>
+  <text class="st0" transform="translate(72.6 158.1)"><tspan x="0" y="0">AÇIK</tspan></text>
+  <text class="st0" transform="translate(7.7 344.2)"><tspan x="0" y="0">LEVEL KAZANDIKTAN </tspan><tspan x="0" y="20.1">SONRAKİ HALİ</tspan></text>
+  <text class="st1" transform="translate(444.3 83.1)"><tspan x="0" y="0">Seviyeyi tamamladığı zaman yol çizgisi tamamlanır </tspan><tspan x="0" y="20.4">eğer tamamlamadıysa çizgili görünüm devam eder. </tspan><tspan x="0" y="40.9"> </tspan></text>
+  <g>
+    <circle class="st12" cx="461.6" cy="188" r="30.8"/>
+    <circle class="st11" cx="461.6" cy="188" r="26.5"/>
+  </g>
+</svg>

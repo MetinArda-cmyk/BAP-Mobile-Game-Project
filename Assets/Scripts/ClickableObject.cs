@@ -33,6 +33,8 @@ public class ClickableObject : MonoBehaviour
     
         // Button'ın görsel transition'ını kapat, kendi animasyonlarımız var
         btn.transition = Selectable.Transition.None;
+        btn.interactable = isInteractable;
+        if (objectImage != null) objectImage.raycastTarget = isInteractable;
     }
 
     //  Dışarıdan kontrol
@@ -51,6 +53,9 @@ public class ClickableObject : MonoBehaviour
     {
         isInteractable = state;
         onClickCallback = callback;
+        Button btn = GetComponent<Button>();
+        if (btn != null) btn.interactable = state;
+        if (objectImage != null) objectImage.raycastTarget = state;
     }
 
     public void ShowHint(bool show)

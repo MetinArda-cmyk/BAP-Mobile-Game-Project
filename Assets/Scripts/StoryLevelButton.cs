@@ -99,7 +99,9 @@ public class StoryLevelButton : MonoBehaviour, IPointerDownHandler, IPointerUpHa
         bool unlocked,
         bool hasLevelData,
         Sprite unlockedSprite = null,
-        Sprite lockedSprite = null)
+        Sprite lockedSprite = null,
+        bool completed = false,
+        Sprite completedSprite = null)
     {
         EnsureReferences();
         levelSelectManager = manager;
@@ -110,11 +112,14 @@ public class StoryLevelButton : MonoBehaviour, IPointerDownHandler, IPointerUpHa
         button.interactable = unlocked;
 
         if (lockOverlay != null) lockOverlay.SetActive(!unlocked);
-        if (stateText != null) stateText.text = unlocked ? "AÇIK" : "KİLİTLİ";
+        if (stateText != null)
+            stateText.text = !unlocked ? "KİLİTLİ" : (completed ? "TAMAMLANDI" : "AÇIK");
 
         if (backgroundImage != null)
         {
-            Sprite target = unlocked ? unlockedSprite : lockedSprite;
+            Sprite target = !unlocked
+                ? lockedSprite
+                : (completed && completedSprite != null ? completedSprite : unlockedSprite);
             if (target != null) backgroundImage.sprite = target;
         }
     }
