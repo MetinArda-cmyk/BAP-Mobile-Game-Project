@@ -36,7 +36,7 @@ public class PointClickGame : MonoBehaviour
     {
         audioSource = gameObject.AddComponent<AudioSource>();
         if (taskPanel) taskPanel.SetActive(false);
-        allObjects.AddRange(FindObjectsByType<ClickableObject>(FindObjectsSortMode.None));
+        allObjects.AddRange(FindObjectsByType<ClickableObject>());
     }
 
     public void StartTask(WordTask task, System.Action onComplete)

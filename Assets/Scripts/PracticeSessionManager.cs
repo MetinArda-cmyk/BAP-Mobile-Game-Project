@@ -377,7 +377,7 @@ public class PracticeSessionManager : MonoBehaviour
         text.text = value;
         // Her kelime için elle kutu büyütmek yerine metin mevcut buton alanına
         // sığar: önce satıra böler, gerekirse okunabilir alt sınıra kadar küçülür.
-        text.enableWordWrapping = true;
+        text.textWrappingMode = TextWrappingModes.Normal;
         text.enableAutoSizing = true;
         text.fontSizeMin = 16f;
         text.fontSizeMax = Mathf.Max(22f, text.fontSize);

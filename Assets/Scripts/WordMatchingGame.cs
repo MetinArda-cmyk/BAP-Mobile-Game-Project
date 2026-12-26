@@ -278,7 +278,7 @@ public class WordMatchingGame : MonoBehaviour
         text.text = value;
         // Uzun İngilizce/Türkçe karşılıklar, sabit tasarımlı kutuların dışına
         // taşmak yerine satıra bölünür ve gerekirse font küçülür.
-        text.enableWordWrapping = true;
+        text.textWrappingMode = TextWrappingModes.Normal;
         text.enableAutoSizing = true;
         text.fontSizeMin = 16f;
         text.fontSizeMax = Mathf.Max(22f, text.fontSize);

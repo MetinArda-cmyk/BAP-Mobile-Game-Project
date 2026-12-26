@@ -37,7 +37,6 @@ public class SceneDialogueSystem : MonoBehaviour
     Vector3 jamesOnscreenPos;
 
     AudioSource audioSource;
-    bool waitingForTap = false;
 
     void Awake()
     {
