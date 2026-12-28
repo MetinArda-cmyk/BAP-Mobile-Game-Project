@@ -1237,7 +1237,6 @@ RectTransform:
   - {fileID: 500000081}
   - {fileID: 500000109}
   - {fileID: 500000123}
-  - {fileID: 500000901}
   - {fileID: 500000155}
   - {fileID: 500000167}
   - {fileID: 500000255}
@@ -1291,8 +1290,8 @@ MonoBehaviour:
   animateCharacterEntrance: 0
   dimInactiveSpeaker: 1
   correctAnswerVFX: {fileID: 500000902}
-  correctAnswerSfx: {fileID: 8300000, guid: 2464d5affba915d45b7b2324105530f2, type: 3}
-  wrongAnswerSfx: {fileID: 8300000, guid: 541dd01f44b8bc44db53930fb1636122, type: 3}
+  correctAnswerSfx: {fileID: 8300000, guid: 3b675bd3e1434c12b8e455bf1ddf5cd9, type: 3}
+  wrongAnswerSfx: {fileID: 8300000, guid: 4675042a7f3d49f0aceb1732aca4e31c, type: 3}
 --- !u!1 &500000061
 GameObject:
   m_ObjectHideFlags: 0
@@ -1835,8 +1834,9 @@ MonoBehaviour:
   taskText: {fileID: 500000070}
   taskTextTR: {fileID: 500000074}
   feedbackText: {fileID: 500000078}
-  correctSound: {fileID: 0}
-  wrongSound: {fileID: 0}
+  correctSound: {fileID: 8300000, guid: 3b675bd3e1434c12b8e455bf1ddf5cd9, type: 3}
+  wrongSound: {fileID: 8300000, guid: 4675042a7f3d49f0aceb1732aca4e31c, type: 3}
+  correctAnswerVFX: {fileID: 500000902}
   feedbackDuration: 1.2
   maxWrongAttempts: 2
 --- !u!1 &500000080
@@ -7710,6 +7710,9 @@ MonoBehaviour:
   correctColor: {r: 0.45, g: 0.85, b: 0.45, a: 1}
   wrongColor: {r: 0.95, g: 0.4, b: 0.4, a: 1}
   wrongFeedbackDuration: 0.5
+  correctAnswerVFX: {fileID: 500000902}
+  correctSound: {fileID: 8300000, guid: 3b675bd3e1434c12b8e455bf1ddf5cd9, type: 3}
+  wrongSound: {fileID: 8300000, guid: 4675042a7f3d49f0aceb1732aca4e31c, type: 3}
 --- !u!1 &756357459
 GameObject:
   m_ObjectHideFlags: 0
@@ -7898,6 +7901,7 @@ RectTransform:
   m_Children:
   - {fileID: 500000001}
   - {fileID: 500000056}
+  - {fileID: 500000901}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -8038,7 +8042,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 500000059}
+  m_Father: {fileID: 1036834858}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -8057,10 +8061,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d31677c527f4420dac47c3cadbc81892, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CorrectAnswerVFX
-  minParticleCount: 18
-  maxParticleCount: 22
+  particleTheme: 2
+  customParticleSprite: {fileID: 0}
+  minParticleCount: 16
+  maxParticleCount: 20
   minLifetime: 0.6
-  maxLifetime: 0.8
+  maxLifetime: 0.85
   minHorizontalSpeed: 320
   maxHorizontalSpeed: 760
   minVerticalSpeed: 320
@@ -8071,8 +8077,8 @@ MonoBehaviour:
   maxAngularSpeed: 360
   confettiSizeMin: {x: 25, y: 40}
   confettiSizeMax: {x: 40, y: 60}
-  starSizeMin: 55
-  starSizeMax: 90
+  starSizeMin: 64
+  starSizeMax: 96
   starRatio: 1
   punchScale: 1.1
   punchDuration: 0.15
@@ -8080,11 +8086,10 @@ MonoBehaviour:
   shockwaveExpandPixels: 90
   shockwaveColor: {r: 0.55, g: 0.95, b: 0.58, a: 0.9}
   palette:
-  - {r: 0.298, g: 0.686, b: 0.314, a: 1}
+  - {r: 0.259, g: 0.647, b: 0.961, a: 1}
   - {r: 0.4, g: 0.733, b: 0.416, a: 1}
-  - {r: 0.506, g: 0.78, b: 0.518, a: 1}
   - {r: 1, g: 0.835, b: 0.31, a: 1}
-  - {r: 1, g: 0.792, b: 0.157, a: 1}
+  - {r: 0.937, g: 0.325, b: 0.314, a: 1}
   - {r: 1, g: 1, b: 1, a: 1}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

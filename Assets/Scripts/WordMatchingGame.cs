@@ -26,6 +26,15 @@ public class WordMatchingGame : MonoBehaviour
     [SerializeField] Color wrongColor = new Color(0.95f, 0.4f, 0.4f);
     [SerializeField] float wrongFeedbackDuration = 0.5f;
 
+    [Header("VFX (Opsiyonel)")]
+    [SerializeField] CorrectAnswerVFX correctAnswerVFX;
+
+    [Header("Ses (Opsiyonel)")]
+    [SerializeField] AudioClip correctSound;
+    [SerializeField] AudioClip wrongSound;
+
+    AudioSource audioSource;
+
     readonly Dictionary<Button, string> englishIds = new Dictionary<Button, string>();
     readonly Dictionary<Button, string> turkishIds = new Dictionary<Button, string>();
     readonly Dictionary<string, Button> englishById = new Dictionary<string, Button>();
@@ -49,6 +58,7 @@ public class WordMatchingGame : MonoBehaviour
 
     void Awake()
     {
+        audioSource = gameObject.AddComponent<AudioSource>();
         if (matchingPanel != null) matchingPanel.SetActive(false);
     }
 
@@ -58,6 +68,9 @@ public class WordMatchingGame : MonoBehaviour
 
         while (!roundComplete)
             yield return null;
+
+        if (correctAnswerVFX != null)
+            yield return new WaitForSeconds(correctAnswerVFX.MaxEffectDuration);
 
         if (matchingPanel != null) matchingPanel.SetActive(false);
     }
@@ -231,10 +244,19 @@ public class WordMatchingGame : MonoBehaviour
 
         if (selectedEnglishId == selectedTurkishId)
         {
-            SetButtonColor(englishById[selectedEnglishId], correctColor);
-            SetButtonColor(turkishById[selectedTurkishId], correctColor);
-            englishById[selectedEnglishId].interactable = false;
-            turkishById[selectedTurkishId].interactable = false;
+            Button englishButton = englishById[selectedEnglishId];
+            Button turkishButton = turkishById[selectedTurkishId];
+            SetButtonColor(englishButton, correctColor);
+            SetButtonColor(turkishButton, correctColor);
+            englishButton.interactable = false;
+            turkishButton.interactable = false;
+            if (correctAnswerVFX != null)
+            {
+                correctAnswerVFX.PlayCorrectAnswerVFX(englishButton.GetComponent<RectTransform>());
+                correctAnswerVFX.PlayCorrectAnswerVFX(turkishButton.GetComponent<RectTransform>());
+            }
+            if (correctSound != null && audioSource != null)
+                audioSource.PlayOneShot(correctSound);
             LearningContentTracker.RecordLearningCorrect(selectedEnglishId, currentContext);
 
             matchedCount++;
@@ -252,6 +274,8 @@ public class WordMatchingGame : MonoBehaviour
         resolvingPair = true;
         SetButtonColor(englishById[selectedEnglishId], wrongColor);
         SetButtonColor(turkishById[selectedTurkishId], wrongColor);
+        if (wrongSound != null && audioSource != null)
+            audioSource.PlayOneShot(wrongSound);
         practiceDefinitions.TryGetValue(selectedEnglishId, out PracticeContentDefinition definition);
         LearningContentTracker.RecordLearningWrong(selectedEnglishId, currentContext, definition);
         yield return new WaitForSeconds(wrongFeedbackDuration);

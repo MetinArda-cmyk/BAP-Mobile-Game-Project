@@ -16,6 +16,9 @@ public class PointClickGame : MonoBehaviour
     [SerializeField] AudioClip correctSound;
     [SerializeField] AudioClip wrongSound;
 
+    [Header("VFX (Opsiyonel)")]
+    [SerializeField] CorrectAnswerVFX correctAnswerVFX;
+
     [Header("Ayarlar")]
     [SerializeField] float feedbackDuration = 1.5f;
     [SerializeField] int maxWrongAttempts = 2;
@@ -116,7 +119,11 @@ public class PointClickGame : MonoBehaviour
 
         foreach (var obj in allObjects)
             if (obj.objectId == objectId)
-                obj.ShowCorrect();
+            {
+                obj.ShowCorrect(correctAnswerVFX == null);
+                if (correctAnswerVFX != null)
+                    correctAnswerVFX.PlayCorrectAnswerVFX(obj.GetComponent<RectTransform>());
+            }
 
         if (correctSound != null) audioSource.PlayOneShot(correctSound);
         if (feedbackText)

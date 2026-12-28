@@ -73,11 +73,12 @@ public class ClickableObject : MonoBehaviour
         hintPulseCoroutine = StartCoroutine(PulseHint());
     }
 
-    public void ShowCorrect()
+    public void ShowCorrect(bool playScaleAnimation = true)
     {
         ShowHint(false);
         if (objectImage != null) objectImage.color = correctColor;
-        StartCoroutine(CorrectAnimation());
+        if (playScaleAnimation)
+            StartCoroutine(CorrectAnimation());
     }
 
     public void ShowWrong()
