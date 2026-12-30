@@ -81,6 +81,9 @@ public class DialogueChoiceManager : MonoBehaviour
     bool tapReceived = false;
     bool choiceMade = false;
     string lastChoiceId = "";
+    DialogueTurn lastShownTurn;
+    string activeBlankTemplate = "";
+    bool activeQuestionFillsDialogueBlank = false;
 
     void Awake()
     {
@@ -180,6 +183,9 @@ public class DialogueChoiceManager : MonoBehaviour
         if (exchange == null) yield break;
 
         SetDialogueVisualsVisible(true);
+        lastShownTurn = null;
+        activeBlankTemplate = "";
+        activeQuestionFillsDialogueBlank = false;
 
         if (exchange.turns != null)
         {
@@ -217,6 +223,7 @@ public class DialogueChoiceManager : MonoBehaviour
 
     IEnumerator ShowDialogueTurn(DialogueTurn turn)
     {
+        lastShownTurn = turn;
         if (dialoguePanel) dialoguePanel.SetActive(true);
         if (continueHint) continueHint.SetActive(false);
 
@@ -254,6 +261,23 @@ public class DialogueChoiceManager : MonoBehaviour
         return string.IsNullOrWhiteSpace(speaker) ? "" : speaker.Trim();
     }
 
+    void ApplySpeakerPrefixToDialogueHeader(string speakerPrefix)
+    {
+        if (string.IsNullOrWhiteSpace(speakerPrefix)) return;
+
+        bool isNpc = !string.Equals(speakerPrefix.Trim(), "james", System.StringComparison.OrdinalIgnoreCase);
+        HighlightSpeaker(isNpc);
+
+        if (speakerNameText == null) return;
+        string display = GetSpeakerDisplayName(speakerPrefix);
+        string current = speakerNameText.text ?? "";
+        int tagIdx = current.IndexOf("<pos=", System.StringComparison.OrdinalIgnoreCase);
+        if (tagIdx >= 0)
+            speakerNameText.text = display + current.Substring(tagIdx);
+        else
+            speakerNameText.text = display;
+    }
+
     // ─── Soru Göster
 
     IEnumerator ShowQuestion(ChoiceQuestion question)
@@ -269,12 +293,62 @@ public class DialogueChoiceManager : MonoBehaviour
                 BuildPracticeDefinition(question)
             );
 
-        if (blankSentencePanel)
+        bool hasBlankInQuestion = !string.IsNullOrWhiteSpace(question.blankSentence) &&
+                                  Regex.IsMatch(question.blankSentence, @"_{2,}");
+        bool hasBlankInLastTurn = lastShownTurn != null &&
+                                  !string.IsNullOrWhiteSpace(lastShownTurn.text) &&
+                                  Regex.IsMatch(lastShownTurn.text, @"_{2,}");
+
+        activeQuestionFillsDialogueBlank = hasBlankInQuestion || hasBlankInLastTurn;
+        activeBlankTemplate = "";
+
+        if (activeQuestionFillsDialogueBlank)
         {
-            blankSentencePanel.SetActive(true);
-            blankSentencePanel.transform.SetAsLastSibling();
+            // Üstteki beyaz soru kutusunu tamamen gizle; cümle yalnızca alttaki diyalog alanında dursun.
+            if (blankSentencePanel) blankSentencePanel.SetActive(false);
+            SetDialogueVisualsVisible(true);
+
+            if (hasBlankInLastTurn)
+            {
+                activeBlankTemplate = lastShownTurn.text;
+            }
+            else if (hasBlankInQuestion)
+            {
+                string rawBlank = question.blankSentence.Trim();
+                Match speakerPrefixMatch = Regex.Match(rawBlank, @"^([A-Za-zÇĞİÖŞÜçğıöşü]+):\s*(.+)$");
+                if (speakerPrefixMatch.Success)
+                {
+                    ApplySpeakerPrefixToDialogueHeader(speakerPrefixMatch.Groups[1].Value);
+                    rawBlank = speakerPrefixMatch.Groups[2].Value;
+                }
+                activeBlankTemplate = Regex.Replace(rawBlank, @"_{2,}", "_____");
+            }
+
+            if (dialogueText != null && !string.IsNullOrEmpty(activeBlankTemplate))
+                dialogueText.text = activeBlankTemplate;
         }
-        if (blankSentenceText) blankSentenceText.text = question.blankSentence;
+        else
+        {
+            string strippedPrompt = Regex.Replace(question.blankSentence ?? "", @"^[^:\n]+:\s*", "").Trim();
+            bool isDuplicateOfLastTurn = lastShownTurn != null &&
+                                         !string.IsNullOrWhiteSpace(lastShownTurn.text) &&
+                                         string.Equals(strippedPrompt, lastShownTurn.text.Trim(), System.StringComparison.OrdinalIgnoreCase);
+
+            if (string.IsNullOrWhiteSpace(question.blankSentence) || isDuplicateOfLastTurn)
+            {
+                if (blankSentencePanel) blankSentencePanel.SetActive(false);
+            }
+            else
+            {
+                if (blankSentencePanel)
+                {
+                    blankSentencePanel.SetActive(true);
+                    blankSentencePanel.transform.SetAsLastSibling();
+                }
+                if (blankSentenceText) blankSentenceText.text = question.blankSentence;
+            }
+        }
+
         if (choicePanel)
         {
             choicePanel.SetActive(true);
@@ -334,11 +408,24 @@ public class DialogueChoiceManager : MonoBehaviour
         if (isCorrect)
         {
             if (feedbackPanel) feedbackPanel.SetActive(false);
-            if (blankSentenceText)
-                blankSentenceText.text = question.blankSentence.Replace(
-                    "___",
-                    $"<color=#4CAF50><b>{GetOptionText(question, lastChoiceId)}</b></color>"
+            string chosenOptionText = GetOptionText(question, lastChoiceId);
+
+            if (activeQuestionFillsDialogueBlank && dialogueText != null && !string.IsNullOrEmpty(activeBlankTemplate))
+            {
+                dialogueText.text = Regex.Replace(
+                    activeBlankTemplate,
+                    @"_{2,}",
+                    $"<color=#4CAF50><b>{chosenOptionText}</b></color>"
                 );
+            }
+            else if (blankSentencePanel != null && blankSentencePanel.activeSelf && blankSentenceText != null && !string.IsNullOrEmpty(question.blankSentence))
+            {
+                blankSentenceText.text = Regex.Replace(
+                    question.blankSentence,
+                    @"_{2,}",
+                    $"<color=#4CAF50><b>{chosenOptionText}</b></color>"
+                );
+            }
         }
         else
         {

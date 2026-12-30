@@ -46,8 +46,22 @@ public class PracticeSessionManager : MonoBehaviour
     [SerializeField, Min(1)] int maximumQuestionCount = 10;
     [SerializeField, Min(1f)] float secondsPerQuestion = 15f;
     [SerializeField] Color normalAnswerColor = Color.white;
-    [SerializeField] Color correctAnswerColor = new Color(0.35f, 0.82f, 0.42f);
-    [SerializeField] Color wrongAnswerColor = new Color(0.9f, 0.32f, 0.32f);
+    [SerializeField] Color correctAnswerColor = new Color(0.45f, 0.88f, 0.45f);
+    [SerializeField] Color wrongAnswerColor = new Color(0.92f, 0.40f, 0.40f);
+
+    [Header("Görseller ve Rozet")]
+    [SerializeField] Sprite answerButtonSprite;
+    [SerializeField] Sprite backButtonSprite;
+    [SerializeField] Image feedbackBadgeImage;
+    [SerializeField] Sprite correctBadgeSprite;
+    [SerializeField] Sprite wrongBadgeSprite;
+    [SerializeField] Vector2 feedbackBadgePosition = new Vector2(0f, -405f);
+    [SerializeField] Vector2 feedbackBadgeSize = new Vector2(270f, 270f);
+
+    const string AnswerButtonSpritePath = "Button Images/New Designs/Sliced/btn_secondary_shadow";
+    const string BackButtonSpritePath = "Button Images/New Designs/Sliced/btn_back_shadow";
+    const string CorrectBadgeResourcePath = "Button Images/Feedback/feedback_dogru";
+    const string WrongBadgeResourcePath = "Button Images/Feedback/feedback_yanlis";
 
     readonly List<PracticeContentDefinition> sessionQuestions = new List<PracticeContentDefinition>();
     readonly List<string> currentAnswers = new List<string>();
@@ -68,6 +82,9 @@ public class PracticeSessionManager : MonoBehaviour
     {
         if (legacyContinueButton != null)
             legacyContinueButton.gameObject.SetActive(false);
+
+        LoadVisualAssets();
+        ApplyVisualTheme();
 
         newSessionButton?.onClick.AddListener(OpenPractice);
         AddExitListener(exitButton);
@@ -115,6 +132,7 @@ public class PracticeSessionManager : MonoBehaviour
     {
         StopQuestionTimer();
         StopNextTapWait();
+        HideFeedbackBadge();
         if (practicePanel != null) practicePanel.SetActive(false);
 
         if (ExitRequested != null)
@@ -139,6 +157,7 @@ public class PracticeSessionManager : MonoBehaviour
         }
 
         SetPanelState(showQuestion: true, showEmpty: false, showResult: false);
+        HideFeedbackBadge();
         answerLocked = false;
         PracticeContentDefinition question = sessionQuestions[questionIndex];
         PracticePoolStore.MarkQuestionPresented(question.contentId);
@@ -173,6 +192,8 @@ public class PracticeSessionManager : MonoBehaviour
 
             string answer = currentAnswers[i];
             button.interactable = true;
+            button.transform.localScale = Vector3.one;
+            ApplySecondaryButtonVisual(button, false);
             SetButtonText(button, answer);
             SetButtonColor(button, normalAnswerColor);
             button.onClick.RemoveAllListeners();
@@ -213,16 +234,18 @@ public class PracticeSessionManager : MonoBehaviour
         {
             correctCount++;
             SetButtonColor(selectedButton, correctAnswerColor);
-            if (feedbackText != null) feedbackText.text = "✓ Doğru!";
+            if (feedbackText != null) feedbackText.text = string.Empty;
         }
         else
         {
             wrongCount++;
             SetButtonColor(selectedButton, wrongAnswerColor);
             HighlightCorrectAnswer(question.correctAnswer);
-            if (feedbackText != null) feedbackText.text = $"Doğru cevap: {question.correctAnswer}";
+            if (feedbackText != null)
+                feedbackText.text = $"Doğru cevap: <color=#6EE778><b>{question.correctAnswer}</b></color>";
         }
 
+        ShowFeedbackBadge(isCorrect);
         LearningContentTracker.RecordPracticeAnswer(question.contentId, isCorrect);
         WaitForNextTap();
     }
@@ -237,8 +260,10 @@ public class PracticeSessionManager : MonoBehaviour
 
         PracticeContentDefinition question = sessionQuestions[questionIndex];
         HighlightCorrectAnswer(question.correctAnswer);
-        if (feedbackText != null) feedbackText.text = $"Süre doldu. Doğru cevap: {question.correctAnswer}";
+        if (feedbackText != null)
+            feedbackText.text = $"Süre doldu! Doğru cevap: <color=#6EE778><b>{question.correctAnswer}</b></color>";
 
+        ShowFeedbackBadge(false);
         LearningContentTracker.RecordPracticeAnswer(question.contentId, false, timedOut: true);
         WaitForNextTap();
     }
@@ -274,6 +299,7 @@ public class PracticeSessionManager : MonoBehaviour
     void ShowResult()
     {
         StopQuestionTimer();
+        HideFeedbackBadge();
         SetPanelState(showQuestion: false, showEmpty: false, showResult: true);
 
         if (resultText != null)
@@ -292,6 +318,7 @@ public class PracticeSessionManager : MonoBehaviour
 
     void ShowEmptyPoolMessage()
     {
+        HideFeedbackBadge();
         SetPanelState(showQuestion: false, showEmpty: true, showResult: false);
         if (emptyPoolText == null) return;
 
@@ -375,13 +402,182 @@ public class PracticeSessionManager : MonoBehaviour
         if (text == null) return;
 
         text.text = value;
+        text.color = new Color(0.20f, 0.16f, 0.14f, 1f);
+        text.fontStyle = FontStyles.Bold;
+        text.raycastTarget = false;
         // Her kelime için elle kutu büyütmek yerine metin mevcut buton alanına
         // sığar: önce satıra böler, gerekirse okunabilir alt sınıra kadar küçülür.
         text.textWrappingMode = TextWrappingModes.Normal;
         text.enableAutoSizing = true;
-        text.fontSizeMin = 16f;
-        text.fontSizeMax = Mathf.Max(22f, text.fontSize);
+        text.fontSizeMin = 22f;
+        text.fontSizeMax = 44f;
         text.overflowMode = TextOverflowModes.Ellipsis;
+    }
+
+    void LoadVisualAssets()
+    {
+        if (answerButtonSprite == null)
+            answerButtonSprite = Resources.Load<Sprite>(AnswerButtonSpritePath);
+        if (backButtonSprite == null)
+            backButtonSprite = Resources.Load<Sprite>(BackButtonSpritePath);
+        if (correctBadgeSprite == null)
+            correctBadgeSprite = LoadSpriteWithFallback(CorrectBadgeResourcePath);
+        if (wrongBadgeSprite == null)
+            wrongBadgeSprite = LoadSpriteWithFallback(WrongBadgeResourcePath);
+    }
+
+    static Sprite LoadSpriteWithFallback(string resourcePath)
+    {
+        Sprite sp = Resources.Load<Sprite>(resourcePath);
+        if (sp != null) return sp;
+
+        Texture2D tex = Resources.Load<Texture2D>(resourcePath);
+        if (tex != null)
+            return Sprite.Create(tex, new Rect(0f, 0f, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100f);
+
+        return null;
+    }
+
+    void ApplyVisualTheme()
+    {
+        foreach (Button btn in answerButtons)
+            ApplySecondaryButtonVisual(btn, false);
+
+        ApplySecondaryButtonVisual(newSessionButton, true);
+        ApplySecondaryButtonVisual(emptyPoolExitButton, true);
+        ApplySecondaryButtonVisual(resultExitButton, true);
+        ApplyBackButtonVisual(exitButton);
+    }
+
+    void ApplySecondaryButtonVisual(Button button, bool ensureMenuLabel)
+    {
+        if (button == null) return;
+
+        Image img = button.GetComponent<Image>();
+        if (img != null && answerButtonSprite != null)
+        {
+            img.sprite = answerButtonSprite;
+            img.type = Image.Type.Sliced;
+            img.pixelsPerUnitMultiplier = 1f;
+            img.color = Color.white;
+        }
+
+        TextMeshProUGUI txt = button.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (txt != null)
+        {
+            if (ensureMenuLabel && (string.IsNullOrWhiteSpace(txt.text) || string.Equals(txt.text.Trim(), "Button", StringComparison.OrdinalIgnoreCase)))
+                txt.text = "Ana Menüye Dön";
+            txt.color = new Color(0.20f, 0.16f, 0.14f, 1f);
+            txt.fontStyle = FontStyles.Bold;
+            txt.raycastTarget = false;
+        }
+    }
+
+    void ApplyBackButtonVisual(Button button)
+    {
+        if (button == null) return;
+
+        RectTransform rt = button.GetComponent<RectTransform>();
+        if (rt != null)
+        {
+            rt.anchorMin = new Vector2(0f, 1f);
+            rt.anchorMax = new Vector2(0f, 1f);
+            rt.pivot = new Vector2(0f, 1f);
+            rt.anchoredPosition = new Vector2(24f, -24f);
+            rt.sizeDelta = new Vector2(110f, 110f);
+        }
+
+        Image img = button.GetComponent<Image>();
+        if (img != null && backButtonSprite != null)
+        {
+            img.sprite = backButtonSprite;
+            img.type = Image.Type.Simple;
+            img.preserveAspect = true;
+            img.color = Color.white;
+        }
+
+        TextMeshProUGUI txt = button.GetComponentInChildren<TextMeshProUGUI>(true);
+        if (txt != null)
+        {
+            txt.text = string.Empty;
+            txt.gameObject.SetActive(false);
+        }
+    }
+
+    void EnsureFeedbackBadge()
+    {
+        if (feedbackBadgeImage != null) return;
+
+        Transform parent = questionPanel != null
+            ? questionPanel.transform
+            : (practicePanel != null ? practicePanel.transform : transform);
+
+        GameObject go = new GameObject("PracticeFeedbackBadge", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        RectTransform rt = (RectTransform)go.transform;
+        rt.SetParent(parent, false);
+        rt.anchorMin = new Vector2(0.5f, 0.5f);
+        rt.anchorMax = new Vector2(0.5f, 0.5f);
+        rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition = feedbackBadgePosition;
+        rt.sizeDelta = feedbackBadgeSize;
+
+        feedbackBadgeImage = go.GetComponent<Image>();
+        feedbackBadgeImage.raycastTarget = false;
+        feedbackBadgeImage.preserveAspect = true;
+        go.SetActive(false);
+    }
+
+    void ShowFeedbackBadge(bool isCorrect)
+    {
+        LoadVisualAssets();
+        EnsureFeedbackBadge();
+        if (feedbackBadgeImage == null) return;
+
+        Sprite badge = isCorrect ? correctBadgeSprite : wrongBadgeSprite;
+        if (badge == null) return;
+
+        feedbackBadgeImage.sprite = badge;
+        feedbackBadgeImage.gameObject.SetActive(true);
+        feedbackBadgeImage.transform.SetAsLastSibling();
+        if (exitButton != null && exitButton.transform.parent == feedbackBadgeImage.transform.parent)
+            exitButton.transform.SetAsLastSibling();
+        StartCoroutine(AnimateBadgePop(feedbackBadgeImage.rectTransform));
+    }
+
+    void HideFeedbackBadge()
+    {
+        if (feedbackBadgeImage != null)
+            feedbackBadgeImage.gameObject.SetActive(false);
+    }
+
+    IEnumerator AnimateBadgePop(RectTransform badgeTransform)
+    {
+        if (badgeTransform == null) yield break;
+
+        float elapsed = 0f;
+        const float upDuration = 0.14f;
+        while (elapsed < upDuration)
+        {
+            if (badgeTransform == null || !badgeTransform.gameObject.activeInHierarchy) yield break;
+            elapsed += Time.unscaledDeltaTime;
+            float s = Mathf.Lerp(0.55f, 1.08f, Mathf.SmoothStep(0f, 1f, elapsed / upDuration));
+            badgeTransform.localScale = new Vector3(s, s, 1f);
+            yield return null;
+        }
+
+        elapsed = 0f;
+        const float settleDuration = 0.08f;
+        while (elapsed < settleDuration)
+        {
+            if (badgeTransform == null || !badgeTransform.gameObject.activeInHierarchy) yield break;
+            elapsed += Time.unscaledDeltaTime;
+            float s = Mathf.Lerp(1.08f, 1f, elapsed / settleDuration);
+            badgeTransform.localScale = new Vector3(s, s, 1f);
+            yield return null;
+        }
+
+        if (badgeTransform != null)
+            badgeTransform.localScale = Vector3.one;
     }
 
     static void SetButtonColor(Button button, Color color)

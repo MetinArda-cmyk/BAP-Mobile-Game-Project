@@ -67,7 +67,29 @@ public class PointClickGame : MonoBehaviour
         if (taskPanel)
         {
             taskPanel.SetActive(true);
+            Transform panelParent = taskPanel.transform.parent;
             taskPanel.transform.SetAsLastSibling();
+
+            // Tıklanabilir hedefler TaskPanel ile aynı ebeveyndeyse (örn. 1. bölüm çanta objeleri),
+            // yeşil/kırmızı tıklama vurgusunun görünmesi için TaskPanel'in üstünde tut.
+            if (panelParent != null)
+            {
+                foreach (var obj in allObjects)
+                {
+                    if (obj != null && obj.transform.parent == panelParent)
+                        obj.transform.SetAsLastSibling();
+                }
+
+                for (int i = 0; i < panelParent.childCount; i++)
+                {
+                    Transform sibling = panelParent.GetChild(i);
+                    if (sibling != null && sibling.name.Trim().StartsWith("BackButton", System.StringComparison.OrdinalIgnoreCase))
+                    {
+                        sibling.SetAsLastSibling();
+                        break;
+                    }
+                }
+            }
         }
         if (taskText) taskText.text = task.taskInstruction;
         if (taskTextTR) taskTextTR.text = task.taskInstructionTR;
