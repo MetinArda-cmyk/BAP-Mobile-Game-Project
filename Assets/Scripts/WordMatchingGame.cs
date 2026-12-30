@@ -19,12 +19,19 @@ public class WordMatchingGame : MonoBehaviour
     [SerializeField] List<Button> englishButtons = new List<Button>();
     [SerializeField] List<Button> turkishButtons = new List<Button>();
 
+    [Header("Görseller")]
+    [SerializeField] Sprite normalButtonSprite;
+    [SerializeField] Sprite selectedButtonSprite;
+
     [Header("Renkler")]
     [SerializeField] Color normalColor = Color.white;
-    [SerializeField] Color selectedColor = new Color(1f, 0.9f, 0.35f);
+    [SerializeField] Color selectedColor = Color.white;
     [SerializeField] Color correctColor = new Color(0.45f, 0.9f, 0.45f);
     [SerializeField] Color wrongColor = new Color(0.95f, 0.4f, 0.4f);
     [SerializeField] float wrongFeedbackDuration = 0.5f;
+
+    const string NormalSpriteResourcePath = "Button Images/New Designs/Sliced/btn_secondary_flat";
+    const string SelectedSpriteResourcePath = "Button Images/New Designs/Sliced/btn_secondary_outline";
 
     readonly Dictionary<Button, string> englishIds = new Dictionary<Button, string>();
     readonly Dictionary<Button, string> turkishIds = new Dictionary<Button, string>();
@@ -49,6 +56,11 @@ public class WordMatchingGame : MonoBehaviour
 
     void Awake()
     {
+        if (normalButtonSprite == null)
+            normalButtonSprite = Resources.Load<Sprite>(NormalSpriteResourcePath);
+        if (selectedButtonSprite == null)
+            selectedButtonSprite = Resources.Load<Sprite>(SelectedSpriteResourcePath);
+
         if (matchingPanel != null) matchingPanel.SetActive(false);
     }
 
@@ -172,7 +184,7 @@ public class WordMatchingGame : MonoBehaviour
             ResolvedPair pair = pairs[i];
             button.gameObject.SetActive(true);
             button.interactable = true;
-            SetButtonColor(button, normalColor);
+            SetButtonVisual(button, false, normalColor);
             SetButtonText(button, isEnglish ? pair.english : pair.turkish);
             button.onClick.RemoveAllListeners();
 
@@ -231,8 +243,8 @@ public class WordMatchingGame : MonoBehaviour
 
         if (selectedEnglishId == selectedTurkishId)
         {
-            SetButtonColor(englishById[selectedEnglishId], correctColor);
-            SetButtonColor(turkishById[selectedTurkishId], correctColor);
+            SetButtonVisual(englishById[selectedEnglishId], false, correctColor);
+            SetButtonVisual(turkishById[selectedTurkishId], false, correctColor);
             englishById[selectedEnglishId].interactable = false;
             turkishById[selectedTurkishId].interactable = false;
             LearningContentTracker.RecordLearningCorrect(selectedEnglishId, currentContext);
@@ -250,8 +262,8 @@ public class WordMatchingGame : MonoBehaviour
     IEnumerator ShowWrongPair()
     {
         resolvingPair = true;
-        SetButtonColor(englishById[selectedEnglishId], wrongColor);
-        SetButtonColor(turkishById[selectedTurkishId], wrongColor);
+        SetButtonVisual(englishById[selectedEnglishId], true, wrongColor);
+        SetButtonVisual(turkishById[selectedTurkishId], true, wrongColor);
         practiceDefinitions.TryGetValue(selectedEnglishId, out PracticeContentDefinition definition);
         LearningContentTracker.RecordLearningWrong(selectedEnglishId, currentContext, definition);
         yield return new WaitForSeconds(wrongFeedbackDuration);
@@ -265,9 +277,17 @@ public class WordMatchingGame : MonoBehaviour
     void RefreshSelectionColors()
     {
         foreach (Button button in englishIds.Keys)
-            if (button.interactable) SetButtonColor(button, englishIds[button] == selectedEnglishId ? selectedColor : normalColor);
+        {
+            if (!button.interactable) continue;
+            bool isSelected = englishIds[button] == selectedEnglishId;
+            SetButtonVisual(button, isSelected, isSelected ? selectedColor : normalColor);
+        }
         foreach (Button button in turkishIds.Keys)
-            if (button.interactable) SetButtonColor(button, turkishIds[button] == selectedTurkishId ? selectedColor : normalColor);
+        {
+            if (!button.interactable) continue;
+            bool isSelected = turkishIds[button] == selectedTurkishId;
+            SetButtonVisual(button, isSelected, isSelected ? selectedColor : normalColor);
+        }
     }
 
     void SetButtonText(Button button, string value)
@@ -276,6 +296,8 @@ public class WordMatchingGame : MonoBehaviour
         if (text == null) return;
 
         text.text = value;
+        if (text.color.r > 0.75f && text.color.g > 0.75f && text.color.b > 0.75f)
+            text.color = new Color(0.20f, 0.16f, 0.14f, 1f);
         // Uzun İngilizce/Türkçe karşılıklar, sabit tasarımlı kutuların dışına
         // taşmak yerine satıra bölünür ve gerekirse font küçülür.
         text.textWrappingMode = TextWrappingModes.Normal;
@@ -285,10 +307,22 @@ public class WordMatchingGame : MonoBehaviour
         text.overflowMode = TextOverflowModes.Ellipsis;
     }
 
-    void SetButtonColor(Button button, Color color)
+    void SetButtonVisual(Button button, bool selected, Color color)
     {
+        if (button == null) return;
+        button.transform.localScale = selected ? new Vector3(1.03f, 1.03f, 1f) : Vector3.one;
+
         Image image = button.GetComponent<Image>();
-        if (image != null) image.color = color;
+        if (image == null) return;
+
+        Sprite targetSprite = selected ? selectedButtonSprite : normalButtonSprite;
+        if (targetSprite != null)
+        {
+            image.sprite = targetSprite;
+            image.type = Image.Type.Sliced;
+            image.pixelsPerUnitMultiplier = 1f;
+        }
+        image.color = color;
     }
 
     void Shuffle(List<ResolvedPair> values)

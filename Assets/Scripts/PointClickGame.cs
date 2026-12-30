@@ -64,7 +64,11 @@ public class PointClickGame : MonoBehaviour
         if (taskTextTR) taskTextTR.gameObject.SetActive(task.showTurkish); // jsonda kontrol etmek için
         // "showTurkish": true   // Türkçe görünür
         // "showTurkish": false  // Sadece İngilizce
-        if (taskPanel) taskPanel.SetActive(true);
+        if (taskPanel)
+        {
+            taskPanel.SetActive(true);
+            taskPanel.transform.SetAsLastSibling();
+        }
         if (taskText) taskText.text = task.taskInstruction;
         if (taskTextTR) taskTextTR.text = task.taskInstructionTR;
         if (feedbackText) feedbackText.text = "";

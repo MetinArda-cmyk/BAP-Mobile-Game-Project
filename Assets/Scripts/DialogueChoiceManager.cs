@@ -42,6 +42,16 @@ public class DialogueChoiceManager : MonoBehaviour
     [FormerlySerializedAs("continueButton")]
     [SerializeField] Button legacyContinueButton;
 
+    [Header("Doğru / Yanlış Rozeti")]
+    [SerializeField] Image feedbackBadgeImage;
+    [SerializeField] Sprite correctBadgeSprite;
+    [SerializeField] Sprite wrongBadgeSprite;
+    [SerializeField] Vector2 feedbackBadgePosition = new Vector2(0f, -175f);
+    [SerializeField] Vector2 feedbackBadgeSize = new Vector2(310f, 310f);
+
+    const string CorrectBadgeResourcePath = "Button Images/Feedback/feedback_dogru";
+    const string WrongBadgeResourcePath = "Button Images/Feedback/feedback_yanlis";
+
     [Header("Bölüm Sonu")]
     [SerializeField] GameObject completionPanel;
     [SerializeField] TextMeshProUGUI completionText;
@@ -79,6 +89,7 @@ public class DialogueChoiceManager : MonoBehaviour
         if (legacyContinueButton) legacyContinueButton.gameObject.SetActive(false);
 
         audioSource = gameObject.AddComponent<AudioSource>();
+        LoadFeedbackBadgeSprites();
 
         if (waiterTransform != null)
         {
@@ -115,6 +126,25 @@ public class DialogueChoiceManager : MonoBehaviour
         if (choicePanel) choicePanel.SetActive(false);
         if (feedbackPanel) feedbackPanel.SetActive(false);
         if (completionPanel) completionPanel.SetActive(false);
+        HideFeedbackBadge();
+    }
+
+    public void SetDialogueVisualsVisible(bool visible)
+    {
+        GameObject container = GetDialogueContainer();
+        if (container != null)
+            container.SetActive(visible);
+        if (!visible)
+            HideFeedbackBadge();
+    }
+
+    GameObject GetDialogueContainer()
+    {
+        if (speakerNameText != null && speakerNameText.transform.parent != null)
+            return speakerNameText.transform.parent.gameObject;
+        if (dialogueText != null && dialogueText.transform.parent != null)
+            return dialogueText.transform.parent.gameObject;
+        return dialoguePanel;
     }
 
     // ─── Ana Akış 
@@ -123,6 +153,8 @@ public class DialogueChoiceManager : MonoBehaviour
     {
         lessonData = LoadLesson(lessonJsonFile);
         if (lessonData == null) yield break;
+
+        SetDialogueVisualsVisible(true);
 
         if (animateCharacterEntrance)
         {
@@ -146,6 +178,8 @@ public class DialogueChoiceManager : MonoBehaviour
     public IEnumerator PlayExchange(DialogueExchange exchange)
     {
         if (exchange == null) yield break;
+
+        SetDialogueVisualsVisible(true);
 
         if (exchange.turns != null)
         {
@@ -176,6 +210,7 @@ public class DialogueChoiceManager : MonoBehaviour
         if (blankSentencePanel) blankSentencePanel.SetActive(false);
         if (choicePanel) choicePanel.SetActive(false);
         if (feedbackPanel) feedbackPanel.SetActive(false);
+        HideFeedbackBadge();
     }
 
     // ─── Diyalog Turu 
@@ -234,9 +269,19 @@ public class DialogueChoiceManager : MonoBehaviour
                 BuildPracticeDefinition(question)
             );
 
-        if (blankSentencePanel) blankSentencePanel.SetActive(true);
+        if (blankSentencePanel)
+        {
+            blankSentencePanel.SetActive(true);
+            blankSentencePanel.transform.SetAsLastSibling();
+        }
         if (blankSentenceText) blankSentenceText.text = question.blankSentence;
-        if (choicePanel) choicePanel.SetActive(true);
+        if (choicePanel)
+        {
+            choicePanel.SetActive(true);
+            choicePanel.transform.SetAsLastSibling();
+        }
+        if (backButton != null)
+            backButton.transform.SetAsLastSibling();
 
         // Butonları hazırla
         for (int i = 0; i < choiceButtons.Count; i++)
@@ -283,40 +328,164 @@ public class DialogueChoiceManager : MonoBehaviour
             }
         }
 
-        yield return new WaitForSeconds(0.8f);
+        // Karakterlerin ortasında "doğru" / "yanlış" rozetini göster
+        ShowFeedbackBadge(isCorrect);
 
-        // Feedback paneli
-        if (feedbackPanel) feedbackPanel.SetActive(true);
-        if (feedbackText)
+        if (isCorrect)
         {
-            if (isCorrect)
+            if (feedbackPanel) feedbackPanel.SetActive(false);
+            if (blankSentenceText)
+                blankSentenceText.text = question.blankSentence.Replace(
+                    "___",
+                    $"<color=#4CAF50><b>{GetOptionText(question, lastChoiceId)}</b></color>"
+                );
+        }
+        else
+        {
+            // Yanlış cevabı öğreten açıklama her zaman karakterlerin önünde görünür
+            if (feedbackPanel)
             {
-                feedbackText.text = "✓ Doğru!";
-                feedbackText.color = new Color(0.2f, 0.8f, 0.2f);
-
-                if (blankSentenceText)
-                    blankSentenceText.text = question.blankSentence.Replace(
-                        "___",
-                        $"<color=#4CAF50><b>{GetOptionText(question, lastChoiceId)}</b></color>"
-                    );
-
+                PositionAndBringFeedbackPanelToFront();
+                feedbackPanel.SetActive(true);
             }
-            else
+            if (feedbackText)
             {
-                feedbackText.text = $"✗ {question.explanation}";
-                feedbackText.color = new Color(0.9f, 0.3f, 0.3f);
+                string explanation = string.IsNullOrWhiteSpace(question.explanation)
+                    ? "Tekrar deneyelim."
+                    : question.explanation.Trim();
+                feedbackText.color = new Color(0.96f, 0.94f, 0.90f, 1f);
+                feedbackText.text = $"<color=#FF6B6B><b>Yanlış!</b></color> {explanation}";
             }
         }
+
+        if (feedbackBadgeImage != null)
+            feedbackBadgeImage.transform.SetAsLastSibling();
+        if (backButton != null)
+            backButton.transform.SetAsLastSibling();
+
+        yield return new WaitForSeconds(0.35f);
 
         // Geri bildirim de diyalog gibi ekranda herhangi bir yere dokununca kapanır.
         yield return StartCoroutine(WaitForTap());
         if (feedbackPanel) feedbackPanel.SetActive(false);
+        HideFeedbackBadge();
 
         if (!isCorrect)
         {
             // Butonları sıfırla, tekrar dene.
             foreach (var btn in choiceButtons) btn.ReEnable();
         }
+    }
+
+    void LoadFeedbackBadgeSprites()
+    {
+        if (correctBadgeSprite == null)
+            correctBadgeSprite = LoadSpriteWithFallback(CorrectBadgeResourcePath);
+        if (wrongBadgeSprite == null)
+            wrongBadgeSprite = LoadSpriteWithFallback(WrongBadgeResourcePath);
+    }
+
+    static Sprite LoadSpriteWithFallback(string resourcePath)
+    {
+        Sprite sp = Resources.Load<Sprite>(resourcePath);
+        if (sp != null) return sp;
+
+        Texture2D tex = Resources.Load<Texture2D>(resourcePath);
+        if (tex != null)
+            return Sprite.Create(tex, new Rect(0f, 0f, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100f);
+
+        return null;
+    }
+
+    void EnsureFeedbackBadge()
+    {
+        if (feedbackBadgeImage != null) return;
+
+        Transform parent = feedbackPanel != null && feedbackPanel.transform.parent != null
+            ? feedbackPanel.transform.parent
+            : (choicePanel != null && choicePanel.transform.parent != null ? choicePanel.transform.parent : transform);
+
+        GameObject go = new GameObject("FeedbackBadge", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        RectTransform rt = (RectTransform)go.transform;
+        rt.SetParent(parent, false);
+        rt.anchorMin = new Vector2(0.5f, 0.5f);
+        rt.anchorMax = new Vector2(0.5f, 0.5f);
+        rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition = feedbackBadgePosition;
+        rt.sizeDelta = feedbackBadgeSize;
+
+        feedbackBadgeImage = go.GetComponent<Image>();
+        feedbackBadgeImage.raycastTarget = false;
+        feedbackBadgeImage.preserveAspect = true;
+        go.SetActive(false);
+    }
+
+    void ShowFeedbackBadge(bool isCorrect)
+    {
+        LoadFeedbackBadgeSprites();
+        EnsureFeedbackBadge();
+        if (feedbackBadgeImage == null) return;
+
+        Sprite badge = isCorrect ? correctBadgeSprite : wrongBadgeSprite;
+        if (badge == null) return;
+
+        feedbackBadgeImage.sprite = badge;
+        feedbackBadgeImage.gameObject.SetActive(true);
+        feedbackBadgeImage.transform.SetAsLastSibling();
+        StartCoroutine(AnimateBadgePop(feedbackBadgeImage.rectTransform));
+    }
+
+    void HideFeedbackBadge()
+    {
+        if (feedbackBadgeImage != null)
+            feedbackBadgeImage.gameObject.SetActive(false);
+    }
+
+    IEnumerator AnimateBadgePop(RectTransform badgeTransform)
+    {
+        if (badgeTransform == null) yield break;
+
+        float elapsed = 0f;
+        const float upDuration = 0.14f;
+        while (elapsed < upDuration)
+        {
+            if (badgeTransform == null || !badgeTransform.gameObject.activeInHierarchy) yield break;
+            elapsed += Time.unscaledDeltaTime;
+            float s = Mathf.Lerp(0.55f, 1.08f, Mathf.SmoothStep(0f, 1f, elapsed / upDuration));
+            badgeTransform.localScale = new Vector3(s, s, 1f);
+            yield return null;
+        }
+
+        elapsed = 0f;
+        const float settleDuration = 0.08f;
+        while (elapsed < settleDuration)
+        {
+            if (badgeTransform == null || !badgeTransform.gameObject.activeInHierarchy) yield break;
+            elapsed += Time.unscaledDeltaTime;
+            float s = Mathf.Lerp(1.08f, 1f, elapsed / settleDuration);
+            badgeTransform.localScale = new Vector3(s, s, 1f);
+            yield return null;
+        }
+
+        if (badgeTransform != null)
+            badgeTransform.localScale = Vector3.one;
+    }
+
+    void PositionAndBringFeedbackPanelToFront()
+    {
+        if (feedbackPanel == null) return;
+
+        RectTransform rt = feedbackPanel.GetComponent<RectTransform>();
+        if (rt != null)
+        {
+            rt.anchorMin = new Vector2(0f, 0f);
+            rt.anchorMax = new Vector2(1f, 0f);
+            rt.pivot = new Vector2(0.5f, 0f);
+            rt.anchoredPosition = new Vector2(0f, 40f);
+            rt.sizeDelta = new Vector2(-48f, 340f);
+        }
+
+        feedbackPanel.transform.SetAsLastSibling();
     }
 
     string GetOptionText(ChoiceQuestion question, string optionId)

@@ -42,7 +42,7 @@ ScriptedImporter:
     SpriteName: btn_secondary_flat
     SpritePivot: {x: 0.5, y: 0.5}
     SpriteAlignment: 0
-    SpriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    SpriteBorder: {x: 42, y: 42, z: 42, w: 42}
     SpriteRect:
       serializedVersion: 2
       x: 0

@@ -51,6 +51,7 @@ public class SequencedLessonManager : MonoBehaviour
                         Debug.LogError("[SequencedLessonManager] DialogueChoiceManager atanmamış.");
                         yield break;
                     }
+                    dialogueChoiceManager.SetDialogueVisualsVisible(true);
                     yield return StartCoroutine(dialogueChoiceManager.PlayExchange(step.dialogue));
                     break;
 
@@ -60,6 +61,7 @@ public class SequencedLessonManager : MonoBehaviour
                         Debug.LogError("[SequencedLessonManager] PointClickGame veya görev verisi eksik.");
                         yield break;
                     }
+                    dialogueChoiceManager?.SetDialogueVisualsVisible(false);
                     bool pointClickComplete = false;
                     pointClickGame.StartTask(step.pointClick, () => pointClickComplete = true);
                     yield return new WaitUntil(() => pointClickComplete);
@@ -71,6 +73,7 @@ public class SequencedLessonManager : MonoBehaviour
                         Debug.LogError("[SequencedLessonManager] WordMatchingGame atanmamış.");
                         yield break;
                     }
+                    dialogueChoiceManager?.SetDialogueVisualsVisible(false);
                     yield return StartCoroutine(wordMatchingGame.PlayRound(
                         step.matching,
                         $"Matching_{lessonData.lessonId}_{step.matching?.roundId}"

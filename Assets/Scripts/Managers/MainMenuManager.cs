@@ -72,7 +72,7 @@ public class MainMenuManager : MonoBehaviour
         // Yeni bir Practice Button atanırsa yalnızca o kullanılır.
         (practiceButton != null ? practiceButton : dailyReviewButton)?.onClick.AddListener(OpenPractice);
         settingsButton?.onClick.AddListener(OpenSettings);
-        profileButton?.onClick.AddListener(() => ShowPanel(profilePanel));
+        profileButton?.onClick.AddListener(OpenProfile);
 
         // Mevcut iki ana menü butonunu Story Mode ve Ayarlar olarak kullanır.
         if (settingsButton == null)
@@ -114,6 +114,17 @@ public class MainMenuManager : MonoBehaviour
         }
 
         Debug.LogError("[MainMenu] Ayarlar paneli atanmadı.");
+    }
+
+    void OpenProfile()
+    {
+        if (profilePanel != null)
+        {
+            ShowPanel(profilePanel);
+            return;
+        }
+
+        Debug.LogError("[MainMenu] Profil paneli atanmadı.");
     }
 
     void OpenPractice()
@@ -178,10 +189,21 @@ public class MainMenuManager : MonoBehaviour
         }
 
         // Hedef paneli aç ve fade in
+        SetMainButtonsVisible(targetPanel == mainMenuPanel);
         if (targetPanel != null)
         {
             targetPanel.SetActive(true);
             yield return StartCoroutine(FadePanel(targetPanel, true));
+        }
+    }
+
+    void SetMainButtonsVisible(bool visible)
+    {
+        Button[] mainButtons = { playButton, dailyReviewButton, practiceButton, settingsButton, profileButton, dialogueButton };
+        foreach (Button btn in mainButtons)
+        {
+            if (btn != null && btn.gameObject != null)
+                btn.gameObject.SetActive(visible);
         }
     }
 

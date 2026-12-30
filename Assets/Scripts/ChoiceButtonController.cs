@@ -8,11 +8,16 @@ public class ChoiceButtonController : MonoBehaviour
     [SerializeField] TextMeshProUGUI buttonText;
     [SerializeField] Image buttonImage;
 
+    [Header("Görsel")]
+    [SerializeField] Sprite defaultButtonSprite;
+
     [Header("Renkler")]
-    [SerializeField] Color normalColor = new Color(0.95f, 0.95f, 0.95f);
-    [SerializeField] Color correctColor = new Color(0.4f, 0.9f, 0.4f);
-    [SerializeField] Color wrongColor = new Color(0.9f, 0.3f, 0.3f);
-    [SerializeField] Color disabledColor = new Color(0.7f, 0.7f, 0.7f);
+    [SerializeField] Color normalColor = Color.white;
+    [SerializeField] Color correctColor = new Color(0.45f, 0.88f, 0.45f);
+    [SerializeField] Color wrongColor = new Color(0.92f, 0.4f, 0.4f);
+    [SerializeField] Color disabledColor = new Color(0.78f, 0.78f, 0.78f, 0.9f);
+
+    const string DefaultSpriteResourcePath = "Button Images/New Designs/Sliced/btn_secondary_shadow";
 
     Button button;
     string optionId;
@@ -23,6 +28,20 @@ public class ChoiceButtonController : MonoBehaviour
         button = GetComponent<Button>();
         if (buttonImage == null) buttonImage = GetComponent<Image>();
         if (buttonText == null) buttonText = GetComponentInChildren<TextMeshProUGUI>();
+
+        if (defaultButtonSprite == null)
+            defaultButtonSprite = Resources.Load<Sprite>(DefaultSpriteResourcePath);
+
+        if (buttonImage != null && defaultButtonSprite != null)
+        {
+            if (buttonImage.sprite == null || buttonImage.sprite.name == "UISprite")
+                buttonImage.sprite = defaultButtonSprite;
+            buttonImage.type = Image.Type.Sliced;
+            buttonImage.pixelsPerUnitMultiplier = 1f;
+        }
+
+        if (buttonText != null && buttonText.color.r > 0.75f && buttonText.color.g > 0.75f && buttonText.color.b > 0.75f)
+            buttonText.color = new Color(0.20f, 0.16f, 0.14f, 1f);
     }
 
     public void Setup(ChoiceOption option, System.Action<string> callback)
@@ -102,6 +121,5 @@ public class ChoiceButtonController : MonoBehaviour
             yield return null;
         }
         transform.localPosition = startPos;
-        if (buttonImage) buttonImage.color = normalColor;
     }
 }
