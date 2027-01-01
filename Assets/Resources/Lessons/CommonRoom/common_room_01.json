@@ -1,0 +1,663 @@
+{
+  "lessonId": "common_room_01",
+  "lessonName": "Common Room 1 — Is Everything OK?",
+  "completionMessage": "COMMON ROOM 1 COMPLETE\n\nNext: A Lot of Noise",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_01",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Ocak ayında bir öğleden sonra. James, yurdun ortak alanında Amina’yı ders çalışırken görüyor. Amina’nın morali bozuk.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James",
+            "text": "Hi, Amina!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Oh, hi, James…",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "661",
+            "english": "Is everything OK?",
+            "turkish": "Her şey yolunda mı?"
+          },
+          {
+            "pairId": "659",
+            "english": "Can you still come tonight?",
+            "turkish": "Bu akşam hâlâ gelebilir misin?"
+          },
+          {
+            "pairId": "662",
+            "english": "See you later.",
+            "turkish": "Sonra görüşürüz."
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_02",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina’nın sesi keyifsiz geliyor. James bir sorun olup olmadığını soruyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q01",
+          "blankSentence": "Amina’nın sesi keyifsiz geliyor. James bir sorun olup olmadığını soruyor.",
+          "correctAnswerId": "common_room_01_q01_c",
+          "explanation": "Amina’nın sesi keyifsiz geliyor. James bir sorun olup olmadığını soruyor.",
+          "options": [
+            {
+              "optionId": "common_room_01_q01_a",
+              "text": "See you later."
+            },
+            {
+              "optionId": "common_room_01_q01_b",
+              "text": "Can you still come tonight?"
+            },
+            {
+              "optionId": "common_room_01_q01_c",
+              "text": "Is everything OK?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_03",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Is everything OK?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Not really. I have an exam on Monday.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I have a lot of feelings today!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "277",
+            "english": "happy",
+            "turkish": "mutlu"
+          },
+          {
+            "pairId": "280",
+            "english": "sad",
+            "turkish": "üzgün"
+          },
+          {
+            "pairId": "273",
+            "english": "angry",
+            "turkish": "kızgın"
+          },
+          {
+            "pairId": "274",
+            "english": "bored",
+            "turkish": "sıkılmış"
+          },
+          {
+            "pairId": "283",
+            "english": "tired",
+            "turkish": "yorgun"
+          },
+          {
+            "pairId": "284",
+            "english": "worried",
+            "turkish": "endişeli"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_04",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I’m worried about my exam.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q02",
+          "blankSentence": "Amina: I’m worried about my exam.",
+          "correctAnswerId": "common_room_01_q02_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_01_q02_a",
+              "text": "Sınavım yüzünden kızgınım."
+            },
+            {
+              "optionId": "common_room_01_q02_b",
+              "text": "Sınavım yüzünden endişeliyim."
+            },
+            {
+              "optionId": "common_room_01_q02_c",
+              "text": "Sınavım yüzünden mutluyum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_05",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina dün gece geç saate kadar ders çalıştı ve çok az uyudu.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I only slept for four hours. I’m very _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q03",
+          "blankSentence": "Amina: I only slept for four hours. I’m very ___.",
+          "correctAnswerId": "common_room_01_q03_c",
+          "explanation": "Amina dün gece geç saate kadar ders çalıştı ve çok az uyudu.",
+          "options": [
+            {
+              "optionId": "common_room_01_q03_a",
+              "text": "happy"
+            },
+            {
+              "optionId": "common_room_01_q03_b",
+              "text": "angry"
+            },
+            {
+              "optionId": "common_room_01_q03_c",
+              "text": "tired"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_06",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina aynı kitabı saatlerdir okuyor ve artık çok sıkıldı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "And I’m _____ with this book!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q04",
+          "blankSentence": "Amina: And I’m ___ with this book!",
+          "correctAnswerId": "common_room_01_q04_a",
+          "explanation": "Amina aynı kitabı saatlerdir okuyor ve artık çok sıkıldı.",
+          "options": [
+            {
+              "optionId": "common_room_01_q04_a",
+              "text": "bored"
+            },
+            {
+              "optionId": "common_room_01_q04_b",
+              "text": "sad"
+            },
+            {
+              "optionId": "common_room_01_q04_c",
+              "text": "worried"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_07",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "My friend Sara can’t come tonight. She’s sad.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q05",
+          "blankSentence": "Amina: My friend Sara can’t come tonight. She’s sad.",
+          "correctAnswerId": "common_room_01_q05_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_01_q05_a",
+              "text": "Arkadaşım Sara bu akşam gelemiyor. Kızgın."
+            },
+            {
+              "optionId": "common_room_01_q05_b",
+              "text": "Arkadaşım Sara bu akşam gelemiyor. Yorgun."
+            },
+            {
+              "optionId": "common_room_01_q05_c",
+              "text": "Arkadaşım Sara bu akşam gelemiyor. Üzgün."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_08",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "And you, James? How are you?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James akşamki kart gecesi için çok mutlu.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q06",
+          "blankSentence": "Amina: And you, James? How are you?",
+          "correctAnswerId": "common_room_01_q06_b",
+          "explanation": "James akşamki kart gecesi için çok mutlu.",
+          "options": [
+            {
+              "optionId": "common_room_01_q06_a",
+              "text": "I’m sad. Tonight is the card night."
+            },
+            {
+              "optionId": "common_room_01_q06_b",
+              "text": "I’m happy! Tonight is the card night!"
+            },
+            {
+              "optionId": "common_room_01_q06_c",
+              "text": "I’m bored. Tonight is the card night."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_09",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "I’m happy! Tonight is the card night!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_01_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "279",
+            "english": "hungry",
+            "turkish": "aç"
+          },
+          {
+            "pairId": "282",
+            "english": "thirsty",
+            "turkish": "susamış"
+          },
+          {
+            "pairId": "281",
+            "english": "stressed",
+            "turkish": "stresli"
+          },
+          {
+            "pairId": "276",
+            "english": "frightened",
+            "turkish": "korkmuş"
+          },
+          {
+            "pairId": "278",
+            "english": "hot",
+            "turkish": "sıcaklamış"
+          },
+          {
+            "pairId": "275",
+            "english": "cold",
+            "turkish": "üşümüş"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_10",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I’m stressed. I need a holiday!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q07",
+          "blankSentence": "Amina: I’m stressed. I need a holiday!",
+          "correctAnswerId": "common_room_01_q07_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_01_q07_a",
+              "text": "Stresliyim. Tatile ihtiyacım var!"
+            },
+            {
+              "optionId": "common_room_01_q07_b",
+              "text": "Üşüyorum. Tatile ihtiyacım var!"
+            },
+            {
+              "optionId": "common_room_01_q07_c",
+              "text": "Açım. Tatile ihtiyacım var!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_11",
+        "turns": [
+          {
+            "speaker": "",
+            "text": "Amina bugün öğle yemeği yemedi.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I’m _____. I need a sandwich.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q08",
+          "blankSentence": "Amina: I’m ___. I need a sandwich.",
+          "correctAnswerId": "common_room_01_q08_b",
+          "explanation": "Amina bugün öğle yemeği yemedi.",
+          "options": [
+            {
+              "optionId": "common_room_01_q08_a",
+              "text": "thirsty"
+            },
+            {
+              "optionId": "common_room_01_q08_b",
+              "text": "hungry"
+            },
+            {
+              "optionId": "common_room_01_q08_c",
+              "text": "cold"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_12",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "Do you want a sandwich too?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James aç değil; yalnızca su içmek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q09",
+          "blankSentence": "Amina: Do you want a sandwich too?",
+          "correctAnswerId": "common_room_01_q09_c",
+          "explanation": "James aç değil; yalnızca su içmek istiyor.",
+          "options": [
+            {
+              "optionId": "common_room_01_q09_a",
+              "text": "Yes, please! I’m hungry."
+            },
+            {
+              "optionId": "common_room_01_q09_b",
+              "text": "No, thanks. I’m frightened."
+            },
+            {
+              "optionId": "common_room_01_q09_c",
+              "text": "No, thanks. I’m thirsty."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_13",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "No, thanks. I’m thirsty.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "Ortak alan soğuk. Amina üşüyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I’m _____. I need my sweater.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q10",
+          "blankSentence": "Amina: I’m ___. I need my sweater.",
+          "correctAnswerId": "common_room_01_q10_b",
+          "explanation": "Ortak alan soğuk. Amina üşüyor.",
+          "options": [
+            {
+              "optionId": "common_room_01_q10_a",
+              "text": "hot"
+            },
+            {
+              "optionId": "common_room_01_q10_b",
+              "text": "cold"
+            },
+            {
+              "optionId": "common_room_01_q10_c",
+              "text": "thirsty"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_14",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "text": "I’m frightened of exams!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q11",
+          "blankSentence": "Amina: I’m frightened of exams!",
+          "correctAnswerId": "common_room_01_q11_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_01_q11_a",
+              "text": "Sınavlardan nefret ediyorum!"
+            },
+            {
+              "optionId": "common_room_01_q11_b",
+              "text": "Sınavlardan sıkıldım!"
+            },
+            {
+              "optionId": "common_room_01_q11_c",
+              "text": "Sınavlardan korkuyorum!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_15",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Don’t worry, Amina!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "",
+            "text": "James, Amina’nın kart gecesine hâlâ gelip gelemeyeceğini öğrenmek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q12",
+          "blankSentence": "James, Amina’nın kart gecesine hâlâ gelip gelemeyeceğini öğrenmek istiyor.",
+          "correctAnswerId": "common_room_01_q12_a",
+          "explanation": "James, Amina’nın kart gecesine hâlâ gelip gelemeyeceğini öğrenmek istiyor.",
+          "options": [
+            {
+              "optionId": "common_room_01_q12_a",
+              "text": "Can you still come tonight?"
+            },
+            {
+              "optionId": "common_room_01_q12_b",
+              "text": "Is everything OK?"
+            },
+            {
+              "optionId": "common_room_01_q12_c",
+              "text": "Where do you want to go?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_16",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "Can you still come tonight?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "Yes, I can! I’m happy now.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina",
+            "text": "I need to study now. See you later!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom1_q13",
+          "blankSentence": "Amina: I need to study now. See you later!",
+          "correctAnswerId": "common_room_01_q13_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_01_q13_a",
+              "text": "Şimdi uyumam lazım. Sonra görüşürüz!"
+            },
+            {
+              "optionId": "common_room_01_q13_b",
+              "text": "Şimdi ders çalışmam lazım. Sonra görüşürüz!"
+            },
+            {
+              "optionId": "common_room_01_q13_c",
+              "text": "Şimdi ders çalışmam lazım. İyi eğlenceler!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_01_17",
+        "turns": [
+          {
+            "speaker": "James",
+            "text": "OK! Bye, Amina!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

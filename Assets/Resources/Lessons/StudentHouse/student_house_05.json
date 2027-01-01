@@ -1,0 +1,501 @@
+{
+  "lessonId": "student_house_05",
+  "lessonName": "House 5 — Where’s My Key?",
+  "completionMessage": "STUDENT HOUSE COMPLETE\n\nNext: Paşabahçe Semt Pazarı",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Üçü yeniden oturma odasında. James ve Amina yurda dönecek ama Mert evin anahtarını bulamıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Oh no! Where’s my key?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Don’t worry. We can help you!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_05_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "710",
+            "english": "in",
+            "turkish": "içinde"
+          },
+          {
+            "pairId": "714",
+            "english": "on",
+            "turkish": "üstünde"
+          },
+          {
+            "pairId": "719",
+            "english": "under",
+            "turkish": "altında"
+          },
+          {
+            "pairId": "713",
+            "english": "next to",
+            "turkish": "yanında"
+          },
+          {
+            "pairId": "706",
+            "english": "behind",
+            "turkish": "arkasında"
+          },
+          {
+            "pairId": "711",
+            "english": "in front of",
+            "turkish": "önünde"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Is it under the sofa?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q01",
+          "blankSentence": "Amina: Is it under the sofa?",
+          "correctAnswerId": "student_house_05_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_05_q01_a",
+              "text": "Kanepenin arkasında mı?"
+            },
+            {
+              "optionId": "student_house_05_q01_b",
+              "text": "Kanepenin altında mı?"
+            },
+            {
+              "optionId": "student_house_05_q01_c",
+              "text": "Kanepenin üstünde mi?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_03",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "No, it isn’t.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James anahtarın rafın üstünde olup olmadığını soruyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Is it _____ the shelf?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q02",
+          "blankSentence": "James: Is it ___ the shelf?",
+          "correctAnswerId": "student_house_05_q02_a",
+          "explanation": "James anahtarın rafın üstünde olup olmadığını soruyor.",
+          "options": [
+            {
+              "optionId": "student_house_05_q02_a",
+              "text": "on"
+            },
+            {
+              "optionId": "student_house_05_q02_b",
+              "text": "behind"
+            },
+            {
+              "optionId": "student_house_05_q02_c",
+              "text": "under"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_04",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "No…",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina anahtarın Mert’in çantasının içinde olup olmadığını soruyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Is it _____ your bag?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q03",
+          "blankSentence": "Amina: Is it ___ your bag?",
+          "correctAnswerId": "student_house_05_q03_c",
+          "explanation": "Amina anahtarın Mert’in çantasının içinde olup olmadığını soruyor.",
+          "options": [
+            {
+              "optionId": "student_house_05_q03_a",
+              "text": "under"
+            },
+            {
+              "optionId": "student_house_05_q03_b",
+              "text": "next to"
+            },
+            {
+              "optionId": "student_house_05_q03_c",
+              "text": "in"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "No. And it isn’t behind the plant.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q04",
+          "blankSentence": "Mert: No. And it isn’t behind the plant.",
+          "correctAnswerId": "student_house_05_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_05_q04_a",
+              "text": "Hayır. Bitkinin arkasında da değil."
+            },
+            {
+              "optionId": "student_house_05_q04_b",
+              "text": "Hayır. Bitkinin önünde de değil."
+            },
+            {
+              "optionId": "student_house_05_q04_c",
+              "text": "Hayır. Lambanın arkasında da değil."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina lambanın yanına bakıyor. Anahtar orada da değil.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "It isn’t _____ the lamp.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q05",
+          "blankSentence": "Amina: It isn’t ___ the lamp.",
+          "correctAnswerId": "student_house_05_q05_b",
+          "explanation": "Amina lambanın yanına bakıyor. Anahtar orada da değil.",
+          "options": [
+            {
+              "optionId": "student_house_05_q05_a",
+              "text": "in"
+            },
+            {
+              "optionId": "student_house_05_q05_b",
+              "text": "next to"
+            },
+            {
+              "optionId": "student_house_05_q05_c",
+              "text": "under"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And it isn’t in front of the fireplace.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q06",
+          "blankSentence": "Mert: And it isn’t in front of the fireplace.",
+          "correctAnswerId": "student_house_05_q06_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_05_q06_a",
+              "text": "Şöminenin yanında da değil."
+            },
+            {
+              "optionId": "student_house_05_q06_b",
+              "text": "Aynanın önünde de değil."
+            },
+            {
+              "optionId": "student_house_05_q06_c",
+              "text": "Şöminenin önünde de değil."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_08",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Let’s think about the other rooms.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_05_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "707",
+            "english": "between",
+            "turkish": "arasında"
+          },
+          {
+            "pairId": "715",
+            "english": "opposite",
+            "turkish": "karşısında"
+          },
+          {
+            "pairId": "704",
+            "english": "above",
+            "turkish": "yukarısında"
+          },
+          {
+            "pairId": "705",
+            "english": "below",
+            "turkish": "aşağısında"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_09",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My bedroom is above the living room.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q07",
+          "blankSentence": "Mert: My bedroom is above the living room.",
+          "correctAnswerId": "student_house_05_q07_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_05_q07_a",
+              "text": "Yatak odam oturma odasının aşağısında."
+            },
+            {
+              "optionId": "student_house_05_q07_b",
+              "text": "Yatak odam oturma odasının yukarısında."
+            },
+            {
+              "optionId": "student_house_05_q07_c",
+              "text": "Yatak odam oturma odasının karşısında."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_10",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Garaj evin aşağısında.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The garage is _____ the house.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q08",
+          "blankSentence": "Mert: The garage is ___ the house.",
+          "correctAnswerId": "student_house_05_q08_c",
+          "explanation": "Garaj evin aşağısında.",
+          "options": [
+            {
+              "optionId": "student_house_05_q08_a",
+              "text": "above"
+            },
+            {
+              "optionId": "student_house_05_q08_b",
+              "text": "between"
+            },
+            {
+              "optionId": "student_house_05_q08_c",
+              "text": "below"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_11",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And the kitchen is opposite the living room.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q09",
+          "blankSentence": "Mert: And the kitchen is opposite the living room.",
+          "correctAnswerId": "student_house_05_q09_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_05_q09_a",
+              "text": "Ve mutfak oturma odasının karşısında."
+            },
+            {
+              "optionId": "student_house_05_q09_b",
+              "text": "Ve mutfak oturma odasının yanında."
+            },
+            {
+              "optionId": "student_house_05_q09_c",
+              "text": "Ve banyo oturma odasının karşısında."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_12",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "James, can you see the key?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James anahtarı kanepeyle koltuğun arasında görüyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house5_q10",
+          "blankSentence": "Amina: James, can you see the key?",
+          "correctAnswerId": "student_house_05_q10_b",
+          "explanation": "James anahtarı kanepeyle koltuğun arasında görüyor.",
+          "options": [
+            {
+              "optionId": "student_house_05_q10_a",
+              "text": "Yes! It’s behind the sofa!"
+            },
+            {
+              "optionId": "student_house_05_q10_b",
+              "text": "Yes! It’s between the sofa and the armchair!"
+            },
+            {
+              "optionId": "student_house_05_q10_c",
+              "text": "Yes! It’s in front of the armchair!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_05_13",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Yes! It’s between the sofa and the armchair!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Thank you, James! And thanks for coming!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "You’re welcome! See you!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

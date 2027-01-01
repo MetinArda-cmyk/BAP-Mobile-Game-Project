@@ -1,0 +1,577 @@
+{
+  "lessonId": "common_room_02",
+  "lessonName": "Common Room 2 — A Lot of Noise",
+  "completionMessage": "COMMON ROOM 2 COMPLETE\n\nNext: Card Night",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Akşam oldu. Mert ve Amina kart gecesi için ortak alana geliyor. Üst kattan müzik sesi duyuluyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Hi, James! Hi, Amina!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Hi, Mert! Listen!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "483",
+            "english": "loud",
+            "turkish": "yüksek sesli"
+          },
+          {
+            "pairId": "486",
+            "english": "noisy",
+            "turkish": "gürültülü"
+          },
+          {
+            "pairId": "485",
+            "english": "music",
+            "turkish": "müzik"
+          },
+          {
+            "pairId": "487",
+            "english": "parties",
+            "turkish": "partiler"
+          },
+          {
+            "pairId": "488",
+            "english": "ping",
+            "turkish": "(telefon) bildirim sesi çıkarmak"
+          },
+          {
+            "pairId": "666",
+            "english": "these days",
+            "turkish": "bugünlerde"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Üst kattan müzik sesi geliyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Can you hear the _____?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q01",
+          "blankSentence": "Amina: Can you hear the ___?",
+          "correctAnswerId": "common_room_02_q01_c",
+          "explanation": "Üst kattan müzik sesi geliyor.",
+          "options": [
+            {
+              "optionId": "common_room_02_q01_a",
+              "text": "parties"
+            },
+            {
+              "optionId": "common_room_02_q01_b",
+              "text": "ticket"
+            },
+            {
+              "optionId": "common_room_02_q01_c",
+              "text": "music"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_03",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The music is very loud.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q02",
+          "blankSentence": "Amina: The music is very loud.",
+          "correctAnswerId": "common_room_02_q02_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_02_q02_a",
+              "text": "Müzik çok yüksek sesli."
+            },
+            {
+              "optionId": "common_room_02_q02_b",
+              "text": "Müzik çok güzel."
+            },
+            {
+              "optionId": "common_room_02_q02_c",
+              "text": "Müzik çok kötü."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_04",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The students on the second floor have noisy parties.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q03",
+          "blankSentence": "Amina: The students on the second floor have noisy parties.",
+          "correctAnswerId": "common_room_02_q03_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_02_q03_a",
+              "text": "İkinci kattaki öğrenciler küçük partiler veriyor."
+            },
+            {
+              "optionId": "common_room_02_q03_b",
+              "text": "İkinci kattaki öğrenciler gürültülü partiler veriyor."
+            },
+            {
+              "optionId": "common_room_02_q03_c",
+              "text": "Birinci kattaki öğrenciler gürültülü partiler veriyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_05",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And my phone pings every five minutes!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q04",
+          "blankSentence": "Amina: And my phone pings every five minutes!",
+          "correctAnswerId": "common_room_02_q04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_02_q04_a",
+              "text": "Ve telefonum her beş saatte bir bildirim sesi çıkarıyor!"
+            },
+            {
+              "optionId": "common_room_02_q04_b",
+              "text": "Ve bilgisayarım her beş dakikada bir bildirim sesi çıkarıyor!"
+            },
+            {
+              "optionId": "common_room_02_q04_c",
+              "text": "Ve telefonum her beş dakikada bir bildirim sesi çıkarıyor!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I don’t sleep well these days.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q05",
+          "blankSentence": "Mert: I don’t sleep well these days.",
+          "correctAnswerId": "common_room_02_q05_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_02_q05_a",
+              "text": "Dün gece iyi uyumadım."
+            },
+            {
+              "optionId": "common_room_02_q05_b",
+              "text": "Bugünlerde iyi uyumuyorum."
+            },
+            {
+              "optionId": "common_room_02_q05_c",
+              "text": "Kışın iyi uyumuyorum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Why?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My home is very noisy!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "479",
+            "english": "argue",
+            "turkish": "tartışmak"
+          },
+          {
+            "pairId": "480",
+            "english": "bark",
+            "turkish": "havlamak"
+          },
+          {
+            "pairId": "481",
+            "english": "cries",
+            "turkish": "ağlıyor / ağlar"
+          },
+          {
+            "pairId": "484",
+            "english": "make a lot of noise",
+            "turkish": "çok gürültü yapmak"
+          },
+          {
+            "pairId": "482",
+            "english": "have the TV on very loud",
+            "turkish": "televizyonu çok yüksek sesle açmak"
+          },
+          {
+            "pairId": "489",
+            "english": "practise the piano",
+            "turkish": "piyano çalışmak"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert’in köpeği ve komşunun köpeği geceleri havlıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The dogs _____ every night.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q06",
+          "blankSentence": "Mert: The dogs ___ every night.",
+          "correctAnswerId": "common_room_02_q06_c",
+          "explanation": "Mert’in köpeği ve komşunun köpeği geceleri havlıyor.",
+          "options": [
+            {
+              "optionId": "common_room_02_q06_a",
+              "text": "argue"
+            },
+            {
+              "optionId": "common_room_02_q06_b",
+              "text": "read"
+            },
+            {
+              "optionId": "common_room_02_q06_c",
+              "text": "bark"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_09",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And our neighbour’s baby cries every night.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q07",
+          "blankSentence": "Mert: And our neighbour’s baby cries every night.",
+          "correctAnswerId": "common_room_02_q07_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_02_q07_a",
+              "text": "Ve komşumuzun bebeği her gece ağlıyor."
+            },
+            {
+              "optionId": "common_room_02_q07_b",
+              "text": "Ve komşumuzun bebeği her sabah ağlıyor."
+            },
+            {
+              "optionId": "common_room_02_q07_c",
+              "text": "Ve komşumuzun bebeği her gece uyuyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_10",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert’in kız kardeşi her akşam piyano çalışıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My sister _____ the piano every evening.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q08",
+          "blankSentence": "Mert: My sister ___ the piano every evening.",
+          "correctAnswerId": "common_room_02_q08_b",
+          "explanation": "Mert’in kız kardeşi her akşam piyano çalışıyor.",
+          "options": [
+            {
+              "optionId": "common_room_02_q08_a",
+              "text": "cries"
+            },
+            {
+              "optionId": "common_room_02_q08_b",
+              "text": "practises"
+            },
+            {
+              "optionId": "common_room_02_q08_c",
+              "text": "barks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_11",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And my parents have the TV on very loud.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q09",
+          "blankSentence": "Mert: And my parents have the TV on very loud.",
+          "correctAnswerId": "common_room_02_q09_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_02_q09_a",
+              "text": "Ve annemle babam müziği çok yüksek sesle açıyor."
+            },
+            {
+              "optionId": "common_room_02_q09_b",
+              "text": "Ve kız kardeşim televizyonu çok yüksek sesle açıyor."
+            },
+            {
+              "optionId": "common_room_02_q09_c",
+              "text": "Ve annemle babam televizyonu çok yüksek sesle açıyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_12",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And your family, James? Is it noisy too?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James’in yeğenleri Leo ve Mia çok gürültü yapar.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q10",
+          "blankSentence": "Mert: And your family, James? Is it noisy too?",
+          "correctAnswerId": "common_room_02_q10_b",
+          "explanation": "James’in yeğenleri Leo ve Mia çok gürültü yapar.",
+          "options": [
+            {
+              "optionId": "common_room_02_q10_a",
+              "text": "Yes! Leo and Mia practise the piano."
+            },
+            {
+              "optionId": "common_room_02_q10_b",
+              "text": "Yes! Leo and Mia make a lot of noise."
+            },
+            {
+              "optionId": "common_room_02_q10_c",
+              "text": "No. Leo and Mia sleep a lot."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_13",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yes! Leo and Mia make a lot of noise.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James ve erkek kardeşi Ben sık sık tartışır.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "And my brother Ben and I _____ a lot!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q11",
+          "blankSentence": "James: And my brother Ben and I ___ a lot!",
+          "correctAnswerId": "common_room_02_q11_a",
+          "explanation": "James ve erkek kardeşi Ben sık sık tartışır.",
+          "options": [
+            {
+              "optionId": "common_room_02_q11_a",
+              "text": "argue"
+            },
+            {
+              "optionId": "common_room_02_q11_b",
+              "text": "bark"
+            },
+            {
+              "optionId": "common_room_02_q11_c",
+              "text": "ping"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_14",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Deniz gürültü yüzünden ikinci kata çıktı. Çok kızgın.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Listen! Deniz is on the second floor. He’s _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom2_q12",
+          "blankSentence": "Amina: Listen! Deniz is on the second floor. He’s ___!",
+          "correctAnswerId": "common_room_02_q12_c",
+          "explanation": "Deniz gürültü yüzünden ikinci kata çıktı. Çok kızgın.",
+          "options": [
+            {
+              "optionId": "common_room_02_q12_a",
+              "text": "hungry"
+            },
+            {
+              "optionId": "common_room_02_q12_b",
+              "text": "cold"
+            },
+            {
+              "optionId": "common_room_02_q12_c",
+              "text": "angry"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_02_15",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Oh! It’s quiet now.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Good! Let’s play cards!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

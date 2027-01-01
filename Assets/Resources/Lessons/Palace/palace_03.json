@@ -1,0 +1,544 @@
+{
+  "lessonId": "palace_03",
+  "lessonName": "Palace 3 — Amina’s Story",
+  "completionMessage": "PALACE 3 COMPLETE\n\nNext: The Strange Hotel",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Üçü hâlâ büyük salonda. Amina, büyükannesinden dinlediği bir masalı anlatıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "This is my grandmother’s story. First, some words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "570",
+            "english": "village",
+            "turkish": "köy"
+          },
+          {
+            "pairId": "563",
+            "english": "mountain",
+            "turkish": "dağ"
+          },
+          {
+            "pairId": "559",
+            "english": "desert",
+            "turkish": "çöl"
+          },
+          {
+            "pairId": "565",
+            "english": "sell",
+            "turkish": "satmak"
+          },
+          {
+            "pairId": "558",
+            "english": "decide",
+            "turkish": "karar vermek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "A long time ago, Omar lived in a small village.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q01",
+          "blankSentence": "Amina: A long time ago, Omar lived in a small village.",
+          "correctAnswerId": "palace_03_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_03_q01_a",
+              "text": "Uzun zaman önce Omar küçük bir sarayda yaşıyordu."
+            },
+            {
+              "optionId": "palace_03_q01_b",
+              "text": "Uzun zaman önce Omar küçük bir köyde yaşıyordu."
+            },
+            {
+              "optionId": "palace_03_q01_c",
+              "text": "Uzun zaman önce Omar büyük bir köyde yaşıyordu."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Omar’ın köyünün yanında çok yüksek bir dağ vardı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The village was near a very high _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q02",
+          "blankSentence": "Amina: The village was near a very high ___.",
+          "correctAnswerId": "palace_03_q02_c",
+          "explanation": "Omar’ın köyünün yanında çok yüksek bir dağ vardı.",
+          "options": [
+            {
+              "optionId": "palace_03_q02_a",
+              "text": "desert"
+            },
+            {
+              "optionId": "palace_03_q02_b",
+              "text": "palace"
+            },
+            {
+              "optionId": "palace_03_q02_c",
+              "text": "mountain"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Omar çok fakirdi. Para için eski lambasını satmak istedi.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Omar was poor. He wanted to _____ his old lamp.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q03",
+          "blankSentence": "Amina: Omar was poor. He wanted to ___ his old lamp.",
+          "correctAnswerId": "palace_03_q03_a",
+          "explanation": "Omar çok fakirdi. Para için eski lambasını satmak istedi.",
+          "options": [
+            {
+              "optionId": "palace_03_q03_a",
+              "text": "sell"
+            },
+            {
+              "optionId": "palace_03_q03_b",
+              "text": "arrive"
+            },
+            {
+              "optionId": "palace_03_q03_c",
+              "text": "swim"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_05",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Omar lambayı köyde mi yoksa sarayda mı satacağına karar veremedi.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "“The village or the palace? I can’t _____!”",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q04",
+          "blankSentence": "Amina: “The village or the palace? I can’t ___!”",
+          "correctAnswerId": "palace_03_q04_b",
+          "explanation": "Omar lambayı köyde mi yoksa sarayda mı satacağına karar veremedi.",
+          "options": [
+            {
+              "optionId": "palace_03_q04_a",
+              "text": "arrive"
+            },
+            {
+              "optionId": "palace_03_q04_b",
+              "text": "decide"
+            },
+            {
+              "optionId": "palace_03_q04_c",
+              "text": "swim"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_06",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "What do you think, James? The village or the palace?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James’e göre Omar saraya gitmeli, çünkü padişah zengin.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q05",
+          "blankSentence": "Amina: What do you think, James? The village or the palace?",
+          "correctAnswerId": "palace_03_q05_c",
+          "explanation": "James’e göre Omar saraya gitmeli, çünkü padişah zengin.",
+          "options": [
+            {
+              "optionId": "palace_03_q05_a",
+              "text": "The village! The sultan is rich."
+            },
+            {
+              "optionId": "palace_03_q05_b",
+              "text": "The palace! The sultan is poor."
+            },
+            {
+              "optionId": "palace_03_q05_c",
+              "text": "The palace! The sultan is rich."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "The palace! The sultan is rich.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Right!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The palace was in the desert.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q06",
+          "blankSentence": "Amina: The palace was in the desert.",
+          "correctAnswerId": "palace_03_q06_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_03_q06_a",
+              "text": "Saray çöldeydi."
+            },
+            {
+              "optionId": "palace_03_q06_b",
+              "text": "Saray dağdaydı."
+            },
+            {
+              "optionId": "palace_03_q06_c",
+              "text": "Saray köydeydi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And then?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "725",
+            "english": "killed",
+            "turkish": "öldürdü"
+          },
+          {
+            "pairId": "721",
+            "english": "arrived",
+            "turkish": "ulaştı"
+          },
+          {
+            "pairId": "566",
+            "english": "strange",
+            "turkish": "garip"
+          },
+          {
+            "pairId": "567",
+            "english": "surprised",
+            "turkish": "şaşırmış"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_09",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "In the desert, a wolf killed Omar’s horse.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q07",
+          "blankSentence": "Amina: In the desert, a wolf killed Omar’s horse.",
+          "correctAnswerId": "palace_03_q07_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_03_q07_a",
+              "text": "Dağda bir kurt Omar’ın atını öldürdü."
+            },
+            {
+              "optionId": "palace_03_q07_b",
+              "text": "Çölde bir kurt Omar’ın atını buldu."
+            },
+            {
+              "optionId": "palace_03_q07_c",
+              "text": "Çölde bir kurt Omar’ın atını öldürdü."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_10",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Oh no!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Omar walked through the desert for three days.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Omar sonunda saraya ulaştı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "He _____ at the palace.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q08",
+          "blankSentence": "Amina: He ___ at the palace.",
+          "correctAnswerId": "palace_03_q08_b",
+          "explanation": "Omar sonunda saraya ulaştı.",
+          "options": [
+            {
+              "optionId": "palace_03_q08_a",
+              "text": "killed"
+            },
+            {
+              "optionId": "palace_03_q08_b",
+              "text": "arrived"
+            },
+            {
+              "optionId": "palace_03_q08_c",
+              "text": "got up"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_11",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The sultan looked at the lamp. “This is strange!”",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q09",
+          "blankSentence": "Amina: The sultan looked at the lamp. “This is strange!”",
+          "correctAnswerId": "palace_03_q09_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_03_q09_a",
+              "text": "Padişah lambaya baktı. “Bu garip!”"
+            },
+            {
+              "optionId": "palace_03_q09_b",
+              "text": "Padişah lambaya baktı. “Bu güzel!”"
+            },
+            {
+              "optionId": "palace_03_q09_c",
+              "text": "Padişah lambaya baktı. “Bu pahalı!”"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_12",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Lamba, padişahın babasının yıllar önce kaybolan lambasıydı. Padişah çok şaşırdı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "It was his father’s lamp! The sultan was very _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q10",
+          "blankSentence": "Amina: It was his father’s lamp! The sultan was very ___.",
+          "correctAnswerId": "palace_03_q10_b",
+          "explanation": "Lamba, padişahın babasının yıllar önce kaybolan lambasıydı. Padişah çok şaşırdı.",
+          "options": [
+            {
+              "optionId": "palace_03_q10_a",
+              "text": "empty"
+            },
+            {
+              "optionId": "palace_03_q10_b",
+              "text": "surprised"
+            },
+            {
+              "optionId": "palace_03_q10_c",
+              "text": "cheap"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_13",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The sultan bought the lamp, and Omar was rich!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Do you like my story?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James hikâyeyi çok sevdi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace3_q11",
+          "blankSentence": "Amina: Do you like my story?",
+          "correctAnswerId": "palace_03_q11_c",
+          "explanation": "James hikâyeyi çok sevdi.",
+          "options": [
+            {
+              "optionId": "palace_03_q11_a",
+              "text": "No, it’s terrible."
+            },
+            {
+              "optionId": "palace_03_q11_b",
+              "text": "Where are we going?"
+            },
+            {
+              "optionId": "palace_03_q11_c",
+              "text": "Yes! I love it!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_03_14",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Yes! I love it!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "I have a story too. A strange story!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -129,6 +129,57 @@ EditorBuildSettings:
     path: Assets/Scenes/StageScenes/EventsOfficeScenes/EventsOfficeTimeScene.unity
     guid: ca2f5b3c82d2c830f78adcd5abc9e529
   - enabled: 1
+    path: Assets/Scenes/StageScenes/PalaceScenes/PalaceOldPalaceScene.unity
+    guid: 110bbc7238139729ea9ae8c1d83e4632
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/PalaceScenes/PalaceLastWeekScene.unity
+    guid: 3353b3bd55408d05a834ce656da38441
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/PalaceScenes/PalaceAminasStoryScene.unity
+    guid: f69671bd7508d0db3a3fc8a470670f79
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/PalaceScenes/PalaceStrangeHotelScene.unity
+    guid: 6d8d4ed73bed4364b54b5635096ac8da
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CommonRoomScenes/CommonRoomIsEverythingOkScene.unity
+    guid: f46d1e6dc6770c48324f388ec01cb281
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CommonRoomScenes/CommonRoomALotOfNoiseScene.unity
+    guid: 5111f070efde189218216ca720b500d3
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/CommonRoomScenes/CommonRoomCardNightScene.unity
+    guid: 641cd0dadcbeda3cfc4b263265ba7709
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/StudentHouseScenes/StudentHouseNewHouseScene.unity
+    guid: 6a069f05f434a00f16410da9dbf73a94
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/StudentHouseScenes/StudentHouseUpTheStairsScene.unity
+    guid: 4ff96b8006d46cbb14a8f022bff66229
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/StudentHouseScenes/StudentHouseLivingRoomScene.unity
+    guid: 176dc4e1961bcb326d137fa0a4605ac0
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/StudentHouseScenes/StudentHouseKitchenScene.unity
+    guid: 8eb55ce77cb8316e7bf454a9ff6ea8f2
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/StudentHouseScenes/StudentHouseWheresMyKeyScene.unity
+    guid: 99c13093431576e80b506ae91d600951
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/MarketScenes/MarketFruitVegetablesScene.unity
+    guid: 4e7bde6646a4bf660a6a13d0377e0a7f
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/MarketScenes/MarketChickenOrFishScene.unity
+    guid: daf22d44398debd7a94fa29e4ea9877f
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/MarketScenes/MarketBreakfastToDessertScene.unity
+    guid: 529535cf8d19955c78483c5072ce3dfe
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/MarketScenes/MarketBigNumbersScene.unity
+    guid: 0c432d0c3f8fc3aeff76ed306580e819
+  - enabled: 1
+    path: Assets/Scenes/StageScenes/MarketScenes/MarketDinnerScene.unity
+    guid: 356178558431309a70f59895ec3917af
+  - enabled: 1
     path: Assets/Scenes/PracticeScenes/PracticeScene.unity
     guid: 10078051bacd2eb4a9e708166b01f068
   m_configObjects:

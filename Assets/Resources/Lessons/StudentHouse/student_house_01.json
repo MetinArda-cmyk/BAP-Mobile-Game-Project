@@ -1,0 +1,440 @@
+{
+  "lessonId": "student_house_01",
+  "lessonName": "House 1 — Mert’s New House",
+  "completionMessage": "HOUSE 1 COMPLETE\n\nNext: Up the Stairs",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Ocak ayının sonu. Mert, üniversiteye yakın bir öğrenci evine taşınıyor. James ve Amina yardıma geliyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Hi, James! Hi, Amina! This is my new house!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Wow! It’s big!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "First, the rooms!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "686",
+            "english": "hall",
+            "turkish": "giriş holü"
+          },
+          {
+            "pairId": "691",
+            "english": "living room",
+            "turkish": "oturma odası"
+          },
+          {
+            "pairId": "688",
+            "english": "kitchen",
+            "turkish": "mutfak"
+          },
+          {
+            "pairId": "672",
+            "english": "bathroom",
+            "turkish": "banyo"
+          },
+          {
+            "pairId": "674",
+            "english": "bedroom",
+            "turkish": "yatak odası"
+          },
+          {
+            "pairId": "680",
+            "english": "dining room",
+            "turkish": "yemek odası"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "This is the hall.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q01",
+          "blankSentence": "Mert: This is the hall.",
+          "correctAnswerId": "student_house_01_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_01_q01_a",
+              "text": "Burası mutfak."
+            },
+            {
+              "optionId": "student_house_01_q01_b",
+              "text": "Burası giriş holü."
+            },
+            {
+              "optionId": "student_house_01_q01_c",
+              "text": "Burası oturma odası."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Oturma odası sol tarafta.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The _____ is on the left.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q02",
+          "blankSentence": "Mert: The ___ is on the left.",
+          "correctAnswerId": "student_house_01_q02_a",
+          "explanation": "Oturma odası sol tarafta.",
+          "options": [
+            {
+              "optionId": "student_house_01_q02_a",
+              "text": "living room"
+            },
+            {
+              "optionId": "student_house_01_q02_b",
+              "text": "kitchen"
+            },
+            {
+              "optionId": "student_house_01_q02_c",
+              "text": "dining room"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James ellerini yıkamak istiyor. Banyonun yerini soruyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q03",
+          "blankSentence": "James ellerini yıkamak istiyor. Banyonun yerini soruyor.",
+          "correctAnswerId": "student_house_01_q03_c",
+          "explanation": "James ellerini yıkamak istiyor. Banyonun yerini soruyor.",
+          "options": [
+            {
+              "optionId": "student_house_01_q03_a",
+              "text": "Where’s the bedroom, please?"
+            },
+            {
+              "optionId": "student_house_01_q03_b",
+              "text": "Where’s the dining room, please?"
+            },
+            {
+              "optionId": "student_house_01_q03_c",
+              "text": "Where’s the bathroom, please?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Where’s the bathroom, please?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "It’s on the right.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "There are three bedrooms and a dining room.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q04",
+          "blankSentence": "Mert: There are three bedrooms and a dining room.",
+          "correctAnswerId": "student_house_01_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_01_q04_a",
+              "text": "Üç yatak odası ve bir yemek odası var."
+            },
+            {
+              "optionId": "student_house_01_q04_b",
+              "text": "İki yatak odası ve bir yemek odası var."
+            },
+            {
+              "optionId": "student_house_01_q04_c",
+              "text": "Üç yatak odası ve bir mutfak var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_06",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And the other rooms?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "700",
+            "english": "study",
+            "turkish": "çalışma odası"
+          },
+          {
+            "pairId": "701",
+            "english": "toilet",
+            "turkish": "tuvalet"
+          },
+          {
+            "pairId": "699",
+            "english": "stairs",
+            "turkish": "merdiven"
+          },
+          {
+            "pairId": "670",
+            "english": "balcony",
+            "turkish": "balkon"
+          },
+          {
+            "pairId": "685",
+            "english": "garden",
+            "turkish": "bahçe"
+          },
+          {
+            "pairId": "684",
+            "english": "garage",
+            "turkish": "garaj"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_07",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Evde bir çalışma odası var. Mert ödevlerini orada yapabilecek.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I can do my homework in the _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q05",
+          "blankSentence": "Mert: I can do my homework in the ___.",
+          "correctAnswerId": "student_house_01_q05_b",
+          "explanation": "Evde bir çalışma odası var. Mert ödevlerini orada yapabilecek.",
+          "options": [
+            {
+              "optionId": "student_house_01_q05_a",
+              "text": "garage"
+            },
+            {
+              "optionId": "student_house_01_q05_b",
+              "text": "study"
+            },
+            {
+              "optionId": "student_house_01_q05_c",
+              "text": "toilet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "There’s a balcony and a garden too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q06",
+          "blankSentence": "Mert: There’s a balcony and a garden too.",
+          "correctAnswerId": "student_house_01_q06_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_01_q06_a",
+              "text": "Bir balkon ve bir garaj da var."
+            },
+            {
+              "optionId": "student_house_01_q06_b",
+              "text": "Bir garaj ve bir bahçe de var."
+            },
+            {
+              "optionId": "student_house_01_q06_c",
+              "text": "Bir balkon ve bir bahçe de var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_09",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Do you like my house, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James eve girerken gördüğü bahçeyi çok beğendi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q07",
+          "blankSentence": "Mert: Do you like my house, James?",
+          "correctAnswerId": "student_house_01_q07_a",
+          "explanation": "James eve girerken gördüğü bahçeyi çok beğendi.",
+          "options": [
+            {
+              "optionId": "student_house_01_q07_a",
+              "text": "Yes! The garden is really nice!"
+            },
+            {
+              "optionId": "student_house_01_q07_b",
+              "text": "Yes! The garage is really nice!"
+            },
+            {
+              "optionId": "student_house_01_q07_c",
+              "text": "No! The garden is terrible!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_10",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yes! The garden is really nice!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Thanks! The car is in the garage.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house1_q08",
+          "blankSentence": "Mert: Thanks! The car is in the garage.",
+          "correctAnswerId": "student_house_01_q08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_01_q08_a",
+              "text": "Teşekkürler! Araba bahçede."
+            },
+            {
+              "optionId": "student_house_01_q08_b",
+              "text": "Teşekkürler! Araba garajda."
+            },
+            {
+              "optionId": "student_house_01_q08_c",
+              "text": "Teşekkürler! Araba üniversitede."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_01_11",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Can you help me with the boxes?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Sure!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

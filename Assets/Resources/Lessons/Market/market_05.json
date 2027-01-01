@@ -1,0 +1,354 @@
+{
+  "lessonId": "market_05",
+  "lessonName": "Market 5 — Dinner at Mert’s House",
+  "completionMessage": "PAŞABAHÇE MARKET COMPLETE\n\nNext: Restoran",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Üçü Mert’in evine dönüyor. Mutfakta aldıklarına bakıp yemeği hazırlıyorlar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s look in the bags!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_05_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "796",
+            "english": "bottle",
+            "turkish": "şişe"
+          },
+          {
+            "pairId": "800",
+            "english": "jar",
+            "turkish": "kavanoz"
+          },
+          {
+            "pairId": "801",
+            "english": "packet",
+            "turkish": "paket"
+          },
+          {
+            "pairId": "797",
+            "english": "box",
+            "turkish": "kutu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_02",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Zeytinyağı şişede.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Here’s the _____ of olive oil.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q01",
+          "blankSentence": "Mert: Here’s the ___ of olive oil.",
+          "correctAnswerId": "market_05_q01_b",
+          "explanation": "Zeytinyağı şişede.",
+          "options": [
+            {
+              "optionId": "market_05_q01_a",
+              "text": "box"
+            },
+            {
+              "optionId": "market_05_q01_b",
+              "text": "bottle"
+            },
+            {
+              "optionId": "market_05_q01_c",
+              "text": "packet"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_03",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And this jar of jam is for breakfast.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q02",
+          "blankSentence": "Amina: And this jar of jam is for breakfast.",
+          "correctAnswerId": "market_05_q02_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_05_q02_a",
+              "text": "Ve bu reçel kavanozu kahvaltı için."
+            },
+            {
+              "optionId": "market_05_q02_b",
+              "text": "Ve bu bisküvi paketi kahvaltı için."
+            },
+            {
+              "optionId": "market_05_q02_c",
+              "text": "Ve bu reçel kavanozu akşam yemeği için."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_04",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The box of cereal is for breakfast too.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q03",
+          "blankSentence": "Mert: The box of cereal is for breakfast too.",
+          "correctAnswerId": "market_05_q03_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_05_q03_a",
+              "text": "Kahvaltılık gevrek kutusu akşam yemeği için."
+            },
+            {
+              "optionId": "market_05_q03_b",
+              "text": "Bisküvi paketi de kahvaltı için."
+            },
+            {
+              "optionId": "market_05_q03_c",
+              "text": "Kahvaltılık gevrek kutusu da kahvaltı için."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_05",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina kendine bir paket cips aldı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And this _____ of crisps is for me!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q04",
+          "blankSentence": "Amina: And this ___ of crisps is for me!",
+          "correctAnswerId": "market_05_q04_a",
+          "explanation": "Amina kendine bir paket cips aldı.",
+          "options": [
+            {
+              "optionId": "market_05_q04_a",
+              "text": "packet"
+            },
+            {
+              "optionId": "market_05_q04_b",
+              "text": "bottle"
+            },
+            {
+              "optionId": "market_05_q04_c",
+              "text": "jar"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_05_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "798",
+            "english": "can",
+            "turkish": "içecek kutusu (teneke)"
+          },
+          {
+            "pairId": "799",
+            "english": "carton",
+            "turkish": "karton kutu (süt, meyve suyu)"
+          },
+          {
+            "pairId": "802",
+            "english": "tin",
+            "turkish": "konserve kutusu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Süt karton kutuda.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Where’s the _____ of milk?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q05",
+          "blankSentence": "Mert: Where’s the ___ of milk?",
+          "correctAnswerId": "market_05_q05_b",
+          "explanation": "Süt karton kutuda.",
+          "options": [
+            {
+              "optionId": "market_05_q05_a",
+              "text": "tin"
+            },
+            {
+              "optionId": "market_05_q05_b",
+              "text": "carton"
+            },
+            {
+              "optionId": "market_05_q05_c",
+              "text": "jar"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_07",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Here’s a tin of tuna for the salad.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q06",
+          "blankSentence": "Amina: Here’s a tin of tuna for the salad.",
+          "correctAnswerId": "market_05_q06_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_05_q06_a",
+              "text": "İşte salata için bir kavanoz ton balığı."
+            },
+            {
+              "optionId": "market_05_q06_b",
+              "text": "İşte makarna için bir konserve ton balığı."
+            },
+            {
+              "optionId": "market_05_q06_c",
+              "text": "İşte salata için bir konserve ton balığı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "What would you like, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James bir kutu kola içmek istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market5_q07",
+          "blankSentence": "Mert: What would you like, James?",
+          "correctAnswerId": "market_05_q07_b",
+          "explanation": "James bir kutu kola içmek istiyor.",
+          "options": [
+            {
+              "optionId": "market_05_q07_a",
+              "text": "A tin of tuna, please."
+            },
+            {
+              "optionId": "market_05_q07_b",
+              "text": "A can of cola, please."
+            },
+            {
+              "optionId": "market_05_q07_c",
+              "text": "A bottle of olive oil, please."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_05_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "A can of cola, please.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Dinner is ready! Thank you for your help!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Thanks for inviting me!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

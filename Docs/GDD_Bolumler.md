@@ -75,7 +75,7 @@ Ece James’e yaklaşır.
 
 ### Soru 2
 
-Ece: I’m Ece. Welcome to Turkey.
+Ece: I’m Ece. Welcome to Türkiye.
 
 - Thank you. ✓
 - You’re welcome.
@@ -87,7 +87,7 @@ Mekanik: Diyalog cevabı seçme
 
 ### Soru 3
 
-**Ece:** Welcome to Turkey. You are at the _____ now.
+**Ece:** Welcome to Türkiye. You are at the _____ now.
 
 - university
 - hotel
@@ -195,7 +195,7 @@ Ece: **Which _____ are you from?**
 
 ### Soru 13
 
-Ece: **Where will you stay in Turkey? I need your _____.**
+Ece: **Where will you stay in Türkiye? I need your _____.**
 
 - age
 - country
@@ -537,11 +537,11 @@ Amina: Let’s practise while we wait.
 
 ### Tur 11
 
-**Amina:** And here’s Turkey, where we are now.
+**Amina:** And here’s Türkiye, where we are now.
 
 | İngilizce | Türkçe |
 | --- | --- |
-| Turkey | Türkiye |
+| Türkiye | Türkiye |
 | Turkish | Türk |
 | the United States / the USA | Amerika Birleşik Devletleri / ABD |
 | Vietnam | Vietnam |
@@ -7172,4 +7172,3271 @@ Listedeki 33 öğenin hepsi eşleştirmede yer alır. sixth, tenth, eleventh, tw
 
 - Arka plan: Beykoz Üniversitesi Etkinlik Ofisi (masalar, dizüstü bilgisayar, duvarda etkinlik afişleri olan bir pano; pencere storları kapalı). Üç seviyede aynı arka plan kullanılır.
 - Yeni NPC yoktur. Priya ve Mert (önlüksüz) kullanılır.
+- Arka plan ve NPC sprite’ları dışında çizim yoktur.
+
+## 13.1.12 Beykoz Mecidiye Kasrı
+
+### Bölüm Giriş Ekranı
+
+**Beykoz Mecidiye Palace**
+
+James, Amina ve Mert’le eski bir sarayı geziyor. Sarayın geçmişini öğrenmesine, geçen haftayı konuşmasına ve kendi hikâyesini anlatmasına yardım et.
+
+### Genel Akış
+
+Ünite dört seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Palace 1 — The Old Palace | palace, arrive, inside, into, through, towards, leave, a long time ago, some years ago, a year ago | Sarayın geçmişini öğrenip içeri girmek |
+| Palace 2 — Last Week, Last Night | last month, last week, last night, three days ago, the day before yesterday, yesterday morning, came, spoke, slept, got up | Geçen günlerde neler yaptıklarını konuşmak |
+| Palace 3 — Amina’s Story | village, mountain, desert, sell, decide, arrived, killed, strange, surprised | Amina’nın hikâyesini anlamak |
+| Palace 4 — The Strange Hotel | comfortable, hated, sat, closed, turned on, woke up, went back, checked out | Kendi hikâyesini anlatmak |
+
+### Arka Planlar
+
+Her seviye baştan sona tek bir arka plan kullanır.
+
+- **Palace 1:** Kasrın bahçesi ve ön cephesi. Kış günü, gündüz; kar ve yağmur yoktur.
+- **Palace 2, 3 ve 4:** Kasrın içindeki büyük salon.
+
+Bu ünitede tıklanacak nesne yoktur; sahnedeki her şey dekordur.
+
+### NPC’ler
+
+#### Amina El-Sayed
+
+- Önceki ünitelerde kullanılan karakter. Mısırlıdır; kasrın yapımını Mısır Valisi başlattığı için burayı görmeyi çok ister.
+
+**Kullanıldığı seviyeler:** Palace 1, 2, 3, 4
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter (önlüksüz, günlük kıyafetiyle). Beykozlu olduğu için kasrı tanır.
+
+**Kullanıldığı seviyeler:** Palace 1, 2, 3, 4
+
+Bu ünitede yeni NPC yoktur. Hikâyelerdeki kişiler ve hayvanlar ekrana gelmez; yalnızca konuşmada anlatılır.
+
+### Zaman Çizelgesi
+
+Aşağıdaki tablo yazım için referanstır; oyunda gösterilmez. Ünite 10 Ocak’ta geçer. Tarihler Etkinlik Ofisi ünitesindeki takvimle uyumludur.
+
+| Zaman | Olay |
+| --- | --- |
+| Aralık (last month) | James ve Mert, Priya’ya Etkinlik Ofisi’nde yardım etti |
+| Geçen hafta (last week) | Amina Ankara’daydı |
+| 7 Ocak (three days ago) | Bilgi yarışması gecesi |
+| 8 Ocak (the day before yesterday) | Mert kafede çalıştı |
+| 9 Ocak sabahı (yesterday morning) | James yurttaydı |
+| 9 Ocak gecesi (last night) | Mert’in kız kardeşinin doğum günü partisi |
+
+## PALACE 1 — THE OLD PALACE
+
+### Hikâye
+
+10 Ocak sabahıdır. Mert, James’i ve Amina’yı Beykoz Mecidiye Kasrı’na getirir. Kasır bugün müzedir ve kapının açılmasına birkaç dakika vardır. Üçü bahçede beklerken kasrın geçmişini konuşur. Seviye baştan sona bahçe arka planında geçer.
+
+### Giriş Konuşması
+
+**James:** Wow! It’s beautiful!
+
+**Mert:** It’s a museum now. First, some words!
+
+Kelime desteği: museum = müze, now = şimdi
+
+### Tur 1 — Sarayda
+
+| İngilizce | Türkçe |
+| --- | --- |
+| palace | saray |
+| arrive | varmak / ulaşmak |
+| inside | içeride / içinde |
+| into | içine |
+| through | içinden (geçerek) |
+| towards | -e doğru |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** This palace is very old.
+
+- Bu saray çok büyük.
+- **Bu saray çok eski. ✓**
+- Bu otel çok eski.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+**Mert:** The big groups arrive at eleven o’clock.
+
+Kelime desteği: groups = gruplar
+
+- Büyük gruplar saat on birde ayrılıyor.
+- Büyük gruplar saat onda geliyor.
+- **Büyük gruplar saat on birde geliyor. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Good, it’s quiet now.
+
+Kelime desteği: quiet = sakin / sessiz
+
+### Tur 2 — Ne zaman?
+
+**Amina:** And I love the story of this palace!
+
+Kelime desteği: story = hikâye
+
+| İngilizce | Türkçe |
+| --- | --- |
+| a long time ago | uzun zaman önce |
+| some years ago | birkaç yıl önce |
+| a year ago | bir yıl önce |
+| leave | bırakmak / ayrılmak |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 3
+
+**Amina:** A man from Egypt started this palace a long time ago.
+
+Kelime desteği: man = adam, started = (yapımını) başlattı
+
+- **Mısırlı bir adam bu sarayın yapımını uzun zaman önce başlattı. ✓**
+- Mısırlı bir adam bu sarayın yapımını bir yıl önce başlattı.
+- İtalyan bir adam bu sarayın yapımını uzun zaman önce başlattı.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Amina:** It was a present for the sultan.
+
+Kelime desteği: was = -di / idi, present = hediye, sultan = padişah
+
+### Soru 4
+
+**Amina:** And I’m from Egypt too!
+
+Durum: James bunu çok ilgi çekici buluyor.
+
+- Me too.
+- Don’t worry.
+- **How interesting! ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 5
+
+**Mert:** I was here some years ago with my class.
+
+Kelime desteği: class = sınıf
+
+- Bir yıl önce sınıfımla buradaydım.
+- **Birkaç yıl önce sınıfımla buradaydım. ✓**
+- Uzun zaman önce sınıfımla buradaydım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+**Mert:** And you, James? Where were you a year ago?
+
+Kelime desteği: were = -din / idin
+
+Durum: James bir yıl önce Boston’daydı.
+
+- **I was in Boston a year ago. ✓**
+- I was in Egypt a year ago.
+- I was in Boston a long time ago.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 7
+
+Durum: Hava soğuk. James sarayın içinin sıcak olup olmadığını merak ediyor.
+
+**James:** It’s cold here. Is it warm _____?
+
+- towards
+- **inside ✓**
+- into
+
+**Mekanik:** Boşluk doldurma
+
+**Mert:** Yes, it is. And look, the museum is open!
+
+Kelime desteği: open = açık
+
+### Soru 8
+
+Durum: Çantalar ağır. Mert, çantaları arabada bırakabileceklerini söylüyor.
+
+**Mert:** You can _____ your bags in the car.
+
+Kelime desteği: car = araba
+
+- arrive
+- sing
+- **leave ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Mert:** Walk towards the big door.
+
+Kelime desteği: walk = yürümek
+
+- **Büyük kapıya doğru yürüyün. ✓**
+- Büyük kapının içinden geçin.
+- Büyük kapının önünde bekleyin.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 10
+
+**Mert:** Go through the door and turn right.
+
+- Kapıya doğru gidin ve sağa dönün.
+- **Kapıdan geçin ve sağa dönün. ✓**
+- Kapıdan geçin ve sola dönün.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 11
+
+Durum: Üçü artık sarayın içine girebilir.
+
+**Amina:** Let’s go _____ the palace!
+
+- at
+- on
+- **into ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Palace 1 Sonu
+
+**James:** OK! Let’s go!
+
+Palace 1 tamamlanır. Palace 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## PALACE 2 — LAST WEEK, LAST NIGHT
+
+### Hikâye
+
+Üçü kasrın büyük salonuna girer. Salonu gezerken son günlerde neler yaptıklarını konuşurlar. Mert, dün geceki doğum günü partisi yüzünden yorgundur. Seviye baştan sona büyük salon arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** This room is fantastic!
+
+**Mert:** Yes, but I’m tired today.
+
+Kelime desteği: tired = yorgun
+
+**Amina:** Why? Tell us! But first, some words.
+
+Kelime desteği: us = bize
+
+### Tur 1 — Geçen günler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| last month | geçen ay |
+| last week | geçen hafta |
+| last night | dün gece |
+| three days ago | üç gün önce |
+| the day before yesterday | önceki gün |
+| yesterday morning | dün sabah |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** My sister’s birthday party was last night.
+
+Kelime desteği: birthday party = doğum günü partisi, was = -di / idi
+
+- Kız kardeşimin doğum günü partisi geçen haftaydı.
+- Kız kardeşimin doğum günü partisi dün sabahtı.
+- **Kız kardeşimin doğum günü partisi dün geceydi. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Bugün 10 Ocak. Mert 8 Ocak’ta kafede çalıştı.
+
+**Mert:** And I was at the café _____.
+
+- last month
+- **the day before yesterday ✓**
+- a year ago
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Amina:** When was the quiz night?
+
+Kelime desteği: quiz night = bilgi yarışması gecesi
+
+Durum: Bilgi yarışması gecesi 7 Ocak’taydı. Bugün 10 Ocak.
+
+- It was last night.
+- It was last month.
+- **It was three days ago. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 4
+
+**Amina:** I was in Ankara last week. It was very cold there!
+
+Kelime desteği: there = orada
+
+- **Geçen hafta Ankara’daydım. Orada hava çok soğuktu! ✓**
+- Geçen ay Ankara’daydım. Orada hava çok soğuktu!
+- Geçen hafta Ankara’daydım. Orada hava çok sıcaktı!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+**Mert:** Where were you yesterday morning, James?
+
+Kelime desteği: were = -din / idin
+
+Durum: James dün sabah yurttaydı.
+
+Kelime desteği: dormitory = yurt
+
+- I was at the party last night.
+- **I was in the dormitory yesterday morning. ✓**
+- I was at the café three days ago.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 6
+
+Durum: James ve Mert aralık ayında Priya’ya Etkinlik Ofisi’nde yardım etti. Şimdi ocak ayındalar.
+
+**James:** Mert and I were in the Events Office _____.
+
+Kelime desteği: Events Office = Etkinlik Ofisi
+
+- last night
+- three days ago
+- **last month ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 2 — Partide
+
+**Amina:** And the party, Mert?
+
+| İngilizce | Türkçe |
+| --- | --- |
+| came | geldi |
+| spoke | konuştu |
+| slept | uyudu |
+| got up | kalktı |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+Durum: Partiye yirmi kişi geldi.
+
+**Mert:** Twenty people _____ to the party.
+
+Kelime desteği: people = kişi / insanlar
+
+- **came ✓**
+- slept
+- got up
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+**Mert:** I spoke English with my sister’s friends.
+
+Kelime desteği: friends = arkadaşlar
+
+- Kız kardeşimin arkadaşlarıyla Türkçe konuştum.
+- **Kız kardeşimin arkadaşlarıyla İngilizce konuştum. ✓**
+- Kız kardeşimin arkadaşlarıyla İngilizce şarkı söyledim.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 9
+
+Durum: Mert dün gece yalnızca beş saat uyudu.
+
+**Mert:** I only _____ for five hours!
+
+- came
+- got up
+- **slept ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 10
+
+**Mert:** And I got up at seven o’clock today.
+
+Kelime desteği: today = bugün
+
+- Ve bugün saat sekizde kalktım.
+- **Ve bugün saat yedide kalktım. ✓**
+- Ve bugün saat yedide uyudum.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Palace 2 Sonu
+
+**James:** Poor Mert!
+
+Kelime desteği: Poor Mert! = Zavallı Mert!
+
+**Amina:** I have a story about a palace. Listen!
+
+Palace 2 tamamlanır. Palace 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## PALACE 3 — AMINA’S STORY
+
+### Hikâye
+
+Amina, büyükannesinden dinlediği bir masalı anlatır. Fakir bir köylü olan Omar, eski lambasını satmak için çölün içinden padişahın sarayına gider. Lamba, padişahın babasının kayıp lambasıdır. Seviye baştan sona Palace 2 ile aynı büyük salon arka planında geçer; masal ekranda gösterilmez, yalnızca anlatılır.
+
+### Giriş Konuşması
+
+**Amina:** This is my grandmother’s story. First, some words.
+
+### Tur 1 — Masalın dünyası
+
+| İngilizce | Türkçe |
+| --- | --- |
+| village | köy |
+| mountain | dağ |
+| desert | çöl |
+| sell | satmak |
+| decide | karar vermek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** A long time ago, Omar lived in a small village.
+
+Kelime desteği: lived = yaşadı / yaşıyordu
+
+- Uzun zaman önce Omar küçük bir sarayda yaşıyordu.
+- **Uzun zaman önce Omar küçük bir köyde yaşıyordu. ✓**
+- Uzun zaman önce Omar büyük bir köyde yaşıyordu.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Omar’ın köyünün yanında çok yüksek bir dağ vardı.
+
+**Amina:** The village was near a very high _____.
+
+Kelime desteği: was = -di / idi, near = yakın
+
+- desert
+- palace
+- **mountain ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+Durum: Omar çok fakirdi. Para için eski lambasını satmak istedi.
+
+**Amina:** Omar was poor. He wanted to _____ his old lamp.
+
+Kelime desteği: wanted = istedi, lamp = lamba
+
+- **sell ✓**
+- arrive
+- swim
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+Durum: Omar lambayı köyde mi yoksa sarayda mı satacağına karar veremedi.
+
+**Amina:** “The village or the palace? I can’t _____!”
+
+- arrive
+- **decide ✓**
+- swim
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**Amina:** What do you think, James? The village or the palace?
+
+Durum: James’e göre Omar saraya gitmeli, çünkü padişah zengin.
+
+Kelime desteği: sultan = padişah
+
+- The village! The sultan is rich.
+- The palace! The sultan is poor.
+- **The palace! The sultan is rich. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Amina:** Right!
+
+### Soru 6
+
+**Amina:** The palace was in the desert.
+
+- **Saray çöldeydi. ✓**
+- Saray dağdaydı.
+- Saray köydeydi.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Omar’ın yolculuğu
+
+**Mert:** And then?
+
+Kelime desteği: then = sonra
+
+| İngilizce | Türkçe |
+| --- | --- |
+| killed | öldürdü |
+| arrived | ulaştı |
+| strange | garip |
+| surprised | şaşırmış |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Amina:** In the desert, a wolf killed Omar’s horse.
+
+Kelime desteği: wolf = kurt, horse = at
+
+- Dağda bir kurt Omar’ın atını öldürdü.
+- Çölde bir kurt Omar’ın atını buldu.
+- **Çölde bir kurt Omar’ın atını öldürdü. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Oh no!
+
+**Amina:** Omar walked through the desert for three days.
+
+Kelime desteği: walked = yürüdü
+
+### Soru 8
+
+Durum: Omar sonunda saraya ulaştı.
+
+**Amina:** He _____ at the palace.
+
+- killed
+- **arrived ✓**
+- got up
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Amina:** The sultan looked at the lamp. “This is strange!”
+
+Kelime desteği: looked at = -e baktı
+
+- **Padişah lambaya baktı. “Bu garip!” ✓**
+- Padişah lambaya baktı. “Bu güzel!”
+- Padişah lambaya baktı. “Bu pahalı!”
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 10
+
+Durum: Lamba, padişahın babasının yıllar önce kaybolan lambasıydı. Padişah çok şaşırdı.
+
+**Amina:** It was his father’s lamp! The sultan was very _____.
+
+- empty
+- **surprised ✓**
+- cheap
+
+**Mekanik:** Boşluk doldurma
+
+**Amina:** The sultan bought the lamp, and Omar was rich!
+
+Kelime desteği: bought = satın aldı
+
+### Soru 11
+
+**Amina:** Do you like my story?
+
+Durum: James hikâyeyi çok sevdi.
+
+- No, it’s terrible.
+- Where are we going?
+- **Yes! I love it! ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Palace 3 Sonu
+
+**James:** I have a story too. A strange story!
+
+Palace 3 tamamlanır. Palace 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## PALACE 4 — THE STRANGE HOTEL
+
+### Hikâye
+
+Bu kez James bir hikâye anlatır. Geçen yaz İskoçya’da eski bir otelde kalmış ve gece garip bir sesle uyanmıştır. Seviye baştan sona Palace 2 ve 3 ile aynı büyük salon arka planında geçer; otel ekranda gösterilmez, yalnızca anlatılır.
+
+### Giriş Konuşması
+
+**James:** Last summer I was in an old hotel in Scotland.
+
+Kelime desteği: last summer = geçen yaz, was = -di / idi
+
+**Mert:** Great! First, some words for your story.
+
+### Tur 1 — Otel odası
+
+| İngilizce | Türkçe |
+| --- | --- |
+| comfortable | rahat |
+| hated | nefret etti |
+| closed | kapattı |
+| turned on | (ışığı) açtı / yaktı |
+| sat | oturdu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** Was the bed comfortable?
+
+Kelime desteği: bed = yatak, wasn’t = değildi
+
+Durum: Yatak hiç rahat değildi.
+
+- Yes, it was very comfortable.
+- **No, it wasn’t comfortable. ✓**
+- Yes, it was cold.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+Durum: Oda karanlık ve kirliydi. James odadan nefret etti.
+
+**James:** The room was dark and dirty. I _____ it!
+
+- sat
+- slept
+- **hated ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+Durum: Pencere açıktı ve oda soğuktu. James pencereyi kapattı.
+
+**James:** I _____ the window.
+
+- **closed ✓**
+- slept
+- sat
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**James:** I turned on the light and I sat on the bed.
+
+Kelime desteği: light = ışık
+
+- Pencereyi kapattım ve yatağa oturdum.
+- Işığı açtım ve yatakta uyudum.
+- **Işığı açtım ve yatağa oturdum. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Gece
+
+**Mert:** And then?
+
+Kelime desteği: then = sonra
+
+| İngilizce | Türkçe |
+| --- | --- |
+| woke up | uyandı |
+| went back | geri döndü |
+| checked out | otelden çıkış yaptı |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**Mert:** Did you sleep well?
+
+Kelime desteği: did you…? = -din mi?, well = iyi
+
+Durum: James uyudu ama gece saat üçte uyandı.
+
+- No. I got up at eight o’clock.
+- **No. I woke up at three o’clock. ✓**
+- No. I woke up at two o’clock.
+
+**Mekanik:** Diyalog cevabı seçme
+
+**James:** I heard a strange noise. There was a cat in my room!
+
+Kelime desteği: heard = duydu, noise = ses / gürültü, cat = kedi
+
+**Amina:** A cat! I’m surprised!
+
+### Soru 6
+
+Durum: Kedi odadan çıktı. James yatağına geri döndü.
+
+**James:** The cat left, and I _____ to bed.
+
+Kelime desteği: left = gitti / ayrıldı
+
+- woke up
+- checked out
+- **went back ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 7
+
+**James:** In the morning, I checked out of the hotel.
+
+- **Sabah otelden çıkış yaptım. ✓**
+- Sabah otele geri döndüm.
+- Akşam otelden çıkış yaptım.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+**Mert:** Do you want to go back to that hotel?
+
+Kelime desteği: that = o / şu
+
+Durum: James o otele bir daha gitmek istemiyor.
+
+- Sure! Let’s go!
+- Yes, it was comfortable.
+- **No! I hated that hotel! ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Bölüm Sonu
+
+**Amina:** It’s eleven o’clock. The big groups are here!
+
+**Mert:** Let’s go home. I need to sleep!
+
+Ekranda:
+
+**BEYKOZ MECIDIYE PALACE COMPLETE**
+
+**Next: Yurt Ortak Alanı**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Yurt Ortak Alanı ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Hikâye kelimeleri | palace, arrive, inside, into, through, towards, leave | Palace 1 |
+| Geçmiş zaman ifadeleri | a long time ago, some years ago, a year ago | Palace 1 |
+| Geçmiş zaman ifadeleri | last month, last week, last night, three days ago, the day before yesterday, yesterday morning | Palace 2 |
+| Geçmiş zaman fiilleri | came, spoke, slept, got up | Palace 2 |
+| Hikâye kelimeleri | village, mountain, desert, sell, decide, strange, surprised | Palace 3 |
+| Geçmiş zaman fiilleri | killed, arrived | Palace 3 |
+| Hikâye kelimeleri | comfortable | Palace 4 |
+| Geçmiş zaman fiilleri | hated, closed, turned on, sat, woke up, went back, checked out | Palace 4 |
+
+Listedeki 37 öğenin hepsi eşleştirmede yer alır.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Arka plan ve NPC sprite’ları dışında çizim yoktur. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir.
+- Geçmiş zaman fiilleri eşleştirmede üçüncü tekil kişiyle çevrilir (came = geldi). Cümle içinde Türkçe karşılık özneye göre değişir (I got up = kalktım).
+- was, were, did ve listede olmayan diğer geçmiş zaman fiilleri yalnızca kelime desteğiyle verilir.
+- **arrive** ve **arrived** listede ayrı öğelerdir; ayrı içerik kimliğiyle tutulur ve aynı soruda birlikte seçenek yapılmaz.
+- **inside** ve **into** cümlede yer değiştirebildiği için (go inside / go into the palace) Palace 1 Soru 11’de inside seçeneklere konmamıştır.
+- **leave** Kanlıca Meydanı’nda öğretilmiştir; aynı içerik kimliğiyle tekrar edilir.
+- **light** burada isimdir (ışık) ve kelime desteğiyle verilir; Lost Property’deki sıfattan (açık / hafif) farklıdır.
+- Tarihî bilgi: Kasrın yapımını 1845’te Mısır Valisi Kavalalı Mehmed Ali Paşa, Sultan Abdülmecid’e hediye olarak başlatmıştır. Tamamlanma yılı kaynaklarda farklı verildiği için oyunda yıl söylenmez.
+- Yapının yaygın İngilizce adı Beykoz Mecidiye Pavilion’dır. Oyunda, listede öğretilen palace kelimesiyle uyumlu olması için Palace kullanılır.
+- Omar’ın masalı bu oyun için yazılmıştır; gerçek bir Mısır masalı değildir.
+- Bu ünitede eklenen bilgiler (Amina’nın geçen hafta Ankara’da olması, James’in geçen yaz İskoçya’da bir otelde kalması) önceki ünitelerdeki bilgilerle çelişmez.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (museum, now, groups, quiet, story, man, started, was, present, sultan, class, were, open, car, walk, tired, us, birthday party, quiz night, there, dormitory, Events Office, people, friends, today, Poor Mert!, lived, near, wanted, lamp, then, wolf, horse, walked, looked at, bought, last summer, bed, wasn’t, light, did you…?, well, heard, noise, cat, left, that) yalnızca kelime desteğiyle verilir ve hiçbir görevde sorulan kelime değildir.
+
+### Görsel İhtiyaçlar
+
+- Arka plan 1 (Palace 1): Beykoz Mecidiye Kasrı’nın bahçesi ve ön cephesi; kış günü, gündüz, kar ve yağmur yok.
+- Arka plan 2 (Palace 2, 3 ve 4): Kasrın içindeki büyük salon.
+- Yeni NPC yoktur. Amina ve Mert (önlüksüz) kullanılır.
+- Arka plan ve NPC sprite’ları dışında çizim yoktur.
+
+## 13.1.13 Yurt Ortak Alanı
+
+### Bölüm Giriş Ekranı
+
+**Dorm Common Room**
+
+James bu akşam yurdun ortak alanında bir kart gecesi düzenliyor. Arkadaşlarını davet etmesine, onlarla sohbet etmesine ve kart oynamasına yardım et.
+
+### Genel Akış
+
+Ünite üç seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Common Room 1 — Is Everything OK? | 12 duygu; Is everything OK?, Can you still come tonight?, See you later. | Amina’nın derdini öğrenip onu kart gecesine çağırmak |
+| Common Room 2 — A Lot of Noise | loud, noisy, music, parties, ping, argue, bark, cries, make a lot of noise, have the TV on very loud, practise the piano, these days | Arkadaşlarıyla gürültü hakkında sohbet etmek |
+| Common Room 3 — Card Night | 11 iskambil terimi; Thanks for coming., Thanks for inviting me., See you. | Kart oyununu kazanıp misafirlerini uğurlamak |
+
+### Arka Plan
+
+Üç seviye de yurdun ortak alanında geçer ve her seviye baştan sona bu tek arka planı kullanır: kanepe ve koltuklar, ortada boş bir masa, duvarda kapalı bir televizyon. Perdeler kapalı, ışıklar açıktır; bu yüzden öğleden sonra ile akşam arasında arka plan değişmez. Bu ünitede tıklanacak nesne yoktur; sahnedeki her şey dekordur. Oyun kartları çizilmez.
+
+### NPC’ler
+
+#### Amina El-Sayed
+
+- Önceki ünitelerde kullanılan karakter. James’le aynı yurtta kalır.
+
+**Kullanıldığı seviyeler:** Common Room 1, 2, 3
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter (önlüksüz, günlük kıyafetiyle). Yurtta kalmaz; kart gecesine misafir gelir.
+
+**Kullanıldığı seviyeler:** Common Room 2, 3
+
+#### Deniz Yılmaz
+
+- Önceki ünitelerde kullanılan karakter (yurt resepsiyonisti).
+
+**Kullanıldığı seviyeler:** Common Room 3 (Common Room 2’de yalnızca adı geçer)
+
+Bu ünitede yeni NPC yoktur.
+
+### Kart Oyununun Kuralı
+
+Bu bilgi yazım için referanstır. Oyuncular sırayla birbirinden kart ister veya desteden kart çeker. Aynı karttan dört tane toplayan (örneğin dört papaz) kazanır. Joker kötü karttır. James papazları, Amina kızları, Mert asları toplar.
+
+## COMMON ROOM 1 — IS EVERYTHING OK?
+
+### Hikâye
+
+Ocak ayında bir öğleden sonradır. James ortak alanda Amina’yı ders çalışırken görür. Amina’nın pazartesi günü sınavı vardır ve morali bozuktur. James onu dinler ve akşamki kart gecesine hâlâ gelip gelemeyeceğini sorar. Seviye baştan sona ortak alan arka planında geçer.
+
+### Giriş Konuşması
+
+**James:** Hi, Amina!
+
+**Amina:** Oh, hi, James…
+
+### Tur 1 — Sosyal ifadeler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| Is everything OK? | Her şey yolunda mı? |
+| Can you still come tonight? | Bu akşam hâlâ gelebilir misin? |
+| See you later. | Sonra görüşürüz. |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Amina’nın sesi keyifsiz geliyor. James bir sorun olup olmadığını soruyor.
+
+- See you later.
+- Can you still come tonight?
+- **Is everything OK? ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Amina:** Not really. I have an exam on Monday.
+
+Kelime desteği: exam = sınav
+
+### Tur 2 — Duygular (1)
+
+**Amina:** I have a lot of feelings today!
+
+Kelime desteği: feelings = duygular, today = bugün
+
+| İngilizce | Türkçe |
+| --- | --- |
+| happy | mutlu |
+| sad | üzgün |
+| angry | kızgın |
+| bored | sıkılmış |
+| tired | yorgun |
+| worried | endişeli |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 2
+
+**Amina:** I’m worried about my exam.
+
+- Sınavım yüzünden kızgınım.
+- **Sınavım yüzünden endişeliyim. ✓**
+- Sınavım yüzünden mutluyum.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: Amina dün gece geç saate kadar ders çalıştı ve çok az uyudu.
+
+**Amina:** I only slept for four hours. I’m very _____.
+
+- happy
+- angry
+- **tired ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+Durum: Amina aynı kitabı saatlerdir okuyor ve artık çok sıkıldı.
+
+**Amina:** And I’m _____ with this book!
+
+- **bored ✓**
+- sad
+- worried
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**Amina:** My friend Sara can’t come tonight. She’s sad.
+
+Kelime desteği: friend = arkadaş, tonight = bu akşam
+
+- Arkadaşım Sara bu akşam gelemiyor. Kızgın.
+- Arkadaşım Sara bu akşam gelemiyor. Yorgun.
+- **Arkadaşım Sara bu akşam gelemiyor. Üzgün. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+**Amina:** And you, James? How are you?
+
+Durum: James akşamki kart gecesi için çok mutlu.
+
+Kelime desteği: card night = kart gecesi
+
+- I’m sad. Tonight is the card night.
+- **I’m happy! Tonight is the card night! ✓**
+- I’m bored. Tonight is the card night.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 3 — Duygular (2)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| hungry | aç |
+| thirsty | susamış |
+| stressed | stresli |
+| frightened | korkmuş |
+| hot | sıcaklamış |
+| cold | üşümüş |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Amina:** I’m stressed. I need a holiday!
+
+- **Stresliyim. Tatile ihtiyacım var! ✓**
+- Üşüyorum. Tatile ihtiyacım var!
+- Açım. Tatile ihtiyacım var!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+Durum: Amina bugün öğle yemeği yemedi.
+
+**Amina:** I’m _____. I need a sandwich.
+
+- thirsty
+- **hungry ✓**
+- cold
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Amina:** Do you want a sandwich too?
+
+Durum: James aç değil; yalnızca su içmek istiyor.
+
+- Yes, please! I’m hungry.
+- No, thanks. I’m frightened.
+- **No, thanks. I’m thirsty. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 10
+
+Durum: Ortak alan soğuk. Amina üşüyor.
+
+**Amina:** I’m _____. I need my sweater.
+
+- hot
+- **cold ✓**
+- thirsty
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 11
+
+**Amina:** I’m frightened of exams!
+
+Kelime desteği: exams = sınavlar
+
+- Sınavlardan nefret ediyorum!
+- Sınavlardan sıkıldım!
+- **Sınavlardan korkuyorum! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Don’t worry, Amina!
+
+### Soru 12
+
+Durum: James, Amina’nın kart gecesine hâlâ gelip gelemeyeceğini öğrenmek istiyor.
+
+- **Can you still come tonight? ✓**
+- Is everything OK?
+- Where do you want to go?
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Amina:** Yes, I can! I’m happy now.
+
+Kelime desteği: now = şimdi / artık
+
+### Soru 13
+
+**Amina:** I need to study now. See you later!
+
+- Şimdi uyumam lazım. Sonra görüşürüz!
+- **Şimdi ders çalışmam lazım. Sonra görüşürüz! ✓**
+- Şimdi ders çalışmam lazım. İyi eğlenceler!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Common Room 1 Sonu
+
+**James:** OK! Bye, Amina!
+
+Common Room 1 tamamlanır. Common Room 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## COMMON ROOM 2 — A LOT OF NOISE
+
+### Hikâye
+
+Akşam olur. Mert ve Amina kart gecesi için ortak alana gelir. Üst kattaki öğrenciler parti yapmaktadır ve müzik sesi ortak alana kadar gelir. Üçü gürültü hakkında konuşur; Mert evde neden uyuyamadığını anlatır. Seviye baştan sona ortak alan arka planında geçer.
+
+### Giriş Konuşması
+
+**Mert:** Hi, James! Hi, Amina!
+
+**Amina:** Hi, Mert! Listen!
+
+### Tur 1 — Yurtta gürültü
+
+| İngilizce | Türkçe |
+| --- | --- |
+| loud | yüksek sesli |
+| noisy | gürültülü |
+| music | müzik |
+| parties | partiler |
+| ping | (telefon) bildirim sesi çıkarmak |
+| these days | bugünlerde |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Üst kattan müzik sesi geliyor.
+
+**Amina:** Can you hear the _____?
+
+- parties
+- ticket
+- **music ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 2
+
+**Amina:** The music is very loud.
+
+- **Müzik çok yüksek sesli. ✓**
+- Müzik çok güzel.
+- Müzik çok kötü.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+**Amina:** The students on the second floor have noisy parties.
+
+Kelime desteği: students = öğrenciler
+
+- İkinci kattaki öğrenciler küçük partiler veriyor.
+- **İkinci kattaki öğrenciler gürültülü partiler veriyor. ✓**
+- Birinci kattaki öğrenciler gürültülü partiler veriyor.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+**Amina:** And my phone pings every five minutes!
+
+- Ve telefonum her beş saatte bir bildirim sesi çıkarıyor!
+- Ve bilgisayarım her beş dakikada bir bildirim sesi çıkarıyor!
+- **Ve telefonum her beş dakikada bir bildirim sesi çıkarıyor! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+**Mert:** I don’t sleep well these days.
+
+Kelime desteği: well = iyi
+
+- Dün gece iyi uyumadım.
+- **Bugünlerde iyi uyumuyorum. ✓**
+- Kışın iyi uyumuyorum.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Why?
+
+**Mert:** My home is very noisy!
+
+### Tur 2 — Evde gürültü
+
+| İngilizce | Türkçe |
+| --- | --- |
+| argue | tartışmak |
+| bark | havlamak |
+| cries | ağlıyor / ağlar |
+| make a lot of noise | çok gürültü yapmak |
+| have the TV on very loud | televizyonu çok yüksek sesle açmak |
+| practise the piano | piyano çalışmak |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+Durum: Mert’in köpeği ve komşunun köpeği geceleri havlıyor.
+
+**Mert:** The dogs _____ every night.
+
+Kelime desteği: night = gece
+
+- argue
+- read
+- **bark ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 7
+
+**Mert:** And our neighbour’s baby cries every night.
+
+Kelime desteği: neighbour = komşu, baby = bebek
+
+- **Ve komşumuzun bebeği her gece ağlıyor. ✓**
+- Ve komşumuzun bebeği her sabah ağlıyor.
+- Ve komşumuzun bebeği her gece uyuyor.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+Durum: Mert’in kız kardeşi her akşam piyano çalışıyor.
+
+**Mert:** My sister _____ the piano every evening.
+
+- cries
+- **practises ✓**
+- barks
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Mert:** And my parents have the TV on very loud.
+
+- Ve annemle babam müziği çok yüksek sesle açıyor.
+- Ve kız kardeşim televizyonu çok yüksek sesle açıyor.
+- **Ve annemle babam televizyonu çok yüksek sesle açıyor. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 10
+
+**Mert:** And your family, James? Is it noisy too?
+
+Durum: James’in yeğenleri Leo ve Mia çok gürültü yapar.
+
+- Yes! Leo and Mia practise the piano.
+- **Yes! Leo and Mia make a lot of noise. ✓**
+- No. Leo and Mia sleep a lot.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 11
+
+Durum: James ve erkek kardeşi Ben sık sık tartışır.
+
+**James:** And my brother Ben and I _____ a lot!
+
+- **argue ✓**
+- bark
+- ping
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 12
+
+Durum: Deniz gürültü yüzünden ikinci kata çıktı. Çok kızgın.
+
+**Amina:** Listen! Deniz is on the second floor. He’s _____!
+
+- hungry
+- cold
+- **angry ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Common Room 2 Sonu
+
+**Mert:** Oh! It’s quiet now.
+
+Kelime desteği: quiet = sessiz / sakin, now = şimdi / artık
+
+**James:** Good! Let’s play cards!
+
+Kelime desteği: play cards = kart oynamak
+
+Common Room 2 tamamlanır. Common Room 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## COMMON ROOM 3 — CARD NIGHT
+
+### Hikâye
+
+Üçü masaya oturur ve kart oynar. Aynı karttan dört tane toplayan kazanacaktır. James’in elinde üç papaz vardır; dördüncüyü arar. Oyundan sonra James misafirlerini uğurlar. Seviye baştan sona ortak alan arka planında geçer; kartlar ekranda gösterilmez, bilgiler Durum metinleriyle verilir.
+
+### Giriş Konuşması
+
+**Mert:** First, some words for the game.
+
+Kelime desteği: game = oyun
+
+### Tur 1 — Kartlar (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| pack | deste |
+| shuffle | (kart) karıştırmak |
+| ace | as |
+| king | papaz (K) |
+| queen | kız (Q) |
+| jack | vale (J) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** I have a pack of cards.
+
+Kelime desteği: cards = (oyun) kartları
+
+- Bende bir papaz var.
+- **Bende bir deste kart var. ✓**
+- Bende bir as var.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Oyun başlamadan önce kartların karıştırılması gerekiyor.
+
+**Mert:** James, can you _____ the cards, please?
+
+- bark
+- cook
+- **shuffle ✓**
+
+**Mekanik:** Boşluk doldurma
+
+**James:** Sure!
+
+**Mert:** You need four aces, four kings, four queens or four jacks.
+
+Kelime desteği: or = veya
+
+### Soru 3
+
+**Amina:** Do you have a queen, James?
+
+- **Sende kız var mı, James? ✓**
+- Sende papaz var mı, James?
+- Sende vale var mı, James?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** No, I don’t.
+
+### Soru 4
+
+Durum: James’in üç papazı var. Bir papaz daha arıyor.
+
+**James:** Mert, do you have a _____?
+
+- jack
+- **king ✓**
+- queen
+
+**Mekanik:** Boşluk doldurma
+
+**Mert:** No, I don’t.
+
+### Soru 5
+
+**Mert:** Do you have an ace, James?
+
+Durum: James’te bir as var.
+
+- No, I don’t.
+- Yes, I have a jack.
+- **Yes, I have an ace. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+James ası Mert’e verir.
+
+### Soru 6
+
+**Amina:** I don’t need this jack!
+
+- **Bu valeye ihtiyacım yok! ✓**
+- Bu kıza ihtiyacım yok!
+- Bu asa ihtiyacım yok!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Kartlar (2)
+
+**Mert:** And some more words!
+
+| İngilizce | Türkçe |
+| --- | --- |
+| hearts | kupa ♥ |
+| diamonds | karo ♦ |
+| clubs | sinek ♣ |
+| spades | maça ♠ |
+| joker | joker |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Amina:** Mert, do you have the queen of hearts?
+
+- Mert, sende karo kızı var mı?
+- **Mert, sende kupa kızı var mı? ✓**
+- Mert, sende kupa valesi var mı?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Mert:** Yes. Here you are.
+
+### Soru 8
+
+Durum: Mert maça asını arıyor.
+
+**Mert:** Now I need the ace of _____.
+
+Kelime desteği: now = şimdi / artık
+
+- **spades ✓**
+- clubs
+- hearts
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+Durum: James’te kupa, karo ve maça papazı var. Eksik olan sinek papazı.
+
+**James:** And I need the king of _____.
+
+- hearts
+- diamonds
+- **clubs ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 10
+
+Amina desteden bir kart çeker.
+
+**Amina:** The queen of diamonds! I have three queens!
+
+- Kupa kızı! Üç kızım var!
+- **Karo kızı! Üç kızım var! ✓**
+- Karo papazı! Üç papazım var!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 11
+
+Durum: Mert desteden kart çekti. Gelen kart, bu oyundaki kötü kart olan joker.
+
+**Mert:** Oh no! It’s the _____!
+
+- ace
+- king
+- **joker ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 12
+
+James desteden bir kart çeker.
+
+**Amina:** What’s your card, James?
+
+Kelime desteği: card = kart
+
+Durum: James sinek papazını çekti.
+
+- It’s the king of spades!
+- **It’s the king of clubs! ✓**
+- It’s the queen of clubs!
+
+**Mekanik:** Diyalog cevabı seçme
+
+**James:** Four kings!
+
+**Mert:** Wow! Great game, James!
+
+Deniz ortak alana gelir.
+
+**Deniz:** Is everything OK? It’s eleven o’clock and you’re very noisy!
+
+**James:** Sorry, Deniz!
+
+### Tur 3 — Vedalaşma
+
+**Mert:** It’s late. I need to go home.
+
+| İngilizce | Türkçe |
+| --- | --- |
+| Thanks for coming. | Geldiğin için teşekkürler. |
+| Thanks for inviting me. | Beni davet ettiğin için teşekkürler. |
+| See you. | Görüşürüz. |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 13
+
+**Mert:** Thanks for inviting me, James.
+
+- Geldiğin için teşekkürler, James.
+- Yardımın için teşekkürler, James.
+- **Beni davet ettiğin için teşekkürler, James. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 14
+
+Durum: James, kart gecesine geldiği için Mert’e teşekkür ediyor.
+
+- **Thanks for coming. ✓**
+- Thanks for inviting me.
+- Is everything OK?
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 15
+
+**Mert:** Bye, James!
+
+Durum: James de Mert’le vedalaşıyor.
+
+- Sit down.
+- I’m thirsty.
+- **See you. ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Bölüm Sonu
+
+**Amina:** I’m not stressed now. Thank you, James!
+
+**James:** You’re welcome!
+
+Ekranda:
+
+**DORM COMMON ROOM COMPLETE**
+
+**Next: Öğrenci Evi**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Öğrenci Evi ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Duygular | happy, sad, angry, bored, tired, worried, hungry, thirsty, stressed, frightened, hot, cold | Common Room 1 |
+| Sosyal ifadeler | Is everything OK?, Can you still come tonight?, See you later. | Common Room 1 |
+| Gürültü ve sesler | loud, noisy, music, parties, ping, argue, bark, cries, make a lot of noise, have the TV on very loud, practise the piano | Common Room 2 |
+| Sosyal ifadeler | these days | Common Room 2 |
+| İskambil kartları | pack, shuffle, ace, king, queen, jack, hearts, diamonds, clubs, spades, joker | Common Room 3 |
+| Sosyal ifadeler | Thanks for coming., Thanks for inviting me., See you. | Common Room 3 |
+
+Listedeki 41 öğenin hepsi eşleştirmede yer alır.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Arka plan ve NPC sprite’ları dışında çizim yoktur; oyun kartları ekranda gösterilmez. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir.
+- **hot** ve **cold** burada kişinin nasıl hissettiğini anlatır (sıcaklamış, üşümüş). Lost Property ve Kanlıca’daki “sıcak / soğuk” anlamından ayrı içerik kimliğiyle tutulur.
+- **king**, **queen**, **jack** ve **hearts** gibi kelimeler burada iskambil anlamıyla öğretilir (papaz, kız, vale, kupa).
+- **hearts**, **diamonds**, **clubs** ve **spades** kartlarındaki ♥ ♦ ♣ ♠ işaretleri yazı karakteridir; ayrı çizim gerekmez. Kullanılan yazı tipi bu işaretleri desteklemezse kaldırılabilir.
+- **cries** listede çekimli hâliyle geçer; tekil özneyle kullanılır (“the baby cries”). **practise the piano** ve **ping** tekil özneyle çekimlenir (practises, pings); içerik kimliği listedeki biçimdir.
+- **See you later.** ve **See you.** anlamca yakındır; aynı soruda birlikte seçenek yapılmaz.
+- Kart bilgileri kendi içinde tutarlıdır: James’te baştan üç papaz (kupa, karo, maça) vardır ve dördüncü papaz (sinek) desteden gelir.
+- Bu ünitede eklenen bilgiler (Mert’in evindeki gürültü, James’in kardeşi Ben’le tartışması) önceki ünitelerdeki bilgilerle çelişmez. Mert’in kız kardeşi ve köpeği Yurt Odası ünitesinden gelir.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (exam, exams, feelings, today, friend, tonight, card night, now, quiet, students, well, night, neighbour, baby, play cards, game, cards, card, or) yalnızca kelime desteğiyle verilir ve hiçbir görevde sorulan kelime değildir.
+
+### Görsel İhtiyaçlar
+
+- Arka plan: Yurdun ortak alanı (kanepe ve koltuklar, ortada boş bir masa, duvarda kapalı televizyon; perdeler kapalı, ışıklar açık). Üç seviyede aynı arka plan kullanılır.
+- Yeni NPC yoktur. Amina, Mert (önlüksüz) ve Deniz kullanılır.
+- Arka plan ve NPC sprite’ları dışında çizim yoktur.
+
+## 13.1.14 Öğrenci Evi
+
+### Bölüm Giriş Ekranı
+
+**Student House**
+
+Mert yeni bir öğrenci evine taşınıyor. James’in evi gezmesine, kutuları taşımasına ve Mert’in kayıp anahtarını bulmasına yardım et.
+
+### Genel Akış
+
+Ünite beş seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| House 1 — Mert’s New House | hall, living room, kitchen, bathroom, bedroom, dining room, study, toilet, stairs, balcony, garden, garage | Evin bölümlerini tanımak |
+| House 2 — Up the Stairs | up, down, into, out of, through, over, from…to | Kutuları doğru yere taşımak |
+| House 3 — The Living Room | sofa, armchair, carpet, lamp, plant, fireplace, mirror, shelf, shelves, wall, floor, ceiling, light, central heating, air conditioning | Oturma odasındaki eşyaları konuşmak |
+| House 4 — In the Kitchen | cooker, oven, hob, fridge, sink, cupboard, washing machine, shower, bath, bed | Birlikte yemek hazırlamak |
+| House 5 — Where’s My Key? | in, on, under, next to, behind, in front of, between, opposite, above, below | Mert’in kayıp anahtarını bulmak |
+
+### Arka Planlar
+
+Her seviye baştan sona tek bir arka plan kullanır.
+
+- **House 1 ve 2:** Evin giriş holü. Solda ve sağda oda kapıları, yukarı çıkan ve aşağı inen merdiven.
+- **House 3 ve 5:** Oturma odası. Yan yana duran kanepe ve koltuk, halı, lamba, bitki, şömine, duvarda ayna, boş kitap rafları, tavanda ışık.
+- **House 4:** Mutfak. Ocaklı fırın, buzdolabı, evye, dolaplar.
+
+Üç arka planda da perdeler kapalı, ışıklar açıktır; bu yüzden günün saati arka plandan anlaşılmaz. Bu ünitede tıklanacak nesne yoktur; sahnedeki her şey dekordur.
+
+### NPC’ler
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter (önlüksüz, günlük kıyafetiyle). Ailesinin evindeki gürültü yüzünden iyi uyuyamadığı için üniversiteye yakın bir öğrenci evine taşınır.
+
+**Kullanıldığı seviyeler:** House 1, 2, 3, 4, 5
+
+#### Amina El-Sayed
+
+- Önceki ünitelerde kullanılan karakter. James’le birlikte Mert’e yardıma gelir.
+
+**Kullanıldığı seviyeler:** House 1, 2, 3, 4, 5
+
+Bu ünitede yeni NPC yoktur. Mert’in iki ev arkadaşı bir hafta sonra taşınacağı için ekrana gelmez.
+
+### Evin Planı
+
+Bu bilgi yazım için referanstır; oyunda gösterilmez.
+
+- Garaj evin altındadır; holden aşağı inen merdivenle gidilir.
+- Oturma odası holün solunda, banyo ve mutfak sağındadır. Mutfak, oturma odasının tam karşısındadır.
+- Balkona oturma odasından çıkılır.
+- Üç yatak odası ve çalışma odası üst kattadır. Mert’in yatak odası oturma odasının üstündedir.
+
+## HOUSE 1 — MERT’S NEW HOUSE
+
+### Hikâye
+
+Ocak ayının sonudur; sınavlar bitmiştir. Mert, iki arkadaşıyla üniversiteye yakın, eşyalı ve eski bir ev kiralar. Arkadaşları bir hafta sonra gelecektir. James ve Amina taşınmaya yardım etmek için eve gelir; Mert önce onlara evi anlatır. Seviye baştan sona giriş holü arka planında geçer.
+
+### Giriş Konuşması
+
+**Mert:** Hi, James! Hi, Amina! This is my new house!
+
+Kelime desteği: house = ev
+
+**James:** Wow! It’s big!
+
+**Mert:** First, the rooms!
+
+Kelime desteği: rooms = odalar
+
+### Tur 1 — Odalar (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| hall | giriş holü |
+| living room | oturma odası |
+| kitchen | mutfak |
+| bathroom | banyo |
+| bedroom | yatak odası |
+| dining room | yemek odası |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** This is the hall.
+
+- Burası mutfak.
+- **Burası giriş holü. ✓**
+- Burası oturma odası.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Oturma odası sol tarafta.
+
+**Mert:** The _____ is on the left.
+
+- **living room ✓**
+- kitchen
+- dining room
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+Durum: James ellerini yıkamak istiyor. Banyonun yerini soruyor.
+
+- Where’s the bedroom, please?
+- Where’s the dining room, please?
+- **Where’s the bathroom, please? ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** It’s on the right.
+
+### Soru 4
+
+**Mert:** There are three bedrooms and a dining room.
+
+Kelime desteği: there are = var
+
+- **Üç yatak odası ve bir yemek odası var. ✓**
+- İki yatak odası ve bir yemek odası var.
+- Üç yatak odası ve bir mutfak var.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Odalar (2)
+
+**Amina:** And the other rooms?
+
+Kelime desteği: other = diğer
+
+| İngilizce | Türkçe |
+| --- | --- |
+| study | çalışma odası |
+| toilet | tuvalet |
+| stairs | merdiven |
+| balcony | balkon |
+| garden | bahçe |
+| garage | garaj |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+Durum: Evde bir çalışma odası var. Mert ödevlerini orada yapabilecek.
+
+**Mert:** I can do my homework in the _____.
+
+- garage
+- **study ✓**
+- toilet
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Mert:** There’s a balcony and a garden too.
+
+Kelime desteği: there’s = var
+
+- Bir balkon ve bir garaj da var.
+- Bir garaj ve bir bahçe de var.
+- **Bir balkon ve bir bahçe de var. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+**Mert:** Do you like my house, James?
+
+Durum: James eve girerken gördüğü bahçeyi çok beğendi.
+
+- **Yes! The garden is really nice! ✓**
+- Yes! The garage is really nice!
+- No! The garden is terrible!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 8
+
+**Mert:** Thanks! The car is in the garage.
+
+Kelime desteği: car = araba
+
+- Teşekkürler! Araba bahçede.
+- **Teşekkürler! Araba garajda. ✓**
+- Teşekkürler! Araba üniversitede.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### House 1 Sonu
+
+**Mert:** Can you help me with the boxes?
+
+Kelime desteği: boxes = kutular
+
+**James:** Sure!
+
+House 1 tamamlanır. House 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## HOUSE 2 — UP THE STAIRS
+
+### Hikâye
+
+Mert kutuları ailesinin arabasıyla getirmiştir; kutular garajdaki arabadadır. James ve Amina kutuları evin içine taşır; Mert onlara nereye gideceklerini söyler. Seviye baştan sona House 1 ile aynı giriş holü arka planında geçer. Kutular ekranda gösterilmez; yalnızca konuşmada geçer.
+
+### Giriş Konuşması
+
+**Mert:** The boxes are in the car.
+
+Kelime desteği: boxes = kutular, car = araba
+
+**Amina:** OK! First, some words.
+
+### Tur 1 — Nereye? (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| up | yukarı |
+| down | aşağı |
+| into | içine |
+| out of | içinden dışarı |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** Go down the stairs. The garage is on the left.
+
+- Merdivenden yukarı çık. Garaj solda.
+- **Merdivenden aşağı in. Garaj solda. ✓**
+- Merdivenden aşağı in. Garaj sağda.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Kutuların arabadan çıkarılması gerekiyor.
+
+**Mert:** Take the boxes _____ the car, please.
+
+Kelime desteği: Take = al / götür
+
+- up
+- down
+- **out of ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+Durum: Bir kutunun mutfağın içine götürülmesi gerekiyor.
+
+**Mert:** Take this box _____ the kitchen.
+
+Kelime desteği: box = kutu
+
+- **into ✓**
+- up
+- down
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**Mert:** And take this box up the stairs.
+
+- Ve bu kutuyu merdivenden aşağı götür.
+- Ve bu kutuyu garaja götür.
+- **Ve bu kutuyu merdivenden yukarı götür. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Nereye? (2)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| through | içinden (geçerek) |
+| over | üzerinden (geçerek) |
+| from…to | -den … -e |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+**Mert:** Amina, go through the living room to the balcony.
+
+- Amina, mutfağın içinden geçip balkona git.
+- **Amina, oturma odasının içinden geçip balkona git. ✓**
+- Amina, oturma odasının içinden geçip mutfağa git.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+**Mert:** Now take this table from the garage to the study.
+
+Kelime desteği: Now = şimdi
+
+- **Şimdi bu masayı garajdan çalışma odasına götür. ✓**
+- Şimdi bu masayı çalışma odasından garaja götür.
+- Şimdi bu masayı garajdan mutfağa götür.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+**Amina:** Are you OK, James?
+
+Durum: James merdivenden defalarca inip çıktı ve çok yoruldu.
+
+- No! I’m bored!
+- **No! Up the stairs, down the stairs… I’m tired! ✓**
+- Yes! I’m happy!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### House 2 Sonu
+
+**Mert:** Thank you! Let’s sit in the living room.
+
+House 2 tamamlanır. House 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## HOUSE 3 — THE LIVING ROOM
+
+### Hikâye
+
+Üçü oturma odasında dinlenir ve odadaki eşyaları konuşur. Seviye baştan sona oturma odası arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** This room is beautiful!
+
+**Mert:** Yes, but it’s very old.
+
+### Tur 1 — Oturma odası (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| sofa | kanepe |
+| armchair | koltuk |
+| carpet | halı |
+| lamp | lamba |
+| plant | bitki |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** This sofa is very comfortable.
+
+- Bu koltuk çok rahat.
+- Bu kanepe çok küçük.
+- **Bu kanepe çok rahat. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Mert yoruldu ve koltuğa oturmak istiyor.
+
+**Mert:** And this _____ is for me!
+
+- carpet
+- **armchair ✓**
+- plant
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Amina:** I love this old carpet.
+
+- **Bu eski halıyı çok seviyorum. ✓**
+- Bu eski lambayı çok seviyorum.
+- Bu yeni halıyı çok seviyorum.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Oturma odası (2)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| fireplace | şömine |
+| mirror | ayna |
+| shelf | raf |
+| shelves | raflar |
+| wall | duvar |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+**Mert:** What do you think of this room, James?
+
+Durum: James en çok şömineyi beğendi.
+
+- I love the mirror!
+- I hate the fireplace!
+- **I love the fireplace! ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 5
+
+**Amina:** There’s a big mirror on the wall.
+
+Kelime desteği: there’s = var
+
+- Duvarda büyük bir raf var.
+- **Duvarda büyük bir ayna var. ✓**
+- Duvarda küçük bir ayna var.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 6
+
+Durum: Mert’in çok kitabı var. James kitapları raflara koymayı öneriyor.
+
+**James:** Mert, your books can go on the _____.
+
+Kelime desteği: books = kitaplar
+
+- **shelves ✓**
+- fireplace
+- mirror
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 3 — Evin yapısı
+
+| İngilizce | Türkçe |
+| --- | --- |
+| floor | yer / zemin |
+| ceiling | tavan |
+| light | ışık |
+| central heating | merkezi ısıtma |
+| air conditioning | klima |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+Durum: Eski evin tavanı çok yüksek.
+
+**Amina:** The _____ is very high!
+
+- floor
+- light
+- **ceiling ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+**Amina:** I’m cold. Is there central heating?
+
+Kelime desteği: is there…? = var mı?
+
+- Üşüyorum. Klima var mı?
+- **Üşüyorum. Merkezi ısıtma var mı? ✓**
+- Üşüyorum. Şömine var mı?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Mert:** Yes, but it’s slow!
+
+### Soru 9
+
+Durum: James yazın evin sıcak olacağını düşünüyor. Klima olup olmadığını soruyor.
+
+- **Is there air conditioning? ✓**
+- Is there a carpet?
+- Is there a lamp?
+
+**Mekanik:** Diyalog cevabı seçme
+
+**Mert:** No, but there’s a balcony!
+
+### House 3 Sonu
+
+**Amina:** I’m hungry!
+
+**Mert:** Let’s go into the kitchen!
+
+House 3 tamamlanır. House 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## HOUSE 4 — IN THE KITCHEN
+
+### Hikâye
+
+Üçü mutfağa geçer ve birlikte yemek hazırlar. James makarna pişirir; fırında da pizza vardır. Yemekten sonra Mert evin geri kalanını anlatır. Seviye baştan sona mutfak arka planında geçer. Yiyecekler ekranda gösterilmez; yalnızca konuşmada geçer.
+
+### Giriş Konuşması
+
+**Mert:** This is my kitchen. First, some words!
+
+### Tur 1 — Mutfak
+
+| İngilizce | Türkçe |
+| --- | --- |
+| cooker | ocaklı fırın |
+| oven | fırın |
+| hob | ocak |
+| fridge | buzdolabı |
+| sink | evye / lavabo |
+| cupboard | dolap |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** What can you cook, James?
+
+Durum: James yalnızca makarna yapabiliyor.
+
+- I can cook pizza.
+- **I can cook pasta. ✓**
+- I can drink coffee.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 2
+
+**Mert:** Great! The pasta is in the cupboard.
+
+- Harika! Makarna buzdolabında.
+- Harika! Salata dolapta.
+- **Harika! Makarna dolapta. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+Durum: James makarnayı ocakta pişirecek.
+
+**Mert:** You can cook it on the _____.
+
+- **hob ✓**
+- fridge
+- sink
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+Durum: Salata buzdolabında.
+
+**Mert:** Amina, the salad is in the _____.
+
+- sink
+- oven
+- **fridge ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 5
+
+**Mert:** And there’s a pizza in the oven. Be careful, it’s hot!
+
+Kelime desteği: there’s = var
+
+- Ve buzdolabında bir pizza var. Dikkat et, sıcak!
+- **Ve fırında bir pizza var. Dikkat et, sıcak! ✓**
+- Ve dolapta bir pizza var. Dikkat et, sıcak!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+Yemekten sonra üçü mutfakta konuşur.
+
+### Tur 2 — Evin geri kalanı
+
+**James:** And the bathroom and your bedroom, Mert?
+
+| İngilizce | Türkçe |
+| --- | --- |
+| washing machine | çamaşır makinesi |
+| shower | duş |
+| bath | küvet |
+| bed | yatak |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Mert:** The shower is good, but the bath is very small.
+
+- Duş kötü ama küvet çok büyük.
+- Duş iyi ama yatak çok küçük.
+- **Duş iyi ama küvet çok küçük. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+Durum: Mert’in kot pantolonu kirli. Pantolonu yıkaması gerekiyor.
+
+**Mert:** My jeans are dirty. I need the _____.
+
+- fridge
+- **washing machine ✓**
+- bed
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 8
+
+**Mert:** And my new bed is very comfortable!
+
+- **Ve yeni yatağım çok rahat! ✓**
+- Ve yeni koltuğum çok rahat!
+- Ve yeni yatağım çok pahalı!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### House 4 Sonu
+
+**Amina:** Good! You can sleep well here.
+
+Kelime desteği: well = iyi
+
+House 4 tamamlanır. House 5 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## HOUSE 5 — WHERE’S MY KEY?
+
+### Hikâye
+
+Üçü yeniden oturma odasındadır. James ve Amina yurda dönecektir ama Mert evin anahtarını bulamaz. Birlikte ararlar ve James anahtarı kanepeyle koltuğun arasında bulur. Seviye baştan sona House 3 ile aynı oturma odası arka planında geçer. Anahtar ekranda gösterilmez; aranan yerler konuşmalar ve Durum metinleriyle verilir.
+
+### Giriş Konuşması
+
+**Mert:** Oh no! Where’s my key?
+
+**Amina:** Don’t worry. We can help you!
+
+### Tur 1 — Nerede? (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| in | içinde |
+| on | üstünde |
+| under | altında |
+| next to | yanında |
+| behind | arkasında |
+| in front of | önünde |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** Is it under the sofa?
+
+- Kanepenin arkasında mı?
+- **Kanepenin altında mı? ✓**
+- Kanepenin üstünde mi?
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Mert:** No, it isn’t.
+
+### Soru 2
+
+Durum: James anahtarın rafın üstünde olup olmadığını soruyor.
+
+**James:** Is it _____ the shelf?
+
+- **on ✓**
+- behind
+- under
+
+**Mekanik:** Boşluk doldurma
+
+**Mert:** No…
+
+### Soru 3
+
+Durum: Amina anahtarın Mert’in çantasının içinde olup olmadığını soruyor.
+
+**Amina:** Is it _____ your bag?
+
+- under
+- next to
+- **in ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**Mert:** No. And it isn’t behind the plant.
+
+- **Hayır. Bitkinin arkasında da değil. ✓**
+- Hayır. Bitkinin önünde de değil.
+- Hayır. Lambanın arkasında da değil.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Durum: Amina lambanın yanına bakıyor. Anahtar orada da değil.
+
+**Amina:** It isn’t _____ the lamp.
+
+- in
+- **next to ✓**
+- under
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Mert:** And it isn’t in front of the fireplace.
+
+- Şöminenin yanında da değil.
+- Aynanın önünde de değil.
+- **Şöminenin önünde de değil. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 2 — Nerede? (2)
+
+**Amina:** Let’s think about the other rooms.
+
+Kelime desteği: other = diğer, rooms = odalar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| between | arasında |
+| opposite | karşısında |
+| above | yukarısında |
+| below | aşağısında |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Mert:** My bedroom is above the living room.
+
+- Yatak odam oturma odasının aşağısında.
+- **Yatak odam oturma odasının yukarısında. ✓**
+- Yatak odam oturma odasının karşısında.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+Durum: Garaj evin aşağısında.
+
+**Mert:** The garage is _____ the house.
+
+Kelime desteği: house = ev
+
+- above
+- between
+- **below ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 9
+
+**Mert:** And the kitchen is opposite the living room.
+
+- **Ve mutfak oturma odasının karşısında. ✓**
+- Ve mutfak oturma odasının yanında.
+- Ve banyo oturma odasının karşısında.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 10
+
+**Amina:** James, can you see the key?
+
+Durum: James anahtarı kanepeyle koltuğun arasında görüyor.
+
+- Yes! It’s behind the sofa!
+- **Yes! It’s between the sofa and the armchair! ✓**
+- Yes! It’s in front of the armchair!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Bölüm Sonu
+
+**Mert:** Thank you, James! And thanks for coming!
+
+**James:** You’re welcome! See you!
+
+Ekranda:
+
+**STUDENT HOUSE COMPLETE**
+
+**Next: Paşabahçe Semt Pazarı**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Paşabahçe Semt Pazarı ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Ev bölümleri | hall, living room, kitchen, bathroom, bedroom, dining room, study, toilet, stairs, balcony, garden, garage | House 1 |
+| Konum edatları (hareket) | up, down, into, out of, through, over, from…to | House 2 |
+| Ev eşyaları | sofa, armchair, carpet, lamp, plant, fireplace, mirror, shelf, shelves, wall, floor, ceiling, light, central heating, air conditioning | House 3 |
+| Ev eşyaları | cooker, oven, hob, fridge, sink, cupboard, washing machine, shower, bath, bed | House 4 |
+| Konum edatları (yer) | in, on, under, next to, behind, in front of, between, opposite, above, below | House 5 |
+
+Listedeki 54 öğenin hepsi eşleştirmede yer alır.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Arka plan ve NPC sprite’ları dışında çizim yoktur; kutular, yiyecekler ve anahtar ekranda gösterilmez. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir; hiçbir soru arka plana bakmayı gerektirmez.
+- **cooker**, **oven** ve **hob** İngiliz İngilizcesindeki anlamlarıyla verilir: cooker fırın ve ocağın birlikte olduğu cihazdır, oven yalnızca fırın, hob yalnızca ocak kısmıdır. Üçü aynı soruda birbirine çeldirici yapılmaz.
+- **study** burada isimdir (çalışma odası). Kampüs Kafe’deki fiilden (ders çalışmak) ayrı içerik kimliğiyle tutulur.
+- **light** burada isimdir (ışık). Lost Property’deki sıfattan ayrı içerik kimliğiyle tutulur.
+- **floor** burada “yer / zemin” anlamındadır. Yurt Resepsiyonu’ndaki “kat” anlamından ayrı içerik kimliğiyle tutulur.
+- **bath** ve **shower** burada eşyadır (küvet, duş). Yurt Odası’ndaki have a bath ve have a shower ifadelerinden ayrı içerik kimliğiyle tutulur.
+- **in** ve **on** burada yer bildirir. Yurt Odası’ndaki zaman kullanımından ayrı içerik kimliğiyle tutulur.
+- **wall** Sınıf ünitesinde, **into** ve **through** Beykoz Mecidiye Kasrı’nda öğretilmiştir; aynı içerik kimliğiyle tekrar edilir.
+- Türkçede yakın karşılıkları olan **on / above / over** ve **under / below** aynı soruda birlikte seçenek yapılmaz.
+- **take** burada “al / götür” anlamında kullanılır; Kafe’de öğretildiği hâlde anlamı farklı olduğu için House 2’de kelime desteğiyle verilir.
+- Bu ünitede eklenen bilgi (Mert’in ailesinin evinden öğrenci evine taşınması) Yurt Ortak Alanı’nda anlattığı gürültüye bağlanır ve önceki ünitelerle çelişmez. Sonraki ünitelerde Mert’in bu evde yaşadığı dikkate alınmalıdır.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (house, rooms, there are, there’s, is there…?, other, car, box, boxes, now, books, well) yalnızca kelime desteğiyle verilir ve hiçbir görevde sorulan kelime değildir.
+
+### Görsel İhtiyaçlar
+
+- Arka plan 1 (House 1 ve 2): Evin giriş holü (solda ve sağda oda kapıları, yukarı çıkan ve aşağı inen merdiven).
+- Arka plan 2 (House 3 ve 5): Oturma odası (yan yana kanepe ve koltuk, halı, lamba, bitki, şömine, duvarda ayna, boş kitap rafları, tavanda ışık).
+- Arka plan 3 (House 4): Mutfak (ocaklı fırın, buzdolabı, evye, dolaplar).
+- Üçünde de perdeler kapalı, ışıklar açıktır.
+- Yeni NPC yoktur. Mert (önlüksüz) ve Amina kullanılır.
+- Arka plan ve NPC sprite’ları dışında çizim yoktur.
+
+
+## 13.1.15 Paşabahçe Semt Pazarı
+
+### Bölüm Giriş Ekranı
+
+**Paşabahçe Market**
+
+Mert yeni evinde arkadaşlarına akşam yemeği hazırlayacak. James’in pazardan doğru yiyecekleri seçmesine ve fiyatları anlamasına yardım et.
+
+### Genel Akış
+
+Ünite beş seviyeden oluşur.
+
+| Seviye | Öğrenme odağı | James’in amacı |
+| --- | --- | --- |
+| Market 1 — Fruit and Vegetables | 18 kelime: meyveler, sebzeler, otlar, baharatlar, kuruyemiş, portakal suyu | Meyve ve sebze seçmek |
+| Market 2 — Chicken or Fish? | 18 kelime: et, balık, süt ürünleri, temel gıdalar | Akşam yemeğine karar vermek |
+| Market 3 — From Breakfast to Dessert | 18 kelime: öğünler, atıştırmalıklar, tatlılar, içecekler | Ne yemeyi sevdiklerini konuşmak |
+| Market 4 — Big Numbers | 12 büyük sayı | Fiyatları anlamak ve hesabı ödemek |
+| Market 5 — Dinner at Mert’s House | bottle, jar, packet, box, can, carton, tin | Alınanları mutfakta yerleştirmek |
+
+### Arka Planlar
+
+Her seviye baştan sona tek bir arka plan kullanır.
+
+- **Market 1, 2, 3 ve 4:** Paşabahçe Semt Pazarı. İki yanda renkli tentelerin altında tezgâhlar: meyve ve sebze, balık, peynir ve zeytinyağı, kuru gıda. Kış günü, gündüz. Fiyat etiketlerinde yazı veya rakam yoktur.
+- **Market 5:** Mert’in mutfağı. Öğrenci Evi ünitesindeki mutfak arka planı aynen kullanılır; yeni çizim gerekmez.
+
+Bu ünitede tıklanacak nesne yoktur; sahnedeki her şey dekordur.
+
+### NPC’ler
+
+#### Mert Kaya
+
+- Önceki ünitelerde kullanılan karakter (önlüksüz, günlük kıyafetiyle). Yeni evinde ilk akşam yemeğini hazırlar.
+
+**Kullanıldığı seviyeler:** Market 1, 2, 3, 4, 5
+
+#### Amina El-Sayed
+
+- Önceki ünitelerde kullanılan karakter.
+
+**Kullanıldığı seviyeler:** Market 1, 2, 3, 4, 5
+
+Bu ünitede yeni NPC yoktur. Pazarcılar ekrana gelmez ve konuşmaz. Mert’in iki ev arkadaşı akşam yemeğine gelecektir ama ekrana gelmez; yalnızca konuşmada geçer.
+
+### Alışveriş ve Fiyatlar
+
+Bu bilgi yazım için referanstır; oyunda gösterilmez.
+
+- Yemek beş kişiliktir: Mert, James, Amina ve Mert’in iki ev arkadaşı.
+- Menü: pilavlı tavuk, domatesli ve peynirli makarna, ton balıklı salata, meyve salatası.
+- Çilek 105 lira, peynir 200 lira, zeytinyağı 350 lira. Somon 875 liradır ve alınmaz. Alışverişin toplamı 1.500 liradır.
+- Mert’in 1.000 lirası vardır; kalan 500 lirayı James verir.
+
+## MARKET 1 — FRUIT AND VEGETABLES
+
+### Hikâye
+
+Şubat ayının başıdır. Mert’in iki ev arkadaşı yeni eve taşınmıştır ve Mert bu akşam beş kişilik bir yemek yapmak ister. James ve Amina’yla Paşabahçe Semt Pazarı’na gelir. Önce meyve ve sebzelere bakarlar. Seviye baştan sona pazar arka planında geçer.
+
+### Giriş Konuşması
+
+**James:** Wow! This market is really big!
+
+Kelime desteği: market = pazar
+
+**Mert:** Yes! I want to cook for five people tonight.
+
+Kelime desteği: people = kişi / insanlar, tonight = bu akşam
+
+**Amina:** Great! First, some words.
+
+### Tur 1 — Meyveler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| fruit | meyve |
+| apples | elmalar |
+| bananas | muzlar |
+| oranges | portakallar |
+| strawberries | çilekler |
+| pineapple | ananas |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** These apples are very cheap.
+
+- Bu muzlar çok ucuz.
+- **Bu elmalar çok ucuz. ✓**
+- Bu elmalar çok pahalı.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Mert büyük bir ananas buldu.
+
+**Mert:** Look at this _____! It’s very big!
+
+- apples
+- oranges
+- **pineapple ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Amina:** What’s your favourite fruit, James?
+
+Durum: James en çok çileği seviyor.
+
+- **I love strawberries! ✓**
+- I love bananas!
+- I love oranges!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 2 — Sebzeler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| tomatoes | domatesler |
+| potatoes | patatesler |
+| onions | soğanlar |
+| carrots | havuçlar |
+| peppers | biberler |
+| lettuce | marul |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+**Mert:** We need tomatoes and onions for the pasta.
+
+- Makarna için domates ve biber lazım.
+- Makarna için patates ve soğan lazım.
+- **Makarna için domates ve soğan lazım. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Durum: Salata için marul gerekiyor.
+
+**Amina:** And we need a _____ for the salad.
+
+- potatoes
+- **lettuce ✓**
+- onions
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Mert:** Do you like carrots, James?
+
+Durum: James havuç sevmiyor ama biberi çok seviyor.
+
+- Yes, I love carrots!
+- No, but I love potatoes!
+- **No, but I love peppers! ✓**
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 3 — Diğerleri
+
+| İngilizce | Türkçe |
+| --- | --- |
+| mushrooms | mantarlar |
+| peas | bezelye |
+| nuts | kuruyemiş |
+| herbs | aromatik otlar |
+| spices | baharatlar |
+| orange juice | portakal suyu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Amina:** In Egypt we use a lot of spices.
+
+- **Mısır’da çok baharat kullanırız. ✓**
+- Mısır’da çok kuruyemiş kullanırız.
+- Mısır’da çok mantar kullanırız.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+**Mert:** I love mushrooms, but I hate peas!
+
+- Bezelyeyi çok severim ama mantardan nefret ederim!
+- **Mantarı çok severim ama bezelyeden nefret ederim! ✓**
+- Mantarı çok severim ama soğandan nefret ederim!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 9
+
+Durum: James çok susadı. Portakal suyu içmek istiyor.
+
+**James:** I’m thirsty! I want _____.
+
+- nuts
+- herbs
+- **orange juice ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Market 1 Sonu
+
+**Mert:** Good idea! Let’s buy it!
+
+Kelime desteği: Good idea! = İyi fikir!
+
+Market 1 tamamlanır. Market 2 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## MARKET 2 — CHICKEN OR FISH?
+
+### Hikâye
+
+Üçü et, balık ve süt ürünlerine bakar ve akşam ne pişireceklerine karar verir. Seviye baştan sona Market 1 ile aynı pazar arka planında geçer.
+
+### Giriş Konuşması
+
+**Amina:** What can we cook with the pasta?
+
+**Mert:** I don’t know. Let’s look!
+
+### Tur 1 — Et ve balık
+
+| İngilizce | Türkçe |
+| --- | --- |
+| meat | et |
+| steak | biftek |
+| chicken | tavuk |
+| sausages | sosisler |
+| ham | jambon |
+| fish | balık |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** The steak is very expensive!
+
+- **Biftek çok pahalı! ✓**
+- Tavuk çok pahalı!
+- Biftek çok ucuz!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+**Mert:** Do you want fish, James?
+
+Durum: James balık değil, tavuk istiyor.
+
+- Yes, please. I love fish.
+- **No, thanks. I want chicken. ✓**
+- No, thanks. I want sausages.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 3
+
+Durum: Mert de tavuğa karar veriyor.
+
+**Mert:** OK! Let’s cook _____!
+
+- fish
+- steak
+- **chicken ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 2 — Deniz ve süt ürünleri
+
+| İngilizce | Türkçe |
+| --- | --- |
+| seafood | deniz ürünleri |
+| salmon | somon |
+| tuna | ton balığı |
+| milk | süt |
+| cheese | peynir |
+| butter | tereyağı |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+**Mert:** My father loves seafood.
+
+- Babam somonu çok sever.
+- **Babam deniz ürünlerini çok sever. ✓**
+- Babam peyniri çok sever.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Durum: Makarnanın üzerine peynir gerekiyor.
+
+**Amina:** We need _____ for the pasta.
+
+- **cheese ✓**
+- milk
+- tuna
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Mert:** I have butter at home, but I need milk.
+
+- Evde süt var ama tereyağına ihtiyacım var.
+- Evde peynir var ama süte ihtiyacım var.
+- **Evde tereyağı var ama süte ihtiyacım var. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Tur 3 — Temel gıdalar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| bread | ekmek |
+| rice | pirinç / pilav |
+| pasta | makarna |
+| olive oil | zeytinyağı |
+| sugar | toz şeker |
+| cereal | kahvaltılık gevrek |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Amina:** This olive oil is really good.
+
+- Bu ekmek gerçekten iyi.
+- **Bu zeytinyağı gerçekten iyi. ✓**
+- Bu tereyağı gerçekten iyi.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+Durum: Mert tavuğun yanına pilav yapacak.
+
+**Mert:** And I can cook _____ with the chicken.
+
+- sugar
+- cereal
+- **rice ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Market 2 Sonu
+
+**Mert:** Let’s buy bread too!
+
+Market 2 tamamlanır. Market 3 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## MARKET 3 — FROM BREAKFAST TO DESSERT
+
+### Hikâye
+
+Alışveriş sürerken üçü hangi öğünde ne yediklerini ve en sevdikleri atıştırmalıkları konuşur. Sonra akşamın tatlısına karar verirler. Seviye baştan sona aynı pazar arka planında geçer.
+
+### Giriş Konuşması
+
+**Mert:** I need food for the morning too.
+
+Kelime desteği: food = yiyecek
+
+### Tur 1 — Öğünler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| breakfast | kahvaltı |
+| lunch | öğle yemeği |
+| dinner | akşam yemeği |
+| toast | kızarmış ekmek |
+| jam | reçel |
+| tea | çay |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Mert:** I have toast and jam for breakfast.
+
+- Kahvaltıda kızarmış ekmek ve peynir yerim.
+- Öğle yemeğinde kızarmış ekmek ve reçel yerim.
+- **Kahvaltıda kızarmış ekmek ve reçel yerim. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+Durum: Amina her sabah çay içer.
+
+**Amina:** And I drink _____ every morning.
+
+- **tea ✓**
+- jam
+- toast
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 3
+
+**Amina:** And you, James? What do you eat?
+
+Durum: James kahvaltı yapmaz. Öğle yemeğinde sandviç yer.
+
+- I have a sandwich for breakfast.
+- **I have a sandwich for lunch. ✓**
+- I have a sandwich for dinner.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Tur 2 — Atıştırmalıklar ve içecekler
+
+| İngilizce | Türkçe |
+| --- | --- |
+| snacks | atıştırmalıklar |
+| sandwich | sandviç |
+| salad | salata |
+| coffee | kahve |
+| crisps | cips |
+| chips | patates kızartması |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 4
+
+**Mert:** I love chips with my sandwich.
+
+- **Sandviçimin yanında patates kızartmasını çok severim. ✓**
+- Sandviçimin yanında salatayı çok severim.
+- Sandviçimin yanında kahveyi çok severim.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 5
+
+Durum: Amina’nın en sevdiği atıştırmalık cips.
+
+**Amina:** My favourite snacks are _____!
+
+- coffee
+- tea
+- **crisps ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 3 — Tatlılar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| desserts | tatlılar |
+| ice cream | dondurma |
+| fruit salad | meyve salatası |
+| chocolate | çikolata |
+| biscuits | bisküviler |
+| sweets | şekerlemeler |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 6
+
+**Amina:** I love chocolate, but I don’t like sweets.
+
+- Çikolatayı çok severim ama bisküvi sevmem.
+- **Çikolatayı çok severim ama şekerleme sevmem. ✓**
+- Dondurmayı çok severim ama şekerleme sevmem.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**Amina:** Let’s buy ice cream!
+
+### Soru 7
+
+**Mert:** Ice cream in winter? No! It’s very cold!
+
+- Kışın çikolata mı? Hayır! Hava çok soğuk!
+- Yazın dondurma mı? Hayır! Hava çok soğuk!
+- **Kışın dondurma mı? Hayır! Hava çok soğuk! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+**Mert:** What do you want after dinner, James?
+
+Kelime desteği: after = -den sonra
+
+Durum: James’in aklına aldıkları meyveler geliyor. Meyve salatası istiyor.
+
+- I want ice cream!
+- **I want fruit salad! ✓**
+- I want biscuits!
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Market 3 Sonu
+
+**Amina:** Me too! We have a lot of fruit.
+
+Market 3 tamamlanır. Market 4 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## MARKET 4 — BIG NUMBERS
+
+### Hikâye
+
+Alışveriş bitmek üzeredir. Üçü fiyatlara bakar ve hesabı yapar. Toplam 1.500 lira tutar ama Mert’in yalnızca 1.000 lirası vardır; James ona yardım eder. Sonra büyük sayıları İngilizce söyleyerek eğlenirler. Seviye baştan sona aynı pazar arka planında geçer; fiyatlar ekranda görünmez, konuşmalar ve Durum metinleriyle verilir.
+
+### Giriş Konuşması
+
+**Mert:** Now, the prices! Numbers are difficult in English.
+
+Kelime desteği: now = şimdi, prices = fiyatlar, numbers = sayılar
+
+### Tur 1 — Fiyatlar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| one hundred and five | yüz beş (105) |
+| two hundred | iki yüz (200) |
+| three hundred and fifty | üç yüz elli (350) |
+| eight hundred and seventy-five | sekiz yüz yetmiş beş (875) |
+| one thousand | bin (1.000) |
+| one thousand five hundred | bin beş yüz (1.500) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+**Amina:** The strawberries are one hundred and five lira.
+
+- Çilekler 150 lira.
+- **Çilekler 105 lira. ✓**
+- Çilekler 115 lira.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 2
+
+**Mert:** How much is the cheese, James?
+
+Durum: Peynir 200 lira.
+
+- **It’s two hundred lira. ✓**
+- It’s three hundred and fifty lira.
+- It’s one hundred and five lira.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 3
+
+Durum: Zeytinyağı 350 lira.
+
+**Amina:** The olive oil is three hundred and _____ lira.
+
+- five
+- fifteen
+- **fifty ✓**
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 4
+
+**Mert:** The salmon is eight hundred and seventy-five lira! It’s very expensive!
+
+- **Somon 875 lira! Çok pahalı! ✓**
+- Somon 857 lira! Çok pahalı!
+- Somon 785 lira! Çok pahalı!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+Mert somonu almaz.
+
+### Soru 5
+
+**Mert:** How much is everything, James?
+
+Kelime desteği: everything = her şey
+
+Durum: Alışverişin toplamı 1.500 lira.
+
+- It’s one thousand lira.
+- **It’s one thousand five hundred lira. ✓**
+- It’s eight hundred and seventy-five lira.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Soru 6
+
+**Mert:** Oh no! I only have one thousand lira!
+
+- Olamaz! Sadece 100 liram var!
+- Olamaz! Sadece 1.500 liram var!
+- **Olamaz! Sadece 1.000 liram var! ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+**James:** Don’t worry! I can help you.
+
+### Tur 2 — Daha büyük sayılar
+
+**Mert:** Thank you, James! Now, some very big numbers!
+
+Kelime desteği: now = şimdi, numbers = sayılar
+
+| İngilizce | Türkçe |
+| --- | --- |
+| two thousand and twelve | iki bin on iki (2.012) |
+| five thousand four hundred and twenty | beş bin dört yüz yirmi (5.420) |
+| twenty-five thousand | yirmi beş bin (25.000) |
+| one hundred thousand | yüz bin (100.000) |
+| one million | bir milyon (1.000.000) |
+| two million three hundred thousand | iki milyon üç yüz bin (2.300.000) |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 7
+
+**Mert:** My sister’s school has two thousand and twelve students.
+
+Kelime desteği: school = okul, students = öğrenciler
+
+- Kız kardeşimin okulunda 2.120 öğrenci var.
+- Kız kardeşimin okulunda 2.200 öğrenci var.
+- **Kız kardeşimin okulunda 2.012 öğrenci var. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 8
+
+**Mert:** Five thousand four hundred and twenty people live in my uncle’s village.
+
+Kelime desteği: people = kişi / insanlar
+
+- **Dayımın köyünde 5.420 kişi yaşıyor. ✓**
+- Dayımın köyünde 5.240 kişi yaşıyor.
+- Dayımın köyünde 4.520 kişi yaşıyor.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 9
+
+Durum: Amina yeni bir dizüstü bilgisayar istiyor. Fiyatı 25.000 lira.
+
+**Amina:** I want a new laptop, but it’s _____ lira!
+
+- two thousand and twelve
+- **twenty-five thousand ✓**
+- one million
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 10
+
+**Mert:** And my favourite car is two million three hundred thousand lira!
+
+Kelime desteği: car = araba
+
+- Ve en sevdiğim araba 3.200.000 lira!
+- **Ve en sevdiğim araba 2.300.000 lira! ✓**
+- Ve en sevdiğim araba 2.030.000 lira!
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Market 4 Sonu
+
+**Amina:** Wow! Let’s go home and cook!
+
+Market 4 tamamlanır. Market 5 erişilebilir hâle gelir. Oyuncu ana menüye döner.
+
+
+## MARKET 5 — DINNER AT MERT’S HOUSE
+
+### Hikâye
+
+Üçü Mert’in evine döner. Mutfakta aldıklarına bakar ve yemeği hazırlarlar. Seviye baştan sona Mert’in mutfağının arka planında geçer. Yiyecekler ve paketler ekranda gösterilmez; yalnızca konuşmada geçer.
+
+### Giriş Konuşması
+
+**Mert:** Let’s look in the bags!
+
+### Tur 1 — Paketler (1)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| bottle | şişe |
+| jar | kavanoz |
+| packet | paket |
+| box | kutu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 1
+
+Durum: Zeytinyağı şişede.
+
+**Mert:** Here’s the _____ of olive oil.
+
+- box
+- **bottle ✓**
+- packet
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 2
+
+**Amina:** And this jar of jam is for breakfast.
+
+- **Ve bu reçel kavanozu kahvaltı için. ✓**
+- Ve bu bisküvi paketi kahvaltı için.
+- Ve bu reçel kavanozu akşam yemeği için.
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 3
+
+**Mert:** The box of cereal is for breakfast too.
+
+- Kahvaltılık gevrek kutusu akşam yemeği için.
+- Bisküvi paketi de kahvaltı için.
+- **Kahvaltılık gevrek kutusu da kahvaltı için. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 4
+
+Durum: Amina kendine bir paket cips aldı.
+
+**Amina:** And this _____ of crisps is for me!
+
+- **packet ✓**
+- bottle
+- jar
+
+**Mekanik:** Boşluk doldurma
+
+### Tur 2 — Paketler (2)
+
+| İngilizce | Türkçe |
+| --- | --- |
+| can | içecek kutusu (teneke) |
+| carton | karton kutu (süt, meyve suyu) |
+| tin | konserve kutusu |
+
+**Mekanik:** İngilizce–Türkçe eşleştirme
+
+### Soru 5
+
+Durum: Süt karton kutuda.
+
+**Mert:** Where’s the _____ of milk?
+
+- tin
+- **carton ✓**
+- jar
+
+**Mekanik:** Boşluk doldurma
+
+### Soru 6
+
+**Amina:** Here’s a tin of tuna for the salad.
+
+- İşte salata için bir kavanoz ton balığı.
+- İşte makarna için bir konserve ton balığı.
+- **İşte salata için bir konserve ton balığı. ✓**
+
+**Mekanik:** Dinle ve Doğru Seçeneği Bul
+
+### Soru 7
+
+**Mert:** What would you like, James?
+
+Durum: James bir kutu kola içmek istiyor.
+
+Kelime desteği: cola = kola
+
+- A tin of tuna, please.
+- **A can of cola, please. ✓**
+- A bottle of olive oil, please.
+
+**Mekanik:** Diyalog cevabı seçme
+
+### Bölüm Sonu
+
+**Mert:** Dinner is ready! Thank you for your help!
+
+Kelime desteği: ready = hazır
+
+**James:** Thanks for inviting me!
+
+Ekranda:
+
+**PAŞABAHÇE MARKET COMPLETE**
+
+**Next: Restoran**
+
+Oyuncu tamamlanma ekranından ana menüye döner. Restoran ünitesi erişilebilir hâle gelir.
+
+### Kelime Kapsamı
+
+| Grup | Kelimeler | Seviye |
+| --- | --- | --- |
+| Meyve, sebze ve diğerleri | fruit, apples, bananas, oranges, strawberries, pineapple, tomatoes, potatoes, onions, carrots, peppers, lettuce, mushrooms, peas, nuts, herbs, spices, orange juice | Market 1 |
+| Et, balık, süt ürünleri ve temel gıdalar | meat, steak, chicken, sausages, ham, fish, seafood, salmon, tuna, milk, cheese, butter, bread, rice, pasta, olive oil, sugar, cereal | Market 2 |
+| Öğünler, atıştırmalıklar ve tatlılar | breakfast, lunch, dinner, toast, jam, tea, snacks, sandwich, salad, coffee, crisps, chips, desserts, ice cream, fruit salad, chocolate, biscuits, sweets | Market 3 |
+| Büyük sayılar | one hundred and five, two hundred, three hundred and fifty, eight hundred and seventy-five, one thousand, one thousand five hundred, two thousand and twelve, five thousand four hundred and twenty, twenty-five thousand, one hundred thousand, one million, two million three hundred thousand | Market 4 |
+| Paket türleri | bottle, jar, packet, box, can, carton, tin | Market 5 |
+
+Listedeki 73 öğenin hepsi eşleştirmede yer alır.
+
+### Uygulama Notları
+
+- Bu ünitede nesne bulma (Point and Click) görevi yoktur. Arka plan ve NPC sprite’ları dışında çizim yoktur. Görevlerde gereken bilgiler konuşmalar ve Durum metinleriyle verilir; hiçbir soru arka plana bakmayı gerektirmez.
+- Kelimeler İngiliz İngilizcesindeki anlamlarıyla verilir: **chips** patates kızartması, **crisps** cips, **biscuits** bisküvi, **sweets** şekerlemedir. chips ve crisps aynı soruda birlikte seçenek yapılmaz.
+- **sugar** (toz şeker) ile **sweets** (şekerlemeler) ve **desserts** (tatlılar) kartlarda ayrı karşılıklarla verilir.
+- **pasta**, **salad**, **sandwich** ve **coffee** Kampüs Kafe’de öğretilmiştir; aynı içerik kimliğiyle tekrar edilir.
+- **can** burada isimdir (içecek kutusu). “Can I have…?” kalıbındaki fiilden ayrı içerik kimliğiyle tutulur.
+- **box**, **can**, **carton** ve **tin** Türkçede “kutu” ile karşılanabilir; kartlarda ayırt edici karşılıklar kullanılır ve sorularda birbirine karışacak şekilde birlikte seçenek yapılmaz.
+- Büyük sayılar kartlarda hem yazıyla hem rakamla verilir. Rakamlar Türkçe yazımla (1.500) gösterilir; İngilizcede binlik ayırıcı virgüldür (1,500), bu yüzden İngilizce tarafta rakam kullanılmaz.
+- Pazarcı için yeni NPC eklenmemiştir. Fiyatları James, Amina ve Mert birbirine söyler.
+- Bu ünite Öğrenci Evi’nin devamıdır: Mert’in bir hafta sonra geleceği söylenen iki ev arkadaşı artık taşınmıştır.
+- Liste dışı veya sonraki ünitelerde öğretilen kelimeler (market, people, tonight, Good idea!, food, after, now, prices, numbers, everything, school, students, car, cola, ready) yalnızca kelime desteğiyle verilir ve hiçbir görevde sorulan kelime değildir.
+
+### Görsel İhtiyaçlar
+
+- Arka plan (Market 1, 2, 3 ve 4): Paşabahçe Semt Pazarı (iki yanda renkli tentelerin altında meyve ve sebze, balık, peynir ve zeytinyağı, kuru gıda tezgâhları; kış günü, gündüz). Fiyat etiketlerinde yazı veya rakam olmamalıdır.
+- Market 5: Öğrenci Evi ünitesindeki mutfak arka planı kullanılır; yeni çizim gerekmez.
+- Yeni NPC yoktur. Mert (önlüksüz) ve Amina kullanılır.
 - Arka plan ve NPC sprite’ları dışında çizim yoktur.

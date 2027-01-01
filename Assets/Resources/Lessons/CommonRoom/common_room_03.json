@@ -1,0 +1,789 @@
+{
+  "lessonId": "common_room_03",
+  "lessonName": "Common Room 3 — Card Night",
+  "completionMessage": "DORM COMMON ROOM COMPLETE\n\nNext: Öğrenci Evi",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Üçü masaya oturuyor ve kart oynuyor. Aynı karttan dört tane toplayan kazanacak.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "First, some words for the game.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "890",
+            "english": "pack",
+            "turkish": "deste"
+          },
+          {
+            "pairId": "892",
+            "english": "shuffle",
+            "turkish": "(kart) karıştırmak"
+          },
+          {
+            "pairId": "883",
+            "english": "ace",
+            "turkish": "as"
+          },
+          {
+            "pairId": "889",
+            "english": "king",
+            "turkish": "papaz (K)"
+          },
+          {
+            "pairId": "891",
+            "english": "queen",
+            "turkish": "kız (Q)"
+          },
+          {
+            "pairId": "887",
+            "english": "jack",
+            "turkish": "vale (J)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I have a pack of cards.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q01",
+          "blankSentence": "Mert: I have a pack of cards.",
+          "correctAnswerId": "common_room_03_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_03_q01_a",
+              "text": "Bende bir papaz var."
+            },
+            {
+              "optionId": "common_room_03_q01_b",
+              "text": "Bende bir deste kart var."
+            },
+            {
+              "optionId": "common_room_03_q01_c",
+              "text": "Bende bir as var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Oyun başlamadan önce kartların karıştırılması gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "James, can you _____ the cards, please?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q02",
+          "blankSentence": "Mert: James, can you ___ the cards, please?",
+          "correctAnswerId": "common_room_03_q02_c",
+          "explanation": "Oyun başlamadan önce kartların karıştırılması gerekiyor.",
+          "options": [
+            {
+              "optionId": "common_room_03_q02_a",
+              "text": "bark"
+            },
+            {
+              "optionId": "common_room_03_q02_b",
+              "text": "cook"
+            },
+            {
+              "optionId": "common_room_03_q02_c",
+              "text": "shuffle"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_04",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Sure!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "You need four aces, four kings, four queens or four jacks.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Do you have a queen, James?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q03",
+          "blankSentence": "Amina: Do you have a queen, James?",
+          "correctAnswerId": "common_room_03_q03_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_03_q03_a",
+              "text": "Sende kız var mı, James?"
+            },
+            {
+              "optionId": "common_room_03_q03_b",
+              "text": "Sende papaz var mı, James?"
+            },
+            {
+              "optionId": "common_room_03_q03_c",
+              "text": "Sende vale var mı, James?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "No, I don’t.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James’in üç papazı var. Bir papaz daha arıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert, do you have a _____?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q04",
+          "blankSentence": "James: Mert, do you have a ___?",
+          "correctAnswerId": "common_room_03_q04_b",
+          "explanation": "James’in üç papazı var. Bir papaz daha arıyor.",
+          "options": [
+            {
+              "optionId": "common_room_03_q04_a",
+              "text": "jack"
+            },
+            {
+              "optionId": "common_room_03_q04_b",
+              "text": "king"
+            },
+            {
+              "optionId": "common_room_03_q04_c",
+              "text": "queen"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "No, I don’t.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Do you have an ace, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James’te bir as var.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q05",
+          "blankSentence": "Mert: Do you have an ace, James?",
+          "correctAnswerId": "common_room_03_q05_c",
+          "explanation": "James’te bir as var.",
+          "options": [
+            {
+              "optionId": "common_room_03_q05_a",
+              "text": "No, I don’t."
+            },
+            {
+              "optionId": "common_room_03_q05_b",
+              "text": "Yes, I have a jack."
+            },
+            {
+              "optionId": "common_room_03_q05_c",
+              "text": "Yes, I have an ace."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Yes, I have an ace.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James ası Mert’e verir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I don’t need this jack!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q06",
+          "blankSentence": "Amina: I don’t need this jack!",
+          "correctAnswerId": "common_room_03_q06_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_03_q06_a",
+              "text": "Bu valeye ihtiyacım yok!"
+            },
+            {
+              "optionId": "common_room_03_q06_b",
+              "text": "Bu kıza ihtiyacım yok!"
+            },
+            {
+              "optionId": "common_room_03_q06_c",
+              "text": "Bu asa ihtiyacım yok!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And some more words!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "886",
+            "english": "hearts",
+            "turkish": "kupa ♥"
+          },
+          {
+            "pairId": "885",
+            "english": "diamonds",
+            "turkish": "karo ♦"
+          },
+          {
+            "pairId": "884",
+            "english": "clubs",
+            "turkish": "sinek ♣"
+          },
+          {
+            "pairId": "893",
+            "english": "spades",
+            "turkish": "maça ♠"
+          },
+          {
+            "pairId": "888",
+            "english": "joker",
+            "turkish": "joker"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_09",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Mert, do you have the queen of hearts?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q07",
+          "blankSentence": "Amina: Mert, do you have the queen of hearts?",
+          "correctAnswerId": "common_room_03_q07_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_03_q07_a",
+              "text": "Mert, sende karo kızı var mı?"
+            },
+            {
+              "optionId": "common_room_03_q07_b",
+              "text": "Mert, sende kupa kızı var mı?"
+            },
+            {
+              "optionId": "common_room_03_q07_c",
+              "text": "Mert, sende kupa valesi var mı?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes. Here you are.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert maça asını arıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Now I need the ace of _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q08",
+          "blankSentence": "Mert: Now I need the ace of ___.",
+          "correctAnswerId": "common_room_03_q08_a",
+          "explanation": "Mert maça asını arıyor.",
+          "options": [
+            {
+              "optionId": "common_room_03_q08_a",
+              "text": "spades"
+            },
+            {
+              "optionId": "common_room_03_q08_b",
+              "text": "clubs"
+            },
+            {
+              "optionId": "common_room_03_q08_c",
+              "text": "hearts"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James’te kupa, karo ve maça papazı var. Eksik olan sinek papazı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "And I need the king of _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q09",
+          "blankSentence": "James: And I need the king of ___.",
+          "correctAnswerId": "common_room_03_q09_c",
+          "explanation": "James’te kupa, karo ve maça papazı var. Eksik olan sinek papazı.",
+          "options": [
+            {
+              "optionId": "common_room_03_q09_a",
+              "text": "hearts"
+            },
+            {
+              "optionId": "common_room_03_q09_b",
+              "text": "diamonds"
+            },
+            {
+              "optionId": "common_room_03_q09_c",
+              "text": "clubs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_12",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina desteden bir kart çeker.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The queen of diamonds! I have three queens!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q10",
+          "blankSentence": "Amina: The queen of diamonds! I have three queens!",
+          "correctAnswerId": "common_room_03_q10_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_03_q10_a",
+              "text": "Kupa kızı! Üç kızım var!"
+            },
+            {
+              "optionId": "common_room_03_q10_b",
+              "text": "Karo kızı! Üç kızım var!"
+            },
+            {
+              "optionId": "common_room_03_q10_c",
+              "text": "Karo papazı! Üç papazım var!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert desteden kart çekti. Gelen kart, bu oyundaki kötü kart olan joker.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Oh no! It’s the _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q11",
+          "blankSentence": "Mert: Oh no! It’s the ___!",
+          "correctAnswerId": "common_room_03_q11_c",
+          "explanation": "Mert desteden kart çekti. Gelen kart, bu oyundaki kötü kart olan joker.",
+          "options": [
+            {
+              "optionId": "common_room_03_q11_a",
+              "text": "ace"
+            },
+            {
+              "optionId": "common_room_03_q11_b",
+              "text": "king"
+            },
+            {
+              "optionId": "common_room_03_q11_c",
+              "text": "joker"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_14",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James desteden bir kart çeker.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "What’s your card, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James sinek papazını çekti.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q12",
+          "blankSentence": "Amina: What’s your card, James?",
+          "correctAnswerId": "common_room_03_q12_b",
+          "explanation": "James sinek papazını çekti.",
+          "options": [
+            {
+              "optionId": "common_room_03_q12_a",
+              "text": "It’s the king of spades!"
+            },
+            {
+              "optionId": "common_room_03_q12_b",
+              "text": "It’s the king of clubs!"
+            },
+            {
+              "optionId": "common_room_03_q12_c",
+              "text": "It’s the queen of clubs!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_15",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "It’s the king of clubs!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Four kings!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Wow! Great game, James!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Deniz ortak alana gelir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Deniz<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Deniz\">",
+            "text": "Is everything OK? It’s eleven o’clock and you’re very noisy!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Deniz\" color=#999999>",
+            "text": "Sorry, Deniz!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "It’s late. I need to go home.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "common_room_03_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "664",
+            "english": "Thanks for coming.",
+            "turkish": "Geldiğin için teşekkürler."
+          },
+          {
+            "pairId": "665",
+            "english": "Thanks for inviting me.",
+            "turkish": "Beni davet ettiğin için teşekkürler."
+          },
+          {
+            "pairId": "663",
+            "english": "See you.",
+            "turkish": "Görüşürüz."
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_16",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Thanks for inviting me, James.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q13",
+          "blankSentence": "Mert: Thanks for inviting me, James.",
+          "correctAnswerId": "common_room_03_q13_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "common_room_03_q13_a",
+              "text": "Geldiğin için teşekkürler, James."
+            },
+            {
+              "optionId": "common_room_03_q13_b",
+              "text": "Yardımın için teşekkürler, James."
+            },
+            {
+              "optionId": "common_room_03_q13_c",
+              "text": "Beni davet ettiğin için teşekkürler, James."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_17",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James, kart gecesine geldiği için Mert’e teşekkür ediyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q14",
+          "blankSentence": "James, kart gecesine geldiği için Mert’e teşekkür ediyor.",
+          "correctAnswerId": "common_room_03_q14_a",
+          "explanation": "James, kart gecesine geldiği için Mert’e teşekkür ediyor.",
+          "options": [
+            {
+              "optionId": "common_room_03_q14_a",
+              "text": "Thanks for coming."
+            },
+            {
+              "optionId": "common_room_03_q14_b",
+              "text": "Thanks for inviting me."
+            },
+            {
+              "optionId": "common_room_03_q14_c",
+              "text": "Is everything OK?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_18",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Thanks for coming.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Bye, James!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James de Mert’le vedalaşıyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "commonroom3_q15",
+          "blankSentence": "Mert: Bye, James!",
+          "correctAnswerId": "common_room_03_q15_c",
+          "explanation": "James de Mert’le vedalaşıyor.",
+          "options": [
+            {
+              "optionId": "common_room_03_q15_a",
+              "text": "Sit down."
+            },
+            {
+              "optionId": "common_room_03_q15_b",
+              "text": "I’m thirsty."
+            },
+            {
+              "optionId": "common_room_03_q15_c",
+              "text": "See you."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "common_room_03_19",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "See you.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I’m not stressed now. Thank you, James!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "You’re welcome!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

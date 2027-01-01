@@ -1,0 +1,490 @@
+{
+  "lessonId": "student_house_03",
+  "lessonName": "House 3 — The Living Room",
+  "completionMessage": "HOUSE 3 COMPLETE\n\nNext: In the Kitchen",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Üçü oturma odasında dinleniyor ve odadaki eşyaları konuşuyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "This room is beautiful!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes, but it’s very old.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "698",
+            "english": "sofa",
+            "turkish": "kanepe"
+          },
+          {
+            "pairId": "669",
+            "english": "armchair",
+            "turkish": "koltuk"
+          },
+          {
+            "pairId": "675",
+            "english": "carpet",
+            "turkish": "halı"
+          },
+          {
+            "pairId": "689",
+            "english": "lamp",
+            "turkish": "lamba"
+          },
+          {
+            "pairId": "694",
+            "english": "plant",
+            "turkish": "bitki"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "This sofa is very comfortable.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q01",
+          "blankSentence": "Amina: This sofa is very comfortable.",
+          "correctAnswerId": "student_house_03_q01_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_03_q01_a",
+              "text": "Bu koltuk çok rahat."
+            },
+            {
+              "optionId": "student_house_03_q01_b",
+              "text": "Bu kanepe çok küçük."
+            },
+            {
+              "optionId": "student_house_03_q01_c",
+              "text": "Bu kanepe çok rahat."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert yoruldu ve koltuğa oturmak istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And this _____ is for me!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q02",
+          "blankSentence": "Mert: And this ___ is for me!",
+          "correctAnswerId": "student_house_03_q02_b",
+          "explanation": "Mert yoruldu ve koltuğa oturmak istiyor.",
+          "options": [
+            {
+              "optionId": "student_house_03_q02_a",
+              "text": "carpet"
+            },
+            {
+              "optionId": "student_house_03_q02_b",
+              "text": "armchair"
+            },
+            {
+              "optionId": "student_house_03_q02_c",
+              "text": "plant"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_04",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I love this old carpet.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q03",
+          "blankSentence": "Amina: I love this old carpet.",
+          "correctAnswerId": "student_house_03_q03_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_03_q03_a",
+              "text": "Bu eski halıyı çok seviyorum."
+            },
+            {
+              "optionId": "student_house_03_q03_b",
+              "text": "Bu eski lambayı çok seviyorum."
+            },
+            {
+              "optionId": "student_house_03_q03_c",
+              "text": "Bu yeni halıyı çok seviyorum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "681",
+            "english": "fireplace",
+            "turkish": "şömine"
+          },
+          {
+            "pairId": "692",
+            "english": "mirror",
+            "turkish": "ayna"
+          },
+          {
+            "pairId": "695",
+            "english": "shelf",
+            "turkish": "raf"
+          },
+          {
+            "pairId": "student_house_03_shelves",
+            "english": "shelves",
+            "turkish": "raflar"
+          },
+          {
+            "pairId": "137",
+            "english": "wall",
+            "turkish": "duvar"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "What do you think of this room, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James en çok şömineyi beğendi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q04",
+          "blankSentence": "Mert: What do you think of this room, James?",
+          "correctAnswerId": "student_house_03_q04_c",
+          "explanation": "James en çok şömineyi beğendi.",
+          "options": [
+            {
+              "optionId": "student_house_03_q04_a",
+              "text": "I love the mirror!"
+            },
+            {
+              "optionId": "student_house_03_q04_b",
+              "text": "I hate the fireplace!"
+            },
+            {
+              "optionId": "student_house_03_q04_c",
+              "text": "I love the fireplace!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_06",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I love the fireplace!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "There’s a big mirror on the wall.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q05",
+          "blankSentence": "Amina: There’s a big mirror on the wall.",
+          "correctAnswerId": "student_house_03_q05_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_03_q05_a",
+              "text": "Duvarda büyük bir raf var."
+            },
+            {
+              "optionId": "student_house_03_q05_b",
+              "text": "Duvarda büyük bir ayna var."
+            },
+            {
+              "optionId": "student_house_03_q05_c",
+              "text": "Duvarda küçük bir ayna var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_07",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert’in çok kitabı var. James kitapları raflara koymayı öneriyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert, your books can go on the _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q06",
+          "blankSentence": "James: Mert, your books can go on the ___.",
+          "correctAnswerId": "student_house_03_q06_a",
+          "explanation": "Mert’in çok kitabı var. James kitapları raflara koymayı öneriyor.",
+          "options": [
+            {
+              "optionId": "student_house_03_q06_a",
+              "text": "shelves"
+            },
+            {
+              "optionId": "student_house_03_q06_b",
+              "text": "fireplace"
+            },
+            {
+              "optionId": "student_house_03_q06_c",
+              "text": "mirror"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_03_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "682",
+            "english": "floor",
+            "turkish": "yer / zemin"
+          },
+          {
+            "pairId": "676",
+            "english": "ceiling",
+            "turkish": "tavan"
+          },
+          {
+            "pairId": "690",
+            "english": "light",
+            "turkish": "ışık"
+          },
+          {
+            "pairId": "677",
+            "english": "central heating",
+            "turkish": "merkezi ısıtma"
+          },
+          {
+            "pairId": "668",
+            "english": "air conditioning",
+            "turkish": "klima"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_08",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Eski evin tavanı çok yüksek.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The _____ is very high!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q07",
+          "blankSentence": "Amina: The ___ is very high!",
+          "correctAnswerId": "student_house_03_q07_c",
+          "explanation": "Eski evin tavanı çok yüksek.",
+          "options": [
+            {
+              "optionId": "student_house_03_q07_a",
+              "text": "floor"
+            },
+            {
+              "optionId": "student_house_03_q07_b",
+              "text": "light"
+            },
+            {
+              "optionId": "student_house_03_q07_c",
+              "text": "ceiling"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_09",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I’m cold. Is there central heating?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q08",
+          "blankSentence": "Amina: I’m cold. Is there central heating?",
+          "correctAnswerId": "student_house_03_q08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_03_q08_a",
+              "text": "Üşüyorum. Klima var mı?"
+            },
+            {
+              "optionId": "student_house_03_q08_b",
+              "text": "Üşüyorum. Merkezi ısıtma var mı?"
+            },
+            {
+              "optionId": "student_house_03_q08_c",
+              "text": "Üşüyorum. Şömine var mı?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes, but it’s slow!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James yazın evin sıcak olacağını düşünüyor. Klima olup olmadığını soruyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house3_q09",
+          "blankSentence": "James yazın evin sıcak olacağını düşünüyor. Klima olup olmadığını soruyor.",
+          "correctAnswerId": "student_house_03_q09_a",
+          "explanation": "James yazın evin sıcak olacağını düşünüyor. Klima olup olmadığını soruyor.",
+          "options": [
+            {
+              "optionId": "student_house_03_q09_a",
+              "text": "Is there air conditioning?"
+            },
+            {
+              "optionId": "student_house_03_q09_b",
+              "text": "Is there a carpet?"
+            },
+            {
+              "optionId": "student_house_03_q09_c",
+              "text": "Is there a lamp?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_03_11",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Is there air conditioning?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "No, but there’s a balcony!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I’m hungry!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s go into the kitchen!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

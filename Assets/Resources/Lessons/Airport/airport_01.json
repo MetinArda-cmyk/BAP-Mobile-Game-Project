@@ -43,13 +43,13 @@
         "turns": [
           {
             "speaker": "Ece",
-            "text": "I’m Ece. Welcome to Turkey.",
+            "text": "I’m Ece. Welcome to Türkiye.",
             "audioFile": ""
           }
         ],
         "question": {
           "contentId": "phrase_thank_you",
-          "blankSentence": "Ece: I’m Ece. Welcome to Turkey.",
+          "blankSentence": "Ece: I’m Ece. Welcome to Türkiye.",
           "correctAnswerId": "arrival_02_a",
           "explanation": "Tekrar dene!",
           "options": [
@@ -89,13 +89,13 @@
         "turns": [
           {
             "speaker": "Ece",
-            "text": "Welcome to Turkey. You are at the _____ now.",
+            "text": "Welcome to Türkiye. You are at the _____ now.",
             "audioFile": ""
           }
         ],
         "question": {
           "contentId": "word_airport",
-          "blankSentence": "Welcome to Turkey. You are at the ___ now.",
+          "blankSentence": "Welcome to Türkiye. You are at the ___ now.",
           "correctAnswerId": "arrival_03_c",
           "explanation": "Uçaktan inilen yer 'airport' yani havaalanıdır.",
           "options": [
@@ -418,13 +418,13 @@
         "turns": [
           {
             "speaker": "Ece",
-            "text": "Where will you stay in Turkey? I need your _____.",
+            "text": "Where will you stay in Türkiye? I need your _____.",
             "audioFile": ""
           }
         ],
         "question": {
           "contentId": "word_address",
-          "blankSentence": "Where will you stay in Turkey? I need your ___.",
+          "blankSentence": "Where will you stay in Türkiye? I need your ___.",
           "correctAnswerId": "arrival_12_c",
           "explanation": "Kalınacak yer bilgisi 'address' yani adrestir.",
           "options": [

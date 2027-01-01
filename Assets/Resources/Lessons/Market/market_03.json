@@ -1,0 +1,465 @@
+{
+  "lessonId": "market_03",
+  "lessonName": "Market 3 — From Breakfast to Dessert",
+  "completionMessage": "MARKET 3 COMPLETE\n\nNext: Big Numbers",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Alışveriş sürüyor. Üçü hangi öğünde ne yediklerini konuşuyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I need food for the morning too.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_03_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "738",
+            "english": "breakfast",
+            "turkish": "kahvaltı"
+          },
+          {
+            "pairId": "755",
+            "english": "lunch",
+            "turkish": "öğle yemeği"
+          },
+          {
+            "pairId": "756",
+            "english": "dinner",
+            "turkish": "akşam yemeği"
+          },
+          {
+            "pairId": "781",
+            "english": "toast",
+            "turkish": "kızarmış ekmek"
+          },
+          {
+            "pairId": "753",
+            "english": "jam",
+            "turkish": "reçel"
+          },
+          {
+            "pairId": "780",
+            "english": "tea",
+            "turkish": "çay"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I have toast and jam for breakfast.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q01",
+          "blankSentence": "Mert: I have toast and jam for breakfast.",
+          "correctAnswerId": "market_03_q01_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_03_q01_a",
+              "text": "Kahvaltıda kızarmış ekmek ve peynir yerim."
+            },
+            {
+              "optionId": "market_03_q01_b",
+              "text": "Öğle yemeğinde kızarmış ekmek ve reçel yerim."
+            },
+            {
+              "optionId": "market_03_q01_c",
+              "text": "Kahvaltıda kızarmış ekmek ve reçel yerim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina her sabah çay içer.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And I drink _____ every morning.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q02",
+          "blankSentence": "Amina: And I drink ___ every morning.",
+          "correctAnswerId": "market_03_q02_a",
+          "explanation": "Amina her sabah çay içer.",
+          "options": [
+            {
+              "optionId": "market_03_q02_a",
+              "text": "tea"
+            },
+            {
+              "optionId": "market_03_q02_b",
+              "text": "jam"
+            },
+            {
+              "optionId": "market_03_q02_c",
+              "text": "toast"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_04",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And you, James? What do you eat?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James kahvaltı yapmaz. Öğle yemeğinde sandviç yer.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q03",
+          "blankSentence": "Amina: And you, James? What do you eat?",
+          "correctAnswerId": "market_03_q03_b",
+          "explanation": "James kahvaltı yapmaz. Öğle yemeğinde sandviç yer.",
+          "options": [
+            {
+              "optionId": "market_03_q03_a",
+              "text": "I have a sandwich for breakfast."
+            },
+            {
+              "optionId": "market_03_q03_b",
+              "text": "I have a sandwich for lunch."
+            },
+            {
+              "optionId": "market_03_q03_c",
+              "text": "I have a sandwich for dinner."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "I have a sandwich for lunch.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_03_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "775",
+            "english": "snacks",
+            "turkish": "atıştırmalıklar"
+          },
+          {
+            "pairId": "174",
+            "english": "sandwich",
+            "turkish": "sandviç"
+          },
+          {
+            "pairId": "173",
+            "english": "salad",
+            "turkish": "salata"
+          },
+          {
+            "pairId": "745",
+            "english": "coffee",
+            "turkish": "kahve"
+          },
+          {
+            "pairId": "746",
+            "english": "crisps",
+            "turkish": "cips"
+          },
+          {
+            "pairId": "743",
+            "english": "chips",
+            "turkish": "patates kızartması"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I love chips with my sandwich.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q04",
+          "blankSentence": "Mert: I love chips with my sandwich.",
+          "correctAnswerId": "market_03_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_03_q04_a",
+              "text": "Sandviçimin yanında patates kızartmasını çok severim."
+            },
+            {
+              "optionId": "market_03_q04_b",
+              "text": "Sandviçimin yanında salatayı çok severim."
+            },
+            {
+              "optionId": "market_03_q04_c",
+              "text": "Sandviçimin yanında kahveyi çok severim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_07",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina’nın en sevdiği atıştırmalık cips.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "My favourite snacks are _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q05",
+          "blankSentence": "Amina: My favourite snacks are ___!",
+          "correctAnswerId": "market_03_q05_c",
+          "explanation": "Amina’nın en sevdiği atıştırmalık cips.",
+          "options": [
+            {
+              "optionId": "market_03_q05_a",
+              "text": "coffee"
+            },
+            {
+              "optionId": "market_03_q05_b",
+              "text": "tea"
+            },
+            {
+              "optionId": "market_03_q05_c",
+              "text": "crisps"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_03_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "747",
+            "english": "desserts",
+            "turkish": "tatlılar"
+          },
+          {
+            "pairId": "752",
+            "english": "ice cream",
+            "turkish": "dondurma"
+          },
+          {
+            "pairId": "750",
+            "english": "fruit salad",
+            "turkish": "meyve salatası"
+          },
+          {
+            "pairId": "744",
+            "english": "chocolate",
+            "turkish": "çikolata"
+          },
+          {
+            "pairId": "736",
+            "english": "biscuits",
+            "turkish": "bisküviler"
+          },
+          {
+            "pairId": "779",
+            "english": "sweets",
+            "turkish": "şekerlemeler"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_08",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I love chocolate, but I don’t like sweets.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q06",
+          "blankSentence": "Amina: I love chocolate, but I don’t like sweets.",
+          "correctAnswerId": "market_03_q06_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_03_q06_a",
+              "text": "Çikolatayı çok severim ama bisküvi sevmem."
+            },
+            {
+              "optionId": "market_03_q06_b",
+              "text": "Çikolatayı çok severim ama şekerleme sevmem."
+            },
+            {
+              "optionId": "market_03_q06_c",
+              "text": "Dondurmayı çok severim ama şekerleme sevmem."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_09",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Let’s buy ice cream!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Ice cream in winter? No! It’s very cold!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q07",
+          "blankSentence": "Mert: Ice cream in winter? No! It’s very cold!",
+          "correctAnswerId": "market_03_q07_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_03_q07_a",
+              "text": "Kışın çikolata mı? Hayır! Hava çok soğuk!"
+            },
+            {
+              "optionId": "market_03_q07_b",
+              "text": "Yazın dondurma mı? Hayır! Hava çok soğuk!"
+            },
+            {
+              "optionId": "market_03_q07_c",
+              "text": "Kışın dondurma mı? Hayır! Hava çok soğuk!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "What do you want after dinner, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James’in aklına aldıkları meyveler geliyor. Meyve salatası istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market3_q08",
+          "blankSentence": "Mert: What do you want after dinner, James?",
+          "correctAnswerId": "market_03_q08_b",
+          "explanation": "James’in aklına aldıkları meyveler geliyor. Meyve salatası istiyor.",
+          "options": [
+            {
+              "optionId": "market_03_q08_a",
+              "text": "I want ice cream!"
+            },
+            {
+              "optionId": "market_03_q08_b",
+              "text": "I want fruit salad!"
+            },
+            {
+              "optionId": "market_03_q08_c",
+              "text": "I want biscuits!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_03_11",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I want fruit salad!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Me too! We have a lot of fruit.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

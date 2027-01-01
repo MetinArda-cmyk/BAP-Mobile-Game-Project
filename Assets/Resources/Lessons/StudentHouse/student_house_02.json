@@ -1,0 +1,349 @@
+{
+  "lessonId": "student_house_02",
+  "lessonName": "House 2 — Up the Stairs",
+  "completionMessage": "HOUSE 2 COMPLETE\n\nNext: The Living Room",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert’in kutuları garajdaki arabada. James ve Amina kutuları evin içine taşıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The boxes are in the car.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "OK! First, some words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "720",
+            "english": "up",
+            "turkish": "yukarı"
+          },
+          {
+            "pairId": "708",
+            "english": "down",
+            "turkish": "aşağı"
+          },
+          {
+            "pairId": "561",
+            "english": "into",
+            "turkish": "içine"
+          },
+          {
+            "pairId": "716",
+            "english": "out of",
+            "turkish": "içinden dışarı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Go down the stairs. The garage is on the left.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q01",
+          "blankSentence": "Mert: Go down the stairs. The garage is on the left.",
+          "correctAnswerId": "student_house_02_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_02_q01_a",
+              "text": "Merdivenden yukarı çık. Garaj solda."
+            },
+            {
+              "optionId": "student_house_02_q01_b",
+              "text": "Merdivenden aşağı in. Garaj solda."
+            },
+            {
+              "optionId": "student_house_02_q01_c",
+              "text": "Merdivenden aşağı in. Garaj sağda."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Kutuların arabadan çıkarılması gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Take the boxes _____ the car, please.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q02",
+          "blankSentence": "Mert: Take the boxes ___ the car, please.",
+          "correctAnswerId": "student_house_02_q02_c",
+          "explanation": "Kutuların arabadan çıkarılması gerekiyor.",
+          "options": [
+            {
+              "optionId": "student_house_02_q02_a",
+              "text": "up"
+            },
+            {
+              "optionId": "student_house_02_q02_b",
+              "text": "down"
+            },
+            {
+              "optionId": "student_house_02_q02_c",
+              "text": "out of"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Bir kutunun mutfağın içine götürülmesi gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Take this box _____ the kitchen.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q03",
+          "blankSentence": "Mert: Take this box ___ the kitchen.",
+          "correctAnswerId": "student_house_02_q03_a",
+          "explanation": "Bir kutunun mutfağın içine götürülmesi gerekiyor.",
+          "options": [
+            {
+              "optionId": "student_house_02_q03_a",
+              "text": "into"
+            },
+            {
+              "optionId": "student_house_02_q03_b",
+              "text": "up"
+            },
+            {
+              "optionId": "student_house_02_q03_c",
+              "text": "down"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And take this box up the stairs.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q04",
+          "blankSentence": "Mert: And take this box up the stairs.",
+          "correctAnswerId": "student_house_02_q04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_02_q04_a",
+              "text": "Ve bu kutuyu merdivenden aşağı götür."
+            },
+            {
+              "optionId": "student_house_02_q04_b",
+              "text": "Ve bu kutuyu garaja götür."
+            },
+            {
+              "optionId": "student_house_02_q04_c",
+              "text": "Ve bu kutuyu merdivenden yukarı götür."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "student_house_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "568",
+            "english": "through",
+            "turkish": "içinden (geçerek)"
+          },
+          {
+            "pairId": "717",
+            "english": "over",
+            "turkish": "üzerinden (geçerek)"
+          },
+          {
+            "pairId": "709",
+            "english": "from…to",
+            "turkish": "-den … -e"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Amina, go through the living room to the balcony.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q05",
+          "blankSentence": "Mert: Amina, go through the living room to the balcony.",
+          "correctAnswerId": "student_house_02_q05_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_02_q05_a",
+              "text": "Amina, mutfağın içinden geçip balkona git."
+            },
+            {
+              "optionId": "student_house_02_q05_b",
+              "text": "Amina, oturma odasının içinden geçip balkona git."
+            },
+            {
+              "optionId": "student_house_02_q05_c",
+              "text": "Amina, oturma odasının içinden geçip mutfağa git."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Now take this table from the garage to the study.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q06",
+          "blankSentence": "Mert: Now take this table from the garage to the study.",
+          "correctAnswerId": "student_house_02_q06_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "student_house_02_q06_a",
+              "text": "Şimdi bu masayı garajdan çalışma odasına götür."
+            },
+            {
+              "optionId": "student_house_02_q06_b",
+              "text": "Şimdi bu masayı çalışma odasından garaja götür."
+            },
+            {
+              "optionId": "student_house_02_q06_c",
+              "text": "Şimdi bu masayı garajdan mutfağa götür."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_08",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Are you OK, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James merdivenden defalarca inip çıktı ve çok yoruldu.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "house2_q07",
+          "blankSentence": "Amina: Are you OK, James?",
+          "correctAnswerId": "student_house_02_q07_b",
+          "explanation": "James merdivenden defalarca inip çıktı ve çok yoruldu.",
+          "options": [
+            {
+              "optionId": "student_house_02_q07_a",
+              "text": "No! I’m bored!"
+            },
+            {
+              "optionId": "student_house_02_q07_b",
+              "text": "No! Up the stairs, down the stairs… I’m tired!"
+            },
+            {
+              "optionId": "student_house_02_q07_c",
+              "text": "Yes! I’m happy!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "student_house_02_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "No! Up the stairs, down the stairs… I’m tired!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Thank you! Let’s sit in the living room.",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

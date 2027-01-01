@@ -1,0 +1,539 @@
+{
+  "lessonId": "palace_01",
+  "lessonName": "Palace 1 — The Old Palace",
+  "completionMessage": "PALACE 1 COMPLETE\n\nNext: Last Week, Last Night",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "10 Ocak sabahı. Mert, James’i ve Amina’yı Beykoz Mecidiye Kasrı’na getiriyor. Üçü bahçede müzenin açılmasını bekliyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Wow! It’s beautiful!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "It’s a museum now. First, some words!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "564",
+            "english": "palace",
+            "turkish": "saray"
+          },
+          {
+            "pairId": "556",
+            "english": "arrive",
+            "turkish": "varmak / ulaşmak"
+          },
+          {
+            "pairId": "560",
+            "english": "inside",
+            "turkish": "içeride / içinde"
+          },
+          {
+            "pairId": "561",
+            "english": "into",
+            "turkish": "içine"
+          },
+          {
+            "pairId": "568",
+            "english": "through",
+            "turkish": "içinden (geçerek)"
+          },
+          {
+            "pairId": "569",
+            "english": "towards",
+            "turkish": "-e doğru"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "This palace is very old.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q01",
+          "blankSentence": "Mert: This palace is very old.",
+          "correctAnswerId": "palace_01_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_01_q01_a",
+              "text": "Bu saray çok büyük."
+            },
+            {
+              "optionId": "palace_01_q01_b",
+              "text": "Bu saray çok eski."
+            },
+            {
+              "optionId": "palace_01_q01_c",
+              "text": "Bu otel çok eski."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_03",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The big groups arrive at eleven o’clock.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q02",
+          "blankSentence": "Mert: The big groups arrive at eleven o’clock.",
+          "correctAnswerId": "palace_01_q02_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_01_q02_a",
+              "text": "Büyük gruplar saat on birde ayrılıyor."
+            },
+            {
+              "optionId": "palace_01_q02_b",
+              "text": "Büyük gruplar saat onda geliyor."
+            },
+            {
+              "optionId": "palace_01_q02_c",
+              "text": "Büyük gruplar saat on birde geliyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_04",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Good, it’s quiet now.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And I love the story of this palace!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "637",
+            "english": "a long time ago",
+            "turkish": "uzun zaman önce"
+          },
+          {
+            "pairId": "642",
+            "english": "some years ago",
+            "turkish": "birkaç yıl önce"
+          },
+          {
+            "pairId": "638",
+            "english": "a year ago",
+            "turkish": "bir yıl önce"
+          },
+          {
+            "pairId": "562",
+            "english": "leave",
+            "turkish": "bırakmak / ayrılmak"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_05",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "A man from Egypt started this palace a long time ago.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q03",
+          "blankSentence": "Amina: A man from Egypt started this palace a long time ago.",
+          "correctAnswerId": "palace_01_q03_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_01_q03_a",
+              "text": "Mısırlı bir adam bu sarayın yapımını uzun zaman önce başlattı."
+            },
+            {
+              "optionId": "palace_01_q03_b",
+              "text": "Mısırlı bir adam bu sarayın yapımını bir yıl önce başlattı."
+            },
+            {
+              "optionId": "palace_01_q03_c",
+              "text": "İtalyan bir adam bu sarayın yapımını uzun zaman önce başlattı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_06",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "It was a present for the sultan.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And I’m from Egypt too!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James bunu çok ilgi çekici buluyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q04",
+          "blankSentence": "Amina: And I’m from Egypt too!",
+          "correctAnswerId": "palace_01_q04_c",
+          "explanation": "James bunu çok ilgi çekici buluyor.",
+          "options": [
+            {
+              "optionId": "palace_01_q04_a",
+              "text": "Me too."
+            },
+            {
+              "optionId": "palace_01_q04_b",
+              "text": "Don’t worry."
+            },
+            {
+              "optionId": "palace_01_q04_c",
+              "text": "How interesting!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "How interesting!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I was here some years ago with my class.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q05",
+          "blankSentence": "Mert: I was here some years ago with my class.",
+          "correctAnswerId": "palace_01_q05_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_01_q05_a",
+              "text": "Bir yıl önce sınıfımla buradaydım."
+            },
+            {
+              "optionId": "palace_01_q05_b",
+              "text": "Birkaç yıl önce sınıfımla buradaydım."
+            },
+            {
+              "optionId": "palace_01_q05_c",
+              "text": "Uzun zaman önce sınıfımla buradaydım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And you, James? Where were you a year ago?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James bir yıl önce Boston’daydı.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q06",
+          "blankSentence": "Mert: And you, James? Where were you a year ago?",
+          "correctAnswerId": "palace_01_q06_a",
+          "explanation": "James bir yıl önce Boston’daydı.",
+          "options": [
+            {
+              "optionId": "palace_01_q06_a",
+              "text": "I was in Boston a year ago."
+            },
+            {
+              "optionId": "palace_01_q06_b",
+              "text": "I was in Egypt a year ago."
+            },
+            {
+              "optionId": "palace_01_q06_c",
+              "text": "I was in Boston a long time ago."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I was in Boston a year ago.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Hava soğuk. James sarayın içinin sıcak olup olmadığını merak ediyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s cold here. Is it warm _____?",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q07",
+          "blankSentence": "James: It’s cold here. Is it warm ___?",
+          "correctAnswerId": "palace_01_q07_b",
+          "explanation": "Hava soğuk. James sarayın içinin sıcak olup olmadığını merak ediyor.",
+          "options": [
+            {
+              "optionId": "palace_01_q07_a",
+              "text": "towards"
+            },
+            {
+              "optionId": "palace_01_q07_b",
+              "text": "inside"
+            },
+            {
+              "optionId": "palace_01_q07_c",
+              "text": "into"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes, it is. And look, the museum is open!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Çantalar ağır. Mert, çantaları arabada bırakabileceklerini söylüyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "You can _____ your bags in the car.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q08",
+          "blankSentence": "Mert: You can ___ your bags in the car.",
+          "correctAnswerId": "palace_01_q08_c",
+          "explanation": "Çantalar ağır. Mert, çantaları arabada bırakabileceklerini söylüyor.",
+          "options": [
+            {
+              "optionId": "palace_01_q08_a",
+              "text": "arrive"
+            },
+            {
+              "optionId": "palace_01_q08_b",
+              "text": "sing"
+            },
+            {
+              "optionId": "palace_01_q08_c",
+              "text": "leave"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_11",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Walk towards the big door.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q09",
+          "blankSentence": "Mert: Walk towards the big door.",
+          "correctAnswerId": "palace_01_q09_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_01_q09_a",
+              "text": "Büyük kapıya doğru yürüyün."
+            },
+            {
+              "optionId": "palace_01_q09_b",
+              "text": "Büyük kapının içinden geçin."
+            },
+            {
+              "optionId": "palace_01_q09_c",
+              "text": "Büyük kapının önünde bekleyin."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_12",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Go through the door and turn right.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q10",
+          "blankSentence": "Mert: Go through the door and turn right.",
+          "correctAnswerId": "palace_01_q10_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_01_q10_a",
+              "text": "Kapıya doğru gidin ve sağa dönün."
+            },
+            {
+              "optionId": "palace_01_q10_b",
+              "text": "Kapıdan geçin ve sağa dönün."
+            },
+            {
+              "optionId": "palace_01_q10_c",
+              "text": "Kapıdan geçin ve sola dönün."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_13",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Üçü artık sarayın içine girebilir.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Let’s go _____ the palace!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace1_q11",
+          "blankSentence": "Amina: Let’s go ___ the palace!",
+          "correctAnswerId": "palace_01_q11_c",
+          "explanation": "Üçü artık sarayın içine girebilir.",
+          "options": [
+            {
+              "optionId": "palace_01_q11_a",
+              "text": "at"
+            },
+            {
+              "optionId": "palace_01_q11_b",
+              "text": "on"
+            },
+            {
+              "optionId": "palace_01_q11_c",
+              "text": "into"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_01_14",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "OK! Let’s go!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

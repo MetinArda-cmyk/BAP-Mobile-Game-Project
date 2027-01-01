@@ -1,0 +1,506 @@
+{
+  "lessonId": "palace_02",
+  "lessonName": "Palace 2 — Last Week, Last Night",
+  "completionMessage": "PALACE 2 COMPLETE\n\nNext: Amina’s Story",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Üçü kasrın büyük salonuna giriyor. Salonu gezerken son günlerde neler yaptıklarını konuşuyorlar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "This room is fantastic!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes, but I’m tired today.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Why? Tell us! But first, some words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "639",
+            "english": "last month",
+            "turkish": "geçen ay"
+          },
+          {
+            "pairId": "641",
+            "english": "last week",
+            "turkish": "geçen hafta"
+          },
+          {
+            "pairId": "640",
+            "english": "last night",
+            "turkish": "dün gece"
+          },
+          {
+            "pairId": "644",
+            "english": "three days ago",
+            "turkish": "üç gün önce"
+          },
+          {
+            "pairId": "643",
+            "english": "the day before yesterday",
+            "turkish": "önceki gün"
+          },
+          {
+            "pairId": "645",
+            "english": "yesterday morning",
+            "turkish": "dün sabah"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_02",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My sister’s birthday party was last night.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q01",
+          "blankSentence": "Mert: My sister’s birthday party was last night.",
+          "correctAnswerId": "palace_02_q01_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_02_q01_a",
+              "text": "Kız kardeşimin doğum günü partisi geçen haftaydı."
+            },
+            {
+              "optionId": "palace_02_q01_b",
+              "text": "Kız kardeşimin doğum günü partisi dün sabahtı."
+            },
+            {
+              "optionId": "palace_02_q01_c",
+              "text": "Kız kardeşimin doğum günü partisi dün geceydi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Bugün 10 Ocak. Mert 8 Ocak’ta kafede çalıştı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And I was at the café _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q02",
+          "blankSentence": "Mert: And I was at the café ___.",
+          "correctAnswerId": "palace_02_q02_b",
+          "explanation": "Bugün 10 Ocak. Mert 8 Ocak’ta kafede çalıştı.",
+          "options": [
+            {
+              "optionId": "palace_02_q02_a",
+              "text": "last month"
+            },
+            {
+              "optionId": "palace_02_q02_b",
+              "text": "the day before yesterday"
+            },
+            {
+              "optionId": "palace_02_q02_c",
+              "text": "a year ago"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_04",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "When was the quiz night?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Bilgi yarışması gecesi 7 Ocak’taydı. Bugün 10 Ocak.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q03",
+          "blankSentence": "Amina: When was the quiz night?",
+          "correctAnswerId": "palace_02_q03_c",
+          "explanation": "Bilgi yarışması gecesi 7 Ocak’taydı. Bugün 10 Ocak.",
+          "options": [
+            {
+              "optionId": "palace_02_q03_a",
+              "text": "It was last night."
+            },
+            {
+              "optionId": "palace_02_q03_b",
+              "text": "It was last month."
+            },
+            {
+              "optionId": "palace_02_q03_c",
+              "text": "It was three days ago."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "It was three days ago.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I was in Ankara last week. It was very cold there!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q04",
+          "blankSentence": "Amina: I was in Ankara last week. It was very cold there!",
+          "correctAnswerId": "palace_02_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_02_q04_a",
+              "text": "Geçen hafta Ankara’daydım. Orada hava çok soğuktu!"
+            },
+            {
+              "optionId": "palace_02_q04_b",
+              "text": "Geçen ay Ankara’daydım. Orada hava çok soğuktu!"
+            },
+            {
+              "optionId": "palace_02_q04_c",
+              "text": "Geçen hafta Ankara’daydım. Orada hava çok sıcaktı!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Where were you yesterday morning, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James dün sabah yurttaydı.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q05",
+          "blankSentence": "Mert: Where were you yesterday morning, James?",
+          "correctAnswerId": "palace_02_q05_b",
+          "explanation": "James dün sabah yurttaydı.",
+          "options": [
+            {
+              "optionId": "palace_02_q05_a",
+              "text": "I was at the party last night."
+            },
+            {
+              "optionId": "palace_02_q05_b",
+              "text": "I was in the dormitory yesterday morning."
+            },
+            {
+              "optionId": "palace_02_q05_c",
+              "text": "I was at the café three days ago."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I was in the dormitory yesterday morning.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James ve Mert aralık ayında Priya’ya Etkinlik Ofisi’nde yardım etti. Şimdi ocak ayındalar.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert and I were in the Events Office _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q06",
+          "blankSentence": "James: Mert and I were in the Events Office ___.",
+          "correctAnswerId": "palace_02_q06_c",
+          "explanation": "James ve Mert aralık ayında Priya’ya Etkinlik Ofisi’nde yardım etti. Şimdi ocak ayındalar.",
+          "options": [
+            {
+              "optionId": "palace_02_q06_a",
+              "text": "last night"
+            },
+            {
+              "optionId": "palace_02_q06_b",
+              "text": "three days ago"
+            },
+            {
+              "optionId": "palace_02_q06_c",
+              "text": "last month"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_08",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And the party, Mert?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "722",
+            "english": "came",
+            "turkish": "geldi"
+          },
+          {
+            "pairId": "728",
+            "english": "spoke",
+            "turkish": "konuştu"
+          },
+          {
+            "pairId": "727",
+            "english": "slept",
+            "turkish": "uyudu"
+          },
+          {
+            "pairId": "730",
+            "english": "got up",
+            "turkish": "kalktı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_09",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Partiye yirmi kişi geldi.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Twenty people _____ to the party.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q07",
+          "blankSentence": "Mert: Twenty people ___ to the party.",
+          "correctAnswerId": "palace_02_q07_a",
+          "explanation": "Partiye yirmi kişi geldi.",
+          "options": [
+            {
+              "optionId": "palace_02_q07_a",
+              "text": "came"
+            },
+            {
+              "optionId": "palace_02_q07_b",
+              "text": "slept"
+            },
+            {
+              "optionId": "palace_02_q07_c",
+              "text": "got up"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I spoke English with my sister’s friends.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q08",
+          "blankSentence": "Mert: I spoke English with my sister’s friends.",
+          "correctAnswerId": "palace_02_q08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_02_q08_a",
+              "text": "Kız kardeşimin arkadaşlarıyla Türkçe konuştum."
+            },
+            {
+              "optionId": "palace_02_q08_b",
+              "text": "Kız kardeşimin arkadaşlarıyla İngilizce konuştum."
+            },
+            {
+              "optionId": "palace_02_q08_c",
+              "text": "Kız kardeşimin arkadaşlarıyla İngilizce şarkı söyledim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert dün gece yalnızca beş saat uyudu.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I only _____ for five hours!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q09",
+          "blankSentence": "Mert: I only ___ for five hours!",
+          "correctAnswerId": "palace_02_q09_c",
+          "explanation": "Mert dün gece yalnızca beş saat uyudu.",
+          "options": [
+            {
+              "optionId": "palace_02_q09_a",
+              "text": "came"
+            },
+            {
+              "optionId": "palace_02_q09_b",
+              "text": "got up"
+            },
+            {
+              "optionId": "palace_02_q09_c",
+              "text": "slept"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_12",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And I got up at seven o’clock today.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace2_q10",
+          "blankSentence": "Mert: And I got up at seven o’clock today.",
+          "correctAnswerId": "palace_02_q10_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_02_q10_a",
+              "text": "Ve bugün saat sekizde kalktım."
+            },
+            {
+              "optionId": "palace_02_q10_b",
+              "text": "Ve bugün saat yedide kalktım."
+            },
+            {
+              "optionId": "palace_02_q10_c",
+              "text": "Ve bugün saat yedide uyudum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_02_13",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Poor Mert!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I have a story about a palace. Listen!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "lessonId": "market_01",
+  "lessonName": "Market 1 — Fruit and Vegetables",
+  "completionMessage": "MARKET 1 COMPLETE\n\nNext: Chicken or Fish?",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Şubat ayının başı. Mert bu akşam beş kişilik bir yemek yapmak istiyor. Üçü Paşabahçe Semt Pazarı’na geliyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Wow! This market is really big!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Yes! I want to cook for five people tonight.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Great! First, some words.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_01_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "749",
+            "english": "fruit",
+            "turkish": "meyve"
+          },
+          {
+            "pairId": "734",
+            "english": "apples",
+            "turkish": "elmalar"
+          },
+          {
+            "pairId": "735",
+            "english": "bananas",
+            "turkish": "muzlar"
+          },
+          {
+            "pairId": "764",
+            "english": "oranges",
+            "turkish": "portakallar"
+          },
+          {
+            "pairId": "777",
+            "english": "strawberries",
+            "turkish": "çilekler"
+          },
+          {
+            "pairId": "768",
+            "english": "pineapple",
+            "turkish": "ananas"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "These apples are very cheap.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q01",
+          "blankSentence": "Amina: These apples are very cheap.",
+          "correctAnswerId": "market_01_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_01_q01_a",
+              "text": "Bu muzlar çok ucuz."
+            },
+            {
+              "optionId": "market_01_q01_b",
+              "text": "Bu elmalar çok ucuz."
+            },
+            {
+              "optionId": "market_01_q01_c",
+              "text": "Bu elmalar çok pahalı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_03",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert büyük bir ananas buldu.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Look at this _____! It’s very big!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q02",
+          "blankSentence": "Mert: Look at this ___! It’s very big!",
+          "correctAnswerId": "market_01_q02_c",
+          "explanation": "Mert büyük bir ananas buldu.",
+          "options": [
+            {
+              "optionId": "market_01_q02_a",
+              "text": "apples"
+            },
+            {
+              "optionId": "market_01_q02_b",
+              "text": "oranges"
+            },
+            {
+              "optionId": "market_01_q02_c",
+              "text": "pineapple"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_04",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "What’s your favourite fruit, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "James en çok çileği seviyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q03",
+          "blankSentence": "Amina: What’s your favourite fruit, James?",
+          "correctAnswerId": "market_01_q03_a",
+          "explanation": "James en çok çileği seviyor.",
+          "options": [
+            {
+              "optionId": "market_01_q03_a",
+              "text": "I love strawberries!"
+            },
+            {
+              "optionId": "market_01_q03_b",
+              "text": "I love bananas!"
+            },
+            {
+              "optionId": "market_01_q03_c",
+              "text": "I love oranges!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "I love strawberries!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_01_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "782",
+            "english": "tomatoes",
+            "turkish": "domatesler"
+          },
+          {
+            "pairId": "769",
+            "english": "potatoes",
+            "turkish": "patatesler"
+          },
+          {
+            "pairId": "762",
+            "english": "onions",
+            "turkish": "soğanlar"
+          },
+          {
+            "pairId": "740",
+            "english": "carrots",
+            "turkish": "havuçlar"
+          },
+          {
+            "pairId": "767",
+            "english": "peppers",
+            "turkish": "biberler"
+          },
+          {
+            "pairId": "754",
+            "english": "lettuce",
+            "turkish": "marul"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "We need tomatoes and onions for the pasta.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q04",
+          "blankSentence": "Mert: We need tomatoes and onions for the pasta.",
+          "correctAnswerId": "market_01_q04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_01_q04_a",
+              "text": "Makarna için domates ve biber lazım."
+            },
+            {
+              "optionId": "market_01_q04_b",
+              "text": "Makarna için patates ve soğan lazım."
+            },
+            {
+              "optionId": "market_01_q04_c",
+              "text": "Makarna için domates ve soğan lazım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_07",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Salata için marul gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "And we need a _____ for the salad.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q05",
+          "blankSentence": "Amina: And we need a ___ for the salad.",
+          "correctAnswerId": "market_01_q05_b",
+          "explanation": "Salata için marul gerekiyor.",
+          "options": [
+            {
+              "optionId": "market_01_q05_a",
+              "text": "potatoes"
+            },
+            {
+              "optionId": "market_01_q05_b",
+              "text": "lettuce"
+            },
+            {
+              "optionId": "market_01_q05_c",
+              "text": "onions"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_08",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Do you like carrots, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James havuç sevmiyor ama biberi çok seviyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q06",
+          "blankSentence": "Mert: Do you like carrots, James?",
+          "correctAnswerId": "market_01_q06_c",
+          "explanation": "James havuç sevmiyor ama biberi çok seviyor.",
+          "options": [
+            {
+              "optionId": "market_01_q06_a",
+              "text": "Yes, I love carrots!"
+            },
+            {
+              "optionId": "market_01_q06_b",
+              "text": "No, but I love potatoes!"
+            },
+            {
+              "optionId": "market_01_q06_c",
+              "text": "No, but I love peppers!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "No, but I love peppers!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_01_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "759",
+            "english": "mushrooms",
+            "turkish": "mantarlar"
+          },
+          {
+            "pairId": "766",
+            "english": "peas",
+            "turkish": "bezelye"
+          },
+          {
+            "pairId": "760",
+            "english": "nuts",
+            "turkish": "kuruyemiş"
+          },
+          {
+            "pairId": "751",
+            "english": "herbs",
+            "turkish": "aromatik otlar"
+          },
+          {
+            "pairId": "776",
+            "english": "spices",
+            "turkish": "baharatlar"
+          },
+          {
+            "pairId": "763",
+            "english": "orange juice",
+            "turkish": "portakal suyu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_10",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "In Egypt we use a lot of spices.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q07",
+          "blankSentence": "Amina: In Egypt we use a lot of spices.",
+          "correctAnswerId": "market_01_q07_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_01_q07_a",
+              "text": "Mısır’da çok baharat kullanırız."
+            },
+            {
+              "optionId": "market_01_q07_b",
+              "text": "Mısır’da çok kuruyemiş kullanırız."
+            },
+            {
+              "optionId": "market_01_q07_c",
+              "text": "Mısır’da çok mantar kullanırız."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_11",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I love mushrooms, but I hate peas!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q08",
+          "blankSentence": "Mert: I love mushrooms, but I hate peas!",
+          "correctAnswerId": "market_01_q08_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_01_q08_a",
+              "text": "Bezelyeyi çok severim ama mantardan nefret ederim!"
+            },
+            {
+              "optionId": "market_01_q08_b",
+              "text": "Mantarı çok severim ama bezelyeden nefret ederim!"
+            },
+            {
+              "optionId": "market_01_q08_c",
+              "text": "Mantarı çok severim ama soğandan nefret ederim!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_12",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James çok susadı. Portakal suyu içmek istiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I’m thirsty! I want _____.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market1_q09",
+          "blankSentence": "James: I’m thirsty! I want ___.",
+          "correctAnswerId": "market_01_q09_c",
+          "explanation": "James çok susadı. Portakal suyu içmek istiyor.",
+          "options": [
+            {
+              "optionId": "market_01_q09_a",
+              "text": "nuts"
+            },
+            {
+              "optionId": "market_01_q09_b",
+              "text": "herbs"
+            },
+            {
+              "optionId": "market_01_q09_c",
+              "text": "orange juice"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_01_13",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Good idea! Let’s buy it!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

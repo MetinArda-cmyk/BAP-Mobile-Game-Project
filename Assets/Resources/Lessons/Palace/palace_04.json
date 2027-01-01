@@ -1,0 +1,440 @@
+{
+  "lessonId": "palace_04",
+  "lessonName": "Palace 4 — The Strange Hotel",
+  "completionMessage": "BEYKOZ MECIDIYE PALACE COMPLETE\n\nNext: Yurt Ortak Alanı",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Bu kez James bir hikâye anlatıyor: geçen yaz kaldığı garip otelin hikâyesini.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Last summer I was in an old hotel in Scotland.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Great! First, some words for your story.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "557",
+            "english": "comfortable",
+            "turkish": "rahat"
+          },
+          {
+            "pairId": "724",
+            "english": "hated",
+            "turkish": "nefret etti"
+          },
+          {
+            "pairId": "723",
+            "english": "closed",
+            "turkish": "kapattı"
+          },
+          {
+            "pairId": "731",
+            "english": "turned on",
+            "turkish": "(ışığı) açtı / yaktı"
+          },
+          {
+            "pairId": "726",
+            "english": "sat",
+            "turkish": "oturdu"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Was the bed comfortable?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Yatak hiç rahat değildi.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q01",
+          "blankSentence": "Amina: Was the bed comfortable?",
+          "correctAnswerId": "palace_04_q01_b",
+          "explanation": "Yatak hiç rahat değildi.",
+          "options": [
+            {
+              "optionId": "palace_04_q01_a",
+              "text": "Yes, it was very comfortable."
+            },
+            {
+              "optionId": "palace_04_q01_b",
+              "text": "No, it wasn’t comfortable."
+            },
+            {
+              "optionId": "palace_04_q01_c",
+              "text": "Yes, it was cold."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_03",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "No, it wasn’t comfortable.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Oda karanlık ve kirliydi. James odadan nefret etti.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "The room was dark and dirty. I _____ it!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q02",
+          "blankSentence": "James: The room was dark and dirty. I ___ it!",
+          "correctAnswerId": "palace_04_q02_c",
+          "explanation": "Oda karanlık ve kirliydi. James odadan nefret etti.",
+          "options": [
+            {
+              "optionId": "palace_04_q02_a",
+              "text": "sat"
+            },
+            {
+              "optionId": "palace_04_q02_b",
+              "text": "slept"
+            },
+            {
+              "optionId": "palace_04_q02_c",
+              "text": "hated"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_04",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Pencere açıktı ve oda soğuktu. James pencereyi kapattı.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "I _____ the window.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q03",
+          "blankSentence": "James: I ___ the window.",
+          "correctAnswerId": "palace_04_q03_a",
+          "explanation": "Pencere açıktı ve oda soğuktu. James pencereyi kapattı.",
+          "options": [
+            {
+              "optionId": "palace_04_q03_a",
+              "text": "closed"
+            },
+            {
+              "optionId": "palace_04_q03_b",
+              "text": "slept"
+            },
+            {
+              "optionId": "palace_04_q03_c",
+              "text": "sat"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_05",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "I turned on the light and I sat on the bed.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q04",
+          "blankSentence": "James: I turned on the light and I sat on the bed.",
+          "correctAnswerId": "palace_04_q04_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_04_q04_a",
+              "text": "Pencereyi kapattım ve yatağa oturdum."
+            },
+            {
+              "optionId": "palace_04_q04_b",
+              "text": "Işığı açtım ve yatakta uyudum."
+            },
+            {
+              "optionId": "palace_04_q04_c",
+              "text": "Işığı açtım ve yatağa oturdum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_06",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And then?",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "palace_04_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "733",
+            "english": "woke up",
+            "turkish": "uyandı"
+          },
+          {
+            "pairId": "732",
+            "english": "went back",
+            "turkish": "geri döndü"
+          },
+          {
+            "pairId": "729",
+            "english": "checked out",
+            "turkish": "otelden çıkış yaptı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Did you sleep well?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James uyudu ama gece saat üçte uyandı.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q05",
+          "blankSentence": "Mert: Did you sleep well?",
+          "correctAnswerId": "palace_04_q05_b",
+          "explanation": "James uyudu ama gece saat üçte uyandı.",
+          "options": [
+            {
+              "optionId": "palace_04_q05_a",
+              "text": "No. I got up at eight o’clock."
+            },
+            {
+              "optionId": "palace_04_q05_b",
+              "text": "No. I woke up at three o’clock."
+            },
+            {
+              "optionId": "palace_04_q05_c",
+              "text": "No. I woke up at two o’clock."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_08",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "No. I woke up at three o’clock.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "I heard a strange noise. There was a cat in my room!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "A cat! I’m surprised!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Kedi odadan çıktı. James yatağına geri döndü.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "The cat left, and I _____ to bed.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q06",
+          "blankSentence": "James: The cat left, and I ___ to bed.",
+          "correctAnswerId": "palace_04_q06_c",
+          "explanation": "Kedi odadan çıktı. James yatağına geri döndü.",
+          "options": [
+            {
+              "optionId": "palace_04_q06_a",
+              "text": "woke up"
+            },
+            {
+              "optionId": "palace_04_q06_b",
+              "text": "checked out"
+            },
+            {
+              "optionId": "palace_04_q06_c",
+              "text": "went back"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_09",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "In the morning, I checked out of the hotel.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q07",
+          "blankSentence": "James: In the morning, I checked out of the hotel.",
+          "correctAnswerId": "palace_04_q07_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "palace_04_q07_a",
+              "text": "Sabah otelden çıkış yaptım."
+            },
+            {
+              "optionId": "palace_04_q07_b",
+              "text": "Sabah otele geri döndüm."
+            },
+            {
+              "optionId": "palace_04_q07_c",
+              "text": "Akşam otelden çıkış yaptım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Do you want to go back to that hotel?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James o otele bir daha gitmek istemiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "palace4_q08",
+          "blankSentence": "Mert: Do you want to go back to that hotel?",
+          "correctAnswerId": "palace_04_q08_c",
+          "explanation": "James o otele bir daha gitmek istemiyor.",
+          "options": [
+            {
+              "optionId": "palace_04_q08_a",
+              "text": "Sure! Let’s go!"
+            },
+            {
+              "optionId": "palace_04_q08_b",
+              "text": "Yes, it was comfortable."
+            },
+            {
+              "optionId": "palace_04_q08_c",
+              "text": "No! I hated that hotel!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "palace_04_11",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "No! I hated that hotel!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "It’s eleven o’clock. The big groups are here!",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s go home. I need to sleep!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

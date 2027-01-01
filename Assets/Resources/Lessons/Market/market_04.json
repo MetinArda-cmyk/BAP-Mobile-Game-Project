@@ -1,0 +1,501 @@
+{
+  "lessonId": "market_04",
+  "lessonName": "Market 4 — Big Numbers",
+  "completionMessage": "MARKET 4 COMPLETE\n\nNext: Dinner at Mert’s House",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Alışveriş bitmek üzere. Üçü fiyatlara bakıyor ve hesabı yapıyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Now, the prices! Numbers are difficult in English.",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_04_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "784",
+            "english": "one hundred and five",
+            "turkish": "yüz beş (105)"
+          },
+          {
+            "pairId": "785",
+            "english": "two hundred",
+            "turkish": "iki yüz (200)"
+          },
+          {
+            "pairId": "786",
+            "english": "three hundred and fifty",
+            "turkish": "üç yüz elli (350)"
+          },
+          {
+            "pairId": "787",
+            "english": "eight hundred and seventy-five",
+            "turkish": "sekiz yüz yetmiş beş (875)"
+          },
+          {
+            "pairId": "788",
+            "english": "one thousand",
+            "turkish": "bin (1.000)"
+          },
+          {
+            "pairId": "789",
+            "english": "one thousand five hundred",
+            "turkish": "bin beş yüz (1.500)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The strawberries are one hundred and five lira.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q01",
+          "blankSentence": "Amina: The strawberries are one hundred and five lira.",
+          "correctAnswerId": "market_04_q01_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_04_q01_a",
+              "text": "Çilekler 150 lira."
+            },
+            {
+              "optionId": "market_04_q01_b",
+              "text": "Çilekler 105 lira."
+            },
+            {
+              "optionId": "market_04_q01_c",
+              "text": "Çilekler 115 lira."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_03",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "How much is the cheese, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Peynir 200 lira.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q02",
+          "blankSentence": "Mert: How much is the cheese, James?",
+          "correctAnswerId": "market_04_q02_a",
+          "explanation": "Peynir 200 lira.",
+          "options": [
+            {
+              "optionId": "market_04_q02_a",
+              "text": "It’s two hundred lira."
+            },
+            {
+              "optionId": "market_04_q02_b",
+              "text": "It’s three hundred and fifty lira."
+            },
+            {
+              "optionId": "market_04_q02_c",
+              "text": "It’s one hundred and five lira."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_04",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s two hundred lira.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Zeytinyağı 350 lira.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The olive oil is three hundred and _____ lira.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q03",
+          "blankSentence": "Amina: The olive oil is three hundred and ___ lira.",
+          "correctAnswerId": "market_04_q03_c",
+          "explanation": "Zeytinyağı 350 lira.",
+          "options": [
+            {
+              "optionId": "market_04_q03_a",
+              "text": "five"
+            },
+            {
+              "optionId": "market_04_q03_b",
+              "text": "fifteen"
+            },
+            {
+              "optionId": "market_04_q03_c",
+              "text": "fifty"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "The salmon is eight hundred and seventy-five lira! It’s very expensive!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q04",
+          "blankSentence": "Mert: The salmon is eight hundred and seventy-five lira! It’s very expensive!",
+          "correctAnswerId": "market_04_q04_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_04_q04_a",
+              "text": "Somon 875 lira! Çok pahalı!"
+            },
+            {
+              "optionId": "market_04_q04_b",
+              "text": "Somon 857 lira! Çok pahalı!"
+            },
+            {
+              "optionId": "market_04_q04_c",
+              "text": "Somon 785 lira! Çok pahalı!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert somonu almaz.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "How much is everything, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Alışverişin toplamı 1.500 lira.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q05",
+          "blankSentence": "Mert: How much is everything, James?",
+          "correctAnswerId": "market_04_q05_b",
+          "explanation": "Alışverişin toplamı 1.500 lira.",
+          "options": [
+            {
+              "optionId": "market_04_q05_a",
+              "text": "It’s one thousand lira."
+            },
+            {
+              "optionId": "market_04_q05_b",
+              "text": "It’s one thousand five hundred lira."
+            },
+            {
+              "optionId": "market_04_q05_c",
+              "text": "It’s eight hundred and seventy-five lira."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_07",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "It’s one thousand five hundred lira.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Oh no! I only have one thousand lira!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q06",
+          "blankSentence": "Mert: Oh no! I only have one thousand lira!",
+          "correctAnswerId": "market_04_q06_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_04_q06_a",
+              "text": "Olamaz! Sadece 100 liram var!"
+            },
+            {
+              "optionId": "market_04_q06_b",
+              "text": "Olamaz! Sadece 1.500 liram var!"
+            },
+            {
+              "optionId": "market_04_q06_c",
+              "text": "Olamaz! Sadece 1.000 liram var!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_08",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Don’t worry! I can help you.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Thank you, James! Now, some very big numbers!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_04_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "790",
+            "english": "two thousand and twelve",
+            "turkish": "iki bin on iki (2.012)"
+          },
+          {
+            "pairId": "791",
+            "english": "five thousand four hundred and twenty",
+            "turkish": "beş bin dört yüz yirmi (5.420)"
+          },
+          {
+            "pairId": "792",
+            "english": "twenty-five thousand",
+            "turkish": "yirmi beş bin (25.000)"
+          },
+          {
+            "pairId": "793",
+            "english": "one hundred thousand",
+            "turkish": "yüz bin (100.000)"
+          },
+          {
+            "pairId": "794",
+            "english": "one million",
+            "turkish": "bir milyon (1.000.000)"
+          },
+          {
+            "pairId": "795",
+            "english": "two million three hundred thousand",
+            "turkish": "iki milyon üç yüz bin (2.300.000)"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_09",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My sister’s school has two thousand and twelve students.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q07",
+          "blankSentence": "Mert: My sister’s school has two thousand and twelve students.",
+          "correctAnswerId": "market_04_q07_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_04_q07_a",
+              "text": "Kız kardeşimin okulunda 2.120 öğrenci var."
+            },
+            {
+              "optionId": "market_04_q07_b",
+              "text": "Kız kardeşimin okulunda 2.200 öğrenci var."
+            },
+            {
+              "optionId": "market_04_q07_c",
+              "text": "Kız kardeşimin okulunda 2.012 öğrenci var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Five thousand four hundred and twenty people live in my uncle’s village.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q08",
+          "blankSentence": "Mert: Five thousand four hundred and twenty people live in my uncle’s village.",
+          "correctAnswerId": "market_04_q08_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_04_q08_a",
+              "text": "Dayımın köyünde 5.420 kişi yaşıyor."
+            },
+            {
+              "optionId": "market_04_q08_b",
+              "text": "Dayımın köyünde 5.240 kişi yaşıyor."
+            },
+            {
+              "optionId": "market_04_q08_c",
+              "text": "Dayımın köyünde 4.520 kişi yaşıyor."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_11",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Amina yeni bir dizüstü bilgisayar istiyor. Fiyatı 25.000 lira.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "I want a new laptop, but it’s _____ lira!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q09",
+          "blankSentence": "Amina: I want a new laptop, but it’s ___ lira!",
+          "correctAnswerId": "market_04_q09_b",
+          "explanation": "Amina yeni bir dizüstü bilgisayar istiyor. Fiyatı 25.000 lira.",
+          "options": [
+            {
+              "optionId": "market_04_q09_a",
+              "text": "two thousand and twelve"
+            },
+            {
+              "optionId": "market_04_q09_b",
+              "text": "twenty-five thousand"
+            },
+            {
+              "optionId": "market_04_q09_c",
+              "text": "one million"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_12",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And my favourite car is two million three hundred thousand lira!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market4_q10",
+          "blankSentence": "Mert: And my favourite car is two million three hundred thousand lira!",
+          "correctAnswerId": "market_04_q10_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_04_q10_a",
+              "text": "Ve en sevdiğim araba 3.200.000 lira!"
+            },
+            {
+              "optionId": "market_04_q10_b",
+              "text": "Ve en sevdiğim araba 2.300.000 lira!"
+            },
+            {
+              "optionId": "market_04_q10_c",
+              "text": "Ve en sevdiğim araba 2.030.000 lira!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_04_13",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "Wow! Let’s go home and cook!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}

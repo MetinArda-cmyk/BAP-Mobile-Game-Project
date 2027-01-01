@@ -1,0 +1,452 @@
+{
+  "lessonId": "market_02",
+  "lessonName": "Market 2 — Chicken or Fish?",
+  "completionMessage": "MARKET 2 COMPLETE\n\nNext: From Breakfast to Dessert",
+  "steps": [
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_01",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Üçü et, balık ve süt ürünlerine bakıyor. Akşam ne pişireceklerine karar verecekler.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "What can we cook with the pasta?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I don’t know. Let’s look!",
+            "audioFile": ""
+          }
+        ]
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_02_round_1",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "757",
+            "english": "meat",
+            "turkish": "et"
+          },
+          {
+            "pairId": "market_02_steak",
+            "english": "steak",
+            "turkish": "biftek"
+          },
+          {
+            "pairId": "market_02_chicken",
+            "english": "chicken",
+            "turkish": "tavuk"
+          },
+          {
+            "pairId": "market_02_sausages",
+            "english": "sausages",
+            "turkish": "sosisler"
+          },
+          {
+            "pairId": "market_02_ham",
+            "english": "ham",
+            "turkish": "jambon"
+          },
+          {
+            "pairId": "748",
+            "english": "fish",
+            "turkish": "balık"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_02",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "The steak is very expensive!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q01",
+          "blankSentence": "Amina: The steak is very expensive!",
+          "correctAnswerId": "market_02_q01_a",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_02_q01_a",
+              "text": "Biftek çok pahalı!"
+            },
+            {
+              "optionId": "market_02_q01_b",
+              "text": "Tavuk çok pahalı!"
+            },
+            {
+              "optionId": "market_02_q01_c",
+              "text": "Biftek çok ucuz!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_03",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Do you want fish, James?",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "James balık değil, tavuk istiyor.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q02",
+          "blankSentence": "Mert: Do you want fish, James?",
+          "correctAnswerId": "market_02_q02_b",
+          "explanation": "James balık değil, tavuk istiyor.",
+          "options": [
+            {
+              "optionId": "market_02_q02_a",
+              "text": "Yes, please. I love fish."
+            },
+            {
+              "optionId": "market_02_q02_b",
+              "text": "No, thanks. I want chicken."
+            },
+            {
+              "optionId": "market_02_q02_c",
+              "text": "No, thanks. I want sausages."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_04",
+        "turns": [
+          {
+            "speaker": "James<pos=0%><sprite name=\"James\"><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "No, thanks. I want chicken.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Mert de tavuğa karar veriyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "OK! Let’s cook _____!",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q03",
+          "blankSentence": "Mert: OK! Let’s cook ___!",
+          "correctAnswerId": "market_02_q03_c",
+          "explanation": "Mert de tavuğa karar veriyor.",
+          "options": [
+            {
+              "optionId": "market_02_q03_a",
+              "text": "fish"
+            },
+            {
+              "optionId": "market_02_q03_b",
+              "text": "steak"
+            },
+            {
+              "optionId": "market_02_q03_c",
+              "text": "chicken"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_02_round_2",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "774",
+            "english": "seafood",
+            "turkish": "deniz ürünleri"
+          },
+          {
+            "pairId": "772",
+            "english": "salmon",
+            "turkish": "somon"
+          },
+          {
+            "pairId": "783",
+            "english": "tuna",
+            "turkish": "ton balığı"
+          },
+          {
+            "pairId": "758",
+            "english": "milk",
+            "turkish": "süt"
+          },
+          {
+            "pairId": "742",
+            "english": "cheese",
+            "turkish": "peynir"
+          },
+          {
+            "pairId": "739",
+            "english": "butter",
+            "turkish": "tereyağı"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_05",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "My father loves seafood.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q04",
+          "blankSentence": "Mert: My father loves seafood.",
+          "correctAnswerId": "market_02_q04_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_02_q04_a",
+              "text": "Babam somonu çok sever."
+            },
+            {
+              "optionId": "market_02_q04_b",
+              "text": "Babam deniz ürünlerini çok sever."
+            },
+            {
+              "optionId": "market_02_q04_c",
+              "text": "Babam peyniri çok sever."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_06",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\" color=#999999>",
+            "text": "Makarnanın üzerine peynir gerekiyor.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "We need _____ for the pasta.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q05",
+          "blankSentence": "Amina: We need ___ for the pasta.",
+          "correctAnswerId": "market_02_q05_a",
+          "explanation": "Makarnanın üzerine peynir gerekiyor.",
+          "options": [
+            {
+              "optionId": "market_02_q05_a",
+              "text": "cheese"
+            },
+            {
+              "optionId": "market_02_q05_b",
+              "text": "milk"
+            },
+            {
+              "optionId": "market_02_q05_c",
+              "text": "tuna"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_07",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "I have butter at home, but I need milk.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q06",
+          "blankSentence": "Mert: I have butter at home, but I need milk.",
+          "correctAnswerId": "market_02_q06_c",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_02_q06_a",
+              "text": "Evde süt var ama tereyağına ihtiyacım var."
+            },
+            {
+              "optionId": "market_02_q06_b",
+              "text": "Evde peynir var ama süte ihtiyacım var."
+            },
+            {
+              "optionId": "market_02_q06_c",
+              "text": "Evde tereyağı var ama süte ihtiyacım var."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "matching",
+      "matching": {
+        "roundId": "market_02_round_3",
+        "instruction": "Match the English words with their Turkish meanings.",
+        "wordIds": [],
+        "customPairs": [
+          {
+            "pairId": "737",
+            "english": "bread",
+            "turkish": "ekmek"
+          },
+          {
+            "pairId": "770",
+            "english": "rice",
+            "turkish": "pirinç / pilav"
+          },
+          {
+            "pairId": "169",
+            "english": "pasta",
+            "turkish": "makarna"
+          },
+          {
+            "pairId": "761",
+            "english": "olive oil",
+            "turkish": "zeytinyağı"
+          },
+          {
+            "pairId": "778",
+            "english": "sugar",
+            "turkish": "toz şeker"
+          },
+          {
+            "pairId": "741",
+            "english": "cereal",
+            "turkish": "kahvaltılık gevrek"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_08",
+        "turns": [
+          {
+            "speaker": "Amina<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\">",
+            "text": "This olive oil is really good.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q07",
+          "blankSentence": "Amina: This olive oil is really good.",
+          "correctAnswerId": "market_02_q07_b",
+          "explanation": "Tekrar dinle ve cümlenin anlamını düşün.",
+          "options": [
+            {
+              "optionId": "market_02_q07_a",
+              "text": "Bu ekmek gerçekten iyi."
+            },
+            {
+              "optionId": "market_02_q07_b",
+              "text": "Bu zeytinyağı gerçekten iyi."
+            },
+            {
+              "optionId": "market_02_q07_c",
+              "text": "Bu tereyağı gerçekten iyi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_09",
+        "turns": [
+          {
+            "speaker": "<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"Amina\" color=#999999>",
+            "text": "Mert tavuğun yanına pilav yapacak.",
+            "audioFile": ""
+          },
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "And I can cook _____ with the chicken.",
+            "audioFile": ""
+          }
+        ],
+        "question": {
+          "contentId": "market2_q08",
+          "blankSentence": "Mert: And I can cook ___ with the chicken.",
+          "correctAnswerId": "market_02_q08_c",
+          "explanation": "Mert tavuğun yanına pilav yapacak.",
+          "options": [
+            {
+              "optionId": "market_02_q08_a",
+              "text": "sugar"
+            },
+            {
+              "optionId": "market_02_q08_b",
+              "text": "cereal"
+            },
+            {
+              "optionId": "market_02_q08_c",
+              "text": "rice"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "dialogue",
+      "dialogue": {
+        "exchangeId": "market_02_10",
+        "turns": [
+          {
+            "speaker": "Mert<pos=0%><sprite name=\"James\" color=#999999><pos=100%><sprite name=\"MertCasual\">",
+            "text": "Let’s buy bread too!",
+            "audioFile": ""
+          }
+        ]
+      }
+    }
+  ]
+}
